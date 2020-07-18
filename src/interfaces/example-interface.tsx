@@ -1,6 +1,6 @@
 interface Example {
-    attribute: string,
-    anotherOne: (isFunction: boolean) => void
+    attribute: string;
+    anotherOne: (isFunction: boolean) => void;
 }
 
 export default Example;

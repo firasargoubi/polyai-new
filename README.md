@@ -32,7 +32,7 @@ Exécuter
 pour lancer TSLint.
 
 Exécuter 
-`npm run lint --fix` 
+`npm run lint-fix` 
 pour régler automatiquement certaines erreurs de lint.
 
 ## Convention de nommage
