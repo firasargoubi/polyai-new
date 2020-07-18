@@ -54,7 +54,9 @@ On évite de mettre le type de l'objet dans le noms, par exemple on préfère "c
 
 Un objet ne devrait pas avoir un nom qui porte à croire qu'il s'agit d'un tableau.
 
-Vous devez coder dans une langue et une seule. Nous vous recommandons d'écrire votre code en anglais, mais vous êtes libres de coder en français.
+Vous devez coder dans une langue et une seule. Nous vous recommandons d'écrire votre code en anglais.
+
+Les pull requests et les commits se font aussi en anglais!
 
 ## Autres standards
 
