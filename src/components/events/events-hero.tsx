@@ -1,16 +1,21 @@
 import React, { FunctionComponent } from 'react';
+// import backgroundImage from './../../images/team-conf-pinto.jpg';
+import './events-hero.scss';
 
 interface EventsHeroProps {
     title: string;
-    imagePath: string;
     function: () => void;
 }
 
 const EventsHero: FunctionComponent<EventsHeroProps> = (props) => {
     return (
         <div className='events-hero'>
-            <p>{props.title}</p>
-            <p>{'This should show an image' + props.imagePath}</p>
+            <div className='img-container'>
+                <div className='opaciter'/>
+                <div className='centered'>{props.title}</div>
+                <div className='bottom-right'>Conférence Jeremy Pinto 2019</div>
+            </div>
+            
         </div>
         
     );
