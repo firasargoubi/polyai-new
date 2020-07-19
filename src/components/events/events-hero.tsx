@@ -10,7 +10,7 @@ const EventsHero: FunctionComponent<EventsHeroProps> = (props) => {
     return (
         <div className='events-hero'>
             <p>{props.title}</p>
-            <a>{'This should show an image' + props.imagePath}</a>
+            <p>{'This should show an image' + props.imagePath}</p>
         </div>
         
     );
