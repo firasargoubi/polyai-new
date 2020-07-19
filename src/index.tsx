@@ -1,12 +1,13 @@
 import React from 'react';
 import ReactDOM from 'react-dom';
-import App from './components/app/app';
+// import App from './components/app/app';
+import EventsPage from './components/events/events-page';
 import './index.css';
 import * as serviceWorker from './serviceWorker';
 
 ReactDOM.render(
   <React.StrictMode>
-    <App />
+    <EventsPage/>
   </React.StrictMode>,
   document.getElementById('root'),
 );
