@@ -1,5 +1,6 @@
 import React, { FunctionComponent } from 'react';
 import ExampleComponent from '../example-component/example-component';
+import EventsPage from '../events/events-page';
 import logo from './../../images/logo.svg';
 import './app.scss';
 
@@ -20,6 +21,7 @@ const App: FunctionComponent = () => {
         >
           Learn React
         </a>
+        <EventsPage/>
       </header>
     </div>
   );
