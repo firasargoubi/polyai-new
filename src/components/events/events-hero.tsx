@@ -15,9 +15,9 @@ const EventsHero: FunctionComponent<EventsHeroProps> = (props) => {
                 <div className='centered'>{props.title}</div>
                 <div className='bottom-right'>Conférence Jeremy Pinto 2019</div>
             </div>
-            
+
         </div>
-        
+
     );
 };
 

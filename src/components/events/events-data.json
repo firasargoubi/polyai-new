@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "title": "CodeML",
+    "description": "Contrary to popular belief, Lorem Ipsum is not simply random text. It has roots in a piece of classical Latin literature from 45 BC, making it over 2000 years old. Richard McClintock, a Latin professor at Hampden-Sydney College in Virginia, looked up one of the more obscure Latin words, consectetur, from a Lorem Ipsum passage, and going through the cites of the word in classical literature, discovered the undoubtable source. Lorem Ipsum comes from sections 1.10.32 and 1.10.33 of 'de Finibus Bonorum et Malorum' (The Extremes of Good and Evil) by Cicero, written in 45 BC. This book is a treatise on the theory of ethics, very popular during the Renaissance. The first line of Lorem Ipsum, 'Lorem ipsum dolor sit amet..', comes from a line in section 1.10.32.",
+    "image": "../../images/codeML.jpeg"
+  },
+  {
+    "id": 2,
+    "title": "Conférence IVADO",
+    "description": "Conférence sur l'intelligence artificielle, Conférence sur l'intelligence artificielle, Conférence sur l'intelligence artificielle, Conférence sur l'intelligence artificielle",
+    "image": ""
+  },
+  {
+    "id": 3,
+    "title": "Introduction à l'intelligence artificielle",
+    "description": "Présentation sur l'intelligence artificielle, Présentation sur l'intelligence artificielle, Présentation sur l'intelligence artificielle, Présentation sur l'intelligence artificielle",
+    "image": ""
+  },
+  {
+    "id": 4,
+    "title": "Recherche en IA à Polytechnique Montréal",
+    "description": "Présentation sur le travail des chercheurs à Poly, Présentation sur le travail des chercheurs à Poly, Présentation sur le travail des chercheurs à Poly, Présentation sur le travail des chercheurs à Poly",
+    "image": ""
+  },
+  {
+    "id": 5,
+    "title": "Workshop #1",
+    "description": "Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla",
+    "image": ""
+  },
+  {
+    "id": 6,
+    "title": "Workshop Semaine de l'IA",
+    "description": "Tutoriel sur le Reinforcment Learning, Tutoriel sur le Reinforcment Learning, Tutoriel sur le Reinforcment Learning, Tutoriel sur le Reinforcment Learning, Tutoriel sur le Reinforcment Learning",
+    "image": ""
+  },
+  {
+    "id": 7,
+    "title": "Bonjour les copains",
+    "description": "Lorem Ipsum, Lorem Ipsum, Lorem Ipsum, Lorem Ipsum, Lorem Ipsum, Lorem Ipsum, Lorem Ipsum, Lorem Ipsum, Lorem Ipsum",
+    "image": ""
+  }
+]
