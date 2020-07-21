@@ -1,111 +1,190 @@
-.margin-bottom { margin-bottom: 50px; }
+//PolyAI red: #ef4852
 
-.margin-y { padding: 150px 0; }
 
-.background-container { background-color: #f3f7f3; }
+@import "~bootstrap/scss/bootstrap";
 
-.parent {
-  position: relative;
-  top: 0;
-  left: 0;
-  height: 520px;
+
+
+.section-featured {
+    background-color:  #f3f7f3;
+    width: 100%;
+    padding: 8rem 0;
 }
 
-.square {
-  position: relative;
-  top: 55%;
-  left: 50%;
-  transform: translate(-56%, -56%);
-  background-color: #ef485d;
-  width: 500px;
-  height: 500px;
+.section-featured-box:first-child {
+    text-align: right;
+    padding-right: 3%;
 }
 
-.image {
-  width: 500px;
-  height: auto;
-  position: absolute;
-  top: 55%;
-  left: 50%;
-  transform: translate(-50%, -50%);
+.section-featured-box:last-child {
+    text-align: left;
+    padding-left: 3%;
+    
 }
 
-.textbox {
-  position: relative;
-  top: 50%;
-  transform: translate(0%, -50%);
+.section-featured-heading {
+    margin-bottom: 2rem;
 }
 
-.textbox p {
-  line-height: 200%;
-  text-align: left;
+.section-featured-heading p{
+    width: 70%;
+    margin-left: 15%;
+    font-size: 1.5rem;
+    font-weight: 300;
+    color: #555;
+}
+.section-featured-text {
+    font-size: 2rem;
+    line-height: 145%;
 }
 
-.button { margin-top: 90px; }
+h2 {
+    text-align: center;
+    margin-bottom: 2rem;
+    text-transform: uppercase;
+    font-weight: 300;
+    letter-spacing: .2rem;
+    color: #555;
+    font-size: 2.5rem;
+}
 
-
-
-/*******************************
-*       MEDIA QUERIES         *
-*******************************/     
-
-
-@media only screen and (max-width: 1200px) {
-  .square {
-    width: 400px;
-    height: 400px;
-    top: 50%;
-  }
-
-  .image {
-    width: 400px;
-    top: 50%;
-  }
-
-  .margin-bottom { margin-bottom: 0px; }
+h2:after {
+    display: block;
+    height: 0.1rem;
+    background-color: #ef4852;
+    content: "";
+    width: 7rem;
+    margin: 0 auto;
+    margin-top: 2rem;
 }
 
 @media only screen and (max-width: 992px) {
-  .textbox {
-    position: static;
-    top: 0%;
-    transform: translate(0%, 0%);
-  }
+
+    .section-featured-box:first-child {
+        text-align: center;
+        padding-right: 3%;
+    }
+
+    h2 {
+        font-size: 2rem;
+    }
+
+    .section-featured-heading p{
+        font-size: 1rem;
+    }
+    
+
 }
+// .margin-bottom { margin-bottom: 50px; }
 
-@media only screen and (max-width: 560px) {
-  .square {
-    width: 350px;
-    height: 350px;
-    top: 50%;
-  }
+// .margin-y { padding: 150px 0; }
 
-  .image {
-    width: 350px;
-    top: 50%;
-  }
+// .background-container { background-color: #f3f7f3; }
 
-  .parent { height: 450px; } 
-}
+// .parent {
+//   position: relative;
+//   top: 0;
+//   left: 0;
+//   height: 520px;
+// }
 
-@media only screen and (max-width: 460px) {
-  .square {
-    width: 300px;
-    height: 300px;
-    top: 50%;
-  }
+// .square {
+//   position: relative;
+//   top: 55%;
+//   left: 50%;
+//   transform: translate(-56%, -56%);
+//   background-color: #ef485d;
+//   width: 500px;
+//   height: 500px;
+// }
 
-  .button { margin-top: 40px; }
+// .image {
+//   width: 500px;
+//   height: auto;
+//   position: absolute;
+//   top: 55%;
+//   left: 50%;
+//   transform: translate(-50%, -50%);
+// }
 
-  .image {
-    width: 300px;
-    top: 50%;
-  }
 
-  .parent { height: 380px; }
 
-  .textbox p {
-    font-size: 14px;
-    line-height: 175%;
-  }
-}
+// .textbox {
+//   position: relative;
+//   top: 50%;
+//   transform: translate(0%, -50%);
+// }
+
+// .textbox p {
+//   line-height: 200%;
+//   text-align: left;
+// }
+
+// .button { margin-top: 90px; }
+
+
+
+// /*******************************
+// *       MEDIA QUERIES         *
+// *******************************/     
+
+
+// @media only screen and (max-width: 1200px) {
+//   .square {
+//     width: 400px;
+//     height: 400px;
+//     top: 50%;
+//   }
+
+//   .image {
+//     width: 400px;
+//     top: 50%;
+//   }
+
+//   .margin-bottom { margin-bottom: 0px; }
+// }
+
+// @media only screen and (max-width: 992px) {
+//   .textbox {
+//     position: static;
+//     top: 0%;
+//     transform: translate(0%, 0%);
+//   }
+// }
+
+// @media only screen and (max-width: 560px) {
+//   .square {
+//     width: 350px;
+//     height: 350px;
+//     top: 50%;
+//   }
+
+//   .image {
+//     width: 350px;
+//     top: 50%;
+//   }
+
+//   .parent { height: 450px; } 
+// }
+
+// @media only screen and (max-width: 460px) {
+//   .square {
+//     width: 300px;
+//     height: 300px;
+//     top: 50%;
+//   }
+
+//   .button { margin-top: 40px; }
+
+//   .image {
+//     width: 300px;
+//     top: 50%;
+//   }
+
+//   .parent { height: 380px; }
+
+//   .textbox p {
+//     font-size: 14px;
+//     line-height: 175%;
+//   }
+// }
