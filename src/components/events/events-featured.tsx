@@ -1,7 +1,7 @@
 import React, { FunctionComponent } from 'react';
 import './events-featured.scss';
-import { Container, Row, Col } from 'react-bootstrap';
-import events from './events-data.json';
+import { Container, Row, Col, Button } from 'react-bootstrap';
+import events from './events-data-v2.json';
 // import Button from 'react-bootstrap/Button';
 
 
@@ -25,12 +25,26 @@ const EventsFeatured: FunctionComponent<EventsFeaturedProps> = (props) => {
             <Container>
                 <Row>
                     <Col lg={6} md={12} className="section-featured-box">
-                        xs=12 md=8
+                        <div className="image-stack-container">
+                            <div className="image-stack">
+                                <div className="__item image-stack__item--top">
+                                    <div className="image-top-wrapper">
+                                        <img className="image-top" src={require('../../images/CodeML.jpeg')} alt="" />
+                                    </div>
+                                </div>
+                                <div className="image-stack__item image-stack__item--bottom">
+                                    <img className="image-bottom" src={require('../../images/CodeML.jpeg')} alt="Team Work" />
+                                </div>
+                            </div>
+                        </div>
                     </Col>
                     <Col lg={6} md={12} className="section-featured-box">
-                        <p className="section-features-text">
+                        <p className="section-featured-text">
                             {events[0].description}
+                            <br/><br/>
+                            {events[0].description2}
                         </p>
+                        <a href="#" className="link">Voir le Site Web</a>
                     </Col>
                 </Row>
             </Container>
