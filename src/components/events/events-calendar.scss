@@ -1,0 +1,21 @@
+@media only screen and (min-width: 1170px) {
+  .vertical-timeline--two-columns
+    .vertical-timeline-element-content
+    .vertical-timeline-element-date {
+text-align: left;
+  }
+}
+
+
+.vertical-timeline-element-icon {
+  background: #ef4852 !important; 
+}
+
+.heading-calendar:after {
+
+  margin-bottom: 5rem;
+}
+.section-calendar {
+  width: 100%;
+  padding-top: 8rem;
+}
