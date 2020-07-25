@@ -1,4 +1,3 @@
-
 interface Event {
   id: number;
   date: Date;
@@ -7,12 +6,12 @@ interface Event {
   description: string;
   description2: string;
   image: string;
-} 
+}
 
 const eventsData = [
   {
     id: 0,
-    date: new Date("2020-09-10"),
+    date: new Date("2020/09/25"),
     title: "Compétition informatique CodeML",
     place: "Auditorium",
     description:
@@ -23,7 +22,7 @@ const eventsData = [
   },
   {
     id: 1,
-    date: new Date("2020-09-15"),
+    date: new Date("2020/09/15"),
     title: "Conférence IVADO",
     place: "Auditorium",
     description:
@@ -34,7 +33,7 @@ const eventsData = [
   },
   {
     id: 2,
-    date: new Date("2020-10-15"),
+    date: new Date("2020/10/15"),
     title: "Introduction à l'intelligence artificielle",
     place: "Auditorium",
     description:
@@ -45,7 +44,7 @@ const eventsData = [
   },
   {
     id: 3,
-    date: new Date("2020-10-12"),
+    date: new Date("2020/10/12"),
     title: "Recherche en IA à Polytechnique Montréal",
     place: "Auditorium",
     description:
@@ -56,7 +55,7 @@ const eventsData = [
   },
   {
     id: 4,
-    date: new Date("2020-10-30"),
+    date: new Date("2020/10/30"),
     title: "Workshop #1",
     place: "Auditorium",
     description:
@@ -67,7 +66,7 @@ const eventsData = [
   },
   {
     id: 5,
-    date: new Date("2020-10-27"),
+    date: new Date("2020/10/27"),
     title: "Workshop #1",
     place: "Auditorium",
     description:
@@ -78,7 +77,7 @@ const eventsData = [
   },
   {
     id: 6,
-    date: new Date("2020-12-09"),
+    date: new Date("2020/12/09"),
     title: "Workshop #1",
     place: "Auditorium",
     description:
@@ -89,7 +88,7 @@ const eventsData = [
   },
   {
     id: 7,
-    date: new Date("2020-12-08"),
+    date: new Date("2020/12/08"),
     title: "Workshop #1",
     place: "Auditorium",
     description:
@@ -100,7 +99,7 @@ const eventsData = [
   },
   {
     id: 8,
-    date: new Date("2020-12-05"),
+    date: new Date("2020/12/05"),
     title: "Workshop #1",
     place: "Auditorium",
     description:
@@ -111,53 +110,72 @@ const eventsData = [
   },
 ];
 
+const dateSort = (a: Event, b: Event) => {
+  return a.date.getTime() - b.date.getTime();
+};
+
+const dateCondition = (eventDate: Date) => {
+  const currentDate = new Date();
+  if (eventDate.getMonth() !== currentDate.getMonth()) {
+    return true;
+  } else if (eventDate.getDate() >= currentDate.getDate()){
+      return true;
+    } else {
+      return false;
+    }
+}
+
+
 const generator = (month: number) => {
   return function () {
-    var newArray = eventsData.filter(function (evenement) {
-      return evenement.date.getMonth() === month;
+    let filteredByMonth = eventsData.filter(function (evenement) {
+      return (
+        evenement.date.getMonth() === month &&
+        dateCondition(evenement.date)
+      );
     });
-    return newArray;
+    filteredByMonth.sort(dateSort);
+    return filteredByMonth;
   };
 };
 
-
-const dateSort = (a: Event, b: Event) => {
-  return new Date(a.date).getTime() - new Date(b.date).getTime();
-}
-
+const SEPTEMBER = 8,
+  OCTOBER = 9,
+  NOVEMBER = 10,
+  DECEMBER = 11;
 
 export const autumnEvents = [
   {
     month: "Septembre",
     events: () => {
-      const septemberEvents = generator(8);
-      return septemberEvents().sort(dateSort);
+      const septemberEvents = generator(SEPTEMBER);
+      return septemberEvents();
     },
   },
 
   {
     month: "Octobre",
     events: () => {
-      const octoberEvents = generator(9);
-      return octoberEvents().sort(dateSort);
+      const octoberEvents = generator(OCTOBER);
+      return octoberEvents();
     },
   },
 
   {
     month: "Novembre",
     events: () => {
-      const novemberEvents = generator(10);
-      return novemberEvents().sort(dateSort);
+      const novemberEvents = generator(NOVEMBER);
+      return novemberEvents();
     },
   },
 
   {
     month: "Décembre",
     events: () => {
-      const decemberEvents = generator(11);
-      return decemberEvents().sort(dateSort);
+      const decemberEvents = generator(DECEMBER);
+      return decemberEvents();
     },
-  }
+  },
 ];
 
 export const formatDate = (dateObj: Date) => {

@@ -28,7 +28,7 @@ const EventsCalendar: FunctionComponent<EventsCalendarProps> = (props) => {
               <div key={key}>
                 {
                   data.events().length > 0 &&
-                  <div className="circle myclass" data-aos='fade-right' >{data.month}</div>
+                  <div className="circle" data-aos='fade-right' >{data.month}</div>
                 }
                 <div>
                   {
