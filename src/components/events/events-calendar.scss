@@ -1,21 +1,40 @@
-@media only screen and (min-width: 1170px) {
-  .vertical-timeline--two-columns
-    .vertical-timeline-element-content
-    .vertical-timeline-element-date {
-text-align: left;
-  }
-}
 
 
-.vertical-timeline-element-icon {
-  background: #ef4852 !important; 
-}
-
-.heading-calendar:after {
-
-  margin-bottom: 5rem;
+.heading-calendar {
+  margin-bottom: 0rem;
 }
 .section-calendar {
   width: 100%;
   padding-top: 8rem;
+}
+
+.circle {
+  line-height: 8rem;
+  color: #fff;
+  font-size: 1.1rem;
+  text-transform: uppercase;
+  font-weight: 600;
+  box-shadow: 0 0 0 4px #fff, inset 0 2px 0 rgba(0, 0, 0, 0.08),
+    0 3px 0 4px rgba(0, 0, 0, 0.05);
+  border-radius: 50%;
+  background-color: #ef4852;
+  width: 8rem;
+  height: 8rem;
+  z-index: 100;
+  margin: 4rem auto 15rem auto;
+  position: relative;
+}
+
+
+
+
+
+@media only screen and (max-width: 1170px) {
+  .circle {
+    margin-bottom: 4rem;
+    border-radius: 0;
+    width: auto;
+    height: 4rem;
+    line-height: 4rem;
+  }
 }
