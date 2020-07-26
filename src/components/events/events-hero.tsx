@@ -10,7 +10,7 @@ interface EventsHeroProps {
 const EventsHero: FunctionComponent<EventsHeroProps> = (props) => {
     return (
             <div className='img-container'>
-                <div className='centered'>{props.title}</div>
+                <h2 className='centered'>{props.title}</h2>
                 <div className='bottom-right'>Conférence Jeremy Pinto 2019</div>
             </div>
 
