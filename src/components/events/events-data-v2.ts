@@ -18,7 +18,7 @@ const eventsData = [
       "Contrary to popular belief, Lorem Ipsum is not simply random text. It has roots in a piece of classical Latin literature from 45 BC, making it over 2000 years old. Richard McClintock, a Latin professor at Hampden-Sydney College in Virginia.",
     description2:
       "Contrary to popular belief, Lorem Ipsum is not simply random text. It has roots in a piece of classical Latin literature from 45 BC, making it over 2000 years old. Richard McClintock, a Latin professor at Hampden-Sydney College in Virginia.",
-    image: "/CodeML.jpeg",
+    image: "/codeML.jpeg",
   },
   {
     id: 1,
@@ -67,7 +67,7 @@ const eventsData = [
   {
     id: 5,
     date: new Date("2020/10/27"),
-    title: "Workshop #1",
+    title: "Journée d'informations pour recrutement - spécialisé PolyAI",
     place: "Auditorium",
     description:
       "Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla",
@@ -118,20 +118,18 @@ const dateCondition = (eventDate: Date) => {
   const currentDate = new Date();
   if (eventDate.getMonth() !== currentDate.getMonth()) {
     return true;
-  } else if (eventDate.getDate() >= currentDate.getDate()){
-      return true;
-    } else {
-      return false;
-    }
-}
-
+  } else if (eventDate.getDate() >= currentDate.getDate()) {
+    return true;
+  } else {
+    return false;
+  }
+};
 
 const generator = (month: number) => {
   return function () {
     let filteredByMonth = eventsData.filter(function (evenement) {
       return (
-        evenement.date.getMonth() === month &&
-        dateCondition(evenement.date)
+        evenement.date.getMonth() === month && dateCondition(evenement.date)
       );
     });
     filteredByMonth.sort(dateSort);

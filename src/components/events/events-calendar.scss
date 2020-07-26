@@ -19,7 +19,7 @@
   width: 8rem;
   height: 8rem;
   z-index: 100;
-  margin: 4rem auto 15rem auto;
+  margin: 4rem auto 12rem auto;
   position: relative;
 }
 
@@ -31,4 +31,20 @@
     height: 4rem;
     line-height: 4rem;
   }
+}
+
+.details {
+  font-weight: 600;
+  width: 20%;
+  margin-top: 1rem;
+  margin-left: 40%;
+  height: 1.2rem;
+  line-height: 1.2rem;
+  text-transform: uppercase;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.polyai-red {
+  color: #ef4852;
 }

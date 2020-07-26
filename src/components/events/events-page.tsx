@@ -10,7 +10,7 @@ const EventsPage: FunctionComponent = () => {
         <p>There would be a navbar at the top</p>
         <EventsHero title='Événements' function={() => {console.log('event page');}} />
         <EventsFeatured title='Featured Event' function={() => {console.log('event featured');}}/>
-        <EventsCalendar title='Calendrier de la session' function={() => {console.log('event calendar');}}/>
+        <EventsCalendar />
 
     </div>
   );
