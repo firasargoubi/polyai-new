@@ -1,13 +1,13 @@
 import React, { FunctionComponent } from 'react';
 
-interface ExampleComponentProps {
-    title: string;
-    function: () => void;
-}
+// interface ExampleComponentProps {
+//     title: string;
+//     function: () => void;
+// }
 
-const ExampleComponent: FunctionComponent<ExampleComponentProps> = (props) => {
+const ExampleComponent: FunctionComponent = () => {
     return (
-        <p>{props.title}</p>
+        <p>this is example</p>
     );
 };
 
