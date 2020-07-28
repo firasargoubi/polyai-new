@@ -20,40 +20,22 @@
   padding: 8rem 0;
 }
 
-.section-featured-box:first-child {
-  text-align: right;
-}
-
 /*************************************/
 /*              HEADING              */
 /*************************************/
 
-.section-featured-heading p {
+.section-featured-date {
+  text-align: center;
   width: 70%;
   margin-left: 15%;
-  font-size: 1.2rem;
+  font-size: 2vh;
   font-weight: 300;
   color: #555;
+  margin-bottom: 5rem;
 }
 
-h2 {
-  text-align: center;
+.section-featured-heading {
   margin-bottom: 2rem;
-  text-transform: uppercase;
-  font-weight: 300;
-  letter-spacing: 0.2rem;
-  color: #555;
-  font-size: 2.5rem;
-}
-
-h2:after {
-  display: block;
-  height: 0.1rem;
-  background-color: #ef4852;
-  content: "";
-  width: 7rem;
-  margin: 0 auto;
-  margin-top: 2rem;
 }
 
 /*************************************/
@@ -68,16 +50,13 @@ h2:after {
 }
 
 .section-featured-text {
-  font-size: 1rem;
+  font-size: 1.8vh;
   line-height: 160%;
   font-weight: 300;
   padding: 4rem 3rem 0 2rem;
-  margin-bottom: 5rem;
+  margin-bottom: 6vh;
 }
 
-.section-featured-text p {
-  margin-bottom: 0;
-}
 
 .link {
   text-decoration: none;
@@ -91,9 +70,20 @@ h2:after {
   margin-left: 2rem;
 }
 
+.link:hover {
+  color: #fff;
+  text-decoration: none;
+  background-color: #bc3d52;
+}
+
 /*************************************/
 /*              IMAGEBOX             */
 /*************************************/
+
+
+.section-featured-box:first-child {
+  text-align: right;
+}
 
 .image-stack-container {
   width: 100%;
@@ -129,28 +119,12 @@ h2:after {
   height: auto;
 }
 
-.image-top-wrapper {
-  background-color: #ef4852;
-}
 
 /*************************************/
 /*           MEDIA QUERIES           */
 /*************************************/
 
-@media only screen and (max-width: 992px) {
-  .section-featured-box:first-child {
-    text-align: center;
-    padding-right: 3%;
-  }
 
-  h2 {
-    font-size: 2rem;
-  }
-
-  .section-featured-heading p {
-    font-size: 1rem;
-  }
-}
 
 @media only screen and (max-width: 1200px) {
   .link {
@@ -158,6 +132,14 @@ h2:after {
   }
 
   .section-featured-text {
-    margin-bottom: 3rem;
+    margin-bottom: 4vh;
+  }
+}
+
+
+@media only screen and (max-width: 992px) {
+  .section-featured-box:first-child {
+    text-align: center;
+    padding-right: 3%;
   }
 }

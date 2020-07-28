@@ -1,12 +1,10 @@
-.heading-calendar {
-  margin-bottom: 0rem;
-}
 .section-calendar {
   width: 100%;
   padding-top: 8rem;
 }
 
 .circle {
+  text-align: center;
   line-height: 8rem;
   color: #fff;
   font-size: 1.1rem;
@@ -23,16 +21,6 @@
   position: relative;
 }
 
-@media only screen and (max-width: 1170px) {
-  .circle {
-    margin-bottom: 4rem;
-    border-radius: 0;
-    width: auto;
-    height: 4rem;
-    line-height: 4rem;
-  }
-}
-
 .details {
   font-weight: 600;
   width: 20%;
@@ -43,8 +31,24 @@
   text-transform: uppercase;
   font-size: 0.9rem;
   cursor: pointer;
+  text-align: center;
 }
 
 .polyai-red {
   color: #ef4852;
+}
+
+.vertical-timeline-element-title,
+.vertical-timeline-element-subtitle{
+  text-align: center;
+}
+
+@media only screen and (max-width: 1170px) {
+  .circle {
+    margin-bottom: 4rem;
+    border-radius: 0;
+    width: auto;
+    height: 4rem;
+    line-height: 4rem;
+  }
 }

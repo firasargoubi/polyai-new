@@ -1,7 +1,7 @@
 import React from 'react';
 import ReactDOM from 'react-dom';
 // import App from './components/app/app';
-import EventsPage from './components/events/events-page';
+import EventsPage from './components/events-page/components/events-page';
 import './index.css';
 import * as serviceWorker from './serviceWorker';
 
