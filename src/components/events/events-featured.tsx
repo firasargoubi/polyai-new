@@ -30,11 +30,11 @@ const EventsFeatured: FunctionComponent<EventsFeaturedProps> = (props) => {
                             <div className="image-stack">
                                 <div className="__item image-stack__item--top">
                                     <div className="image-top-wrapper">
-                                        <img className="image-top" src={require('../../images' + eventsData[0].image)} alt="" />
+                                        <img className="image-top" src={eventsData[0].image} alt="" />
                                     </div>
                                 </div>
                                 <div className="image-stack__item image-stack__item--bottom">
-                                    <img className="image-bottom" src={require('../../images' + eventsData[0].image)} alt="Team Work" />
+                                    <img className="image-bottom" src={eventsData[0].image} alt="Team Work" />
                                 </div>
                             </div>
                         </div>

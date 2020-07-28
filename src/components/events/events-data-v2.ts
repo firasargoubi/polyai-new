@@ -1,4 +1,4 @@
-interface Event {
+export interface Event {
   id: number;
   date: Date;
   title: string;
@@ -18,7 +18,7 @@ const eventsData = [
       "Contrary to popular belief, Lorem Ipsum is not simply random text. It has roots in a piece of classical Latin literature from 45 BC, making it over 2000 years old. Richard McClintock, a Latin professor at Hampden-Sydney College in Virginia.",
     description2:
       "Contrary to popular belief, Lorem Ipsum is not simply random text. It has roots in a piece of classical Latin literature from 45 BC, making it over 2000 years old. Richard McClintock, a Latin professor at Hampden-Sydney College in Virginia.",
-    image: "/codeML.jpeg",
+    image: require('../../images/codeML.jpeg'),
   },
   {
     id: 1,
