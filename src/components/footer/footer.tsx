@@ -1,22 +1,24 @@
 import {Link} from 'react-router-dom';
 import React, { FunctionComponent } from 'react';
 import './footer.scss';
+import logo from './../../images/logo_polyai.png';
+
 
 const FooterComponent: FunctionComponent = () => {
     return (
-        <div>
-            <div className='wrapper'>
-     
-                <div className='routes'>
-                    <Link to={'/contact'} className="nav-link" >Contact</Link>
-                    <Link to={'/about'} className="nav-link" >About</Link>
-                    <Link to={'/about'} className="nav-link" >About</Link>
-                    <Link to={'/about'} className="nav-link" >About</Link>
-                    <Link to={'/about'} className="nav-link" >About</Link>
-                    <Link to={'/about'} className="nav-link" >About</Link>
+            <div className='footer-wrapper'>
+                <div className='copyright'>
+                © 2020 POLYHX/POLYAI
+                </div>
+
+                <div>
+                <   img src={logo} alt='PolyAi' className='footer-logo'></img>
+                </div>
+
+                <div className='social-media'>
+                    facebook/discord/twitter
                 </div>
             </div>
-        </div>
 
     );
 };
