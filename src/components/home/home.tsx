@@ -1,4 +1,5 @@
 import React, { FunctionComponent } from 'react';
+import './home.scss';
 
 // interface HomeComponentProps {
 //     title: string;
@@ -8,8 +9,9 @@ import React, { FunctionComponent } from 'react';
 //placeholder home component
 const HomeComponent: FunctionComponent = () => {
     return (
-        
+        <div className='container'>
         <p>this is home</p>
+        </div>
     );
 };
 

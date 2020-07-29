@@ -1,35 +1,40 @@
 
 .wrapper{
     display: grid;
-    grid-gap: 10px;
-
+    grid-template-areas:
+        "brand routes";
     background-color: #FF0055;
     align-items: center;
+    padding: 0px;
 
 }
     .brand{
-        width: 100px;
-        height: 100px;
+        grid-area: brand;
         padding-left: 1em;
     }
 
     .routes{
-        grid-column: 4/5;
-        justify-self: end;
+        grid-area: routes;
         padding-right: 5em;
     }
 
+.logo{
+    width: 5em;
+    height: 5em;
+}
+
 .nav-link{
     text-decoration: none;
+    display: inline;
+    padding-bottom: 0px;
     font-size: calc(6px + 2vmin);
     color: white;
     padding-right: 1em;
-    padding-left: 1em;
-    border: 3px red;
     transition: 0.3s;
     opacity: 1;
     
 }
+
 
 .nav-link:hover{
     opacity: 0.6;
@@ -40,3 +45,4 @@
     font-style: bold;
 }
 
+body { padding-top: 80px; }
