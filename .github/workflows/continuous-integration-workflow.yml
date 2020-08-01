@@ -6,7 +6,7 @@ on:
       - production
 
 env:
-  npm-cache: cache-node-modules
+  NPM_CACHE: cache-node-modules
 
 jobs:
   lint:
@@ -19,12 +19,12 @@ jobs:
 
       - name: Cache node modules
         uses: actions/cache@v2
-        id: ${{ env.npm-cache }}
+        id: ${{ env.NPM_CACHE }}
         with:
           path: ~/.npm
-          key: ${{ runner.os }}-${{ env.npm-cache }}-${{ hashFiles('**/package-lock.json') }}
+          key: ${{ runner.os }}-${{ env.NPM_CACHE }}-${{ hashFiles('**/package-lock.json') }}
           restore-keys: |
-            ${{ runner.os }}-${{ env.npm-cache }}-
+            ${{ runner.os }}-${{ env.NPM_CACHE }}-
             ${{ runner.os }}-
 
       - name: Install NPM dependencies
@@ -46,12 +46,12 @@ jobs:
 
       - name: Cache node modules
         uses: actions/cache@v2
-        id: ${{ env.npm-cache }}
+        id: ${{ env.NPM_CACHE }}
         with:
           path: ~/.npm
-          key: ${{ runner.os }}-${{ env.npm-cache }}-${{ hashFiles('**/package-lock.json') }}
+          key: ${{ runner.os }}-${{ env.NPM_CACHE }}-${{ hashFiles('**/package-lock.json') }}
           restore-keys: |
-            ${{ runner.os }}-${{ env.npm-cache }}-
+            ${{ runner.os }}-${{ env.NPM_CACHE }}-
             ${{ runner.os }}-
 
       - name: Install NPM dependencies
@@ -76,12 +76,12 @@ jobs:
 
       - name: Cache node modules
         uses: actions/cache@v2
-        id: ${{ env.npm-cache }}
+        id: ${{ env.NPM_CACHE }}
         with:
           path: ~/.npm
-          key: ${{ runner.os }}-${{ env.npm-cache }}-${{ hashFiles('**/package-lock.json') }}
+          key: ${{ runner.os }}-${{ env.NPM_CACHE }}-${{ hashFiles('**/package-lock.json') }}
           restore-keys: |
-            ${{ runner.os }}-${{ env.npm-cache }}-
+            ${{ runner.os }}-${{ env.NPM_CACHE }}-
             ${{ runner.os }}-
 
       - name: Install NPM dependencies
