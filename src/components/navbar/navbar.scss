@@ -46,3 +46,11 @@
 }
 
 body { padding-top: 80px; }
+
+.switch-wrapper {
+  position: relative;
+}
+ 
+.switch-wrapper > body {
+  position: absolute;
+}

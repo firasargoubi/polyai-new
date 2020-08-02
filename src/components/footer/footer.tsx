@@ -1,8 +1,7 @@
-import {Link} from 'react-router-dom';
 import React, { FunctionComponent } from 'react';
-import './footer.scss';
+import {Link} from 'react-router-dom';
 import logo from './../../images/logo_polyai.png';
-
+import './footer.scss';
 
 const FooterComponent: FunctionComponent = () => {
     return (
@@ -12,7 +11,7 @@ const FooterComponent: FunctionComponent = () => {
                 </div>
 
                 <div>
-                <   img src={logo} alt='PolyAi' className='footer-logo'></img>
+                <   img src={logo} alt='PolyAi' className='footer-logo'/>
                 </div>
 
                 <div className='social-media'>

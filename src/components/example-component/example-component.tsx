@@ -1,4 +1,5 @@
 import React, { FunctionComponent } from 'react';
+import {motion} from 'framer-motion'
 
 // interface ExampleComponentProps {
 //     title: string;
@@ -7,7 +8,13 @@ import React, { FunctionComponent } from 'react';
 
 const ExampleComponent: FunctionComponent = () => {
     return (
-        <p>this is example</p>
+        <motion.div
+        initial={{opacity: 0}}
+        exit={{opacity: 0}}
+        animate={{opacity: 1}}
+        >
+            <p>this is example</p>
+        </motion.div>
     );
 };
 
