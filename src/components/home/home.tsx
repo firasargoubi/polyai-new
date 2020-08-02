@@ -1,7 +1,6 @@
+import {motion} from 'framer-motion';
 import React, { FunctionComponent } from 'react';
 import './home.scss';
-import {motion} from 'framer-motion'
-
 
 // interface HomeComponentProps {
 //     title: string;

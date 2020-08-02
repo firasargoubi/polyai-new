@@ -1,7 +1,6 @@
+import {motion} from 'framer-motion';
 import React, { FunctionComponent } from 'react';
-import './about.scss'
-import {motion} from 'framer-motion'
-
+import './about.scss';
 
 const AboutComponent: FunctionComponent = () => {
     return (

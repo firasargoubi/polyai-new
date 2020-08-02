@@ -1,3 +1,4 @@
+import {AnimatePresence} from 'framer-motion';
 import React, { FunctionComponent } from 'react';
 import {  Link, NavLink, Route, Switch} from 'react-router-dom';
 import {Navbar} from 'reactstrap';
@@ -5,7 +6,6 @@ import AboutComponent from '../about/about';
 import ExampleComponent from '../example-component/example-component';
 import HomeComponent from '../home/home';
 import { ReactComponent as LogoSvg} from './../../images/logo_polyai_blanc.svg';
-import {AnimatePresence} from 'framer-motion'
 import './navbar.scss';
 
 const NavbarComponent: FunctionComponent = () => {
