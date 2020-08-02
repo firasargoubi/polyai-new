@@ -4,7 +4,7 @@ import {Navbar} from 'reactstrap';
 import AboutComponent from '../about/about';
 import ExampleComponent from '../example-component/example-component';
 import HomeComponent from '../home/home';
-import logo from './../../images/logo_polyai.png';
+import { ReactComponent as LogoSvg} from './../../images/logo_polyai_blanc.svg';
 import {AnimatePresence} from 'framer-motion'
 import './navbar.scss';
 
@@ -14,7 +14,7 @@ const NavbarComponent: FunctionComponent = () => {
             <Navbar className='wrapper' fixed='top' >
                 <div className='brand'>
                 <Link to={'/'} > 
-                    <img src={logo} alt='PolyAi' className='logo'/>
+                    <LogoSvg/>
                 </Link>
                 </div>
 
