@@ -1,10 +1,16 @@
 # Processus de développement d'application Web chez PolyAI
 Bienvenue dans l'équipe! 
 
+**[Staging:](https://poly-ai---staging.web.app/)**
+
 ![Staging](https://github.com/PolyHx/website-polyai/workflows/Deployement/badge.svg?branch=master)
+
+**[Production:](https://polyai-e1281.web.app/)**
+
 ![Production](https://github.com/PolyHx/website-polyai/workflows/Deployement/badge.svg?branch=production)
 
-Sur la branche actuelle:
+**Branche actuelle:**
+
 ![TSLint and tests](https://github.com/PolyHx/website-polyai/workflows/Lint%20and%20test/badge.svg)
 
 ## IDE, outils, frameworks et autres dépendances 
@@ -117,5 +123,5 @@ Les tâches secondaires sont elles nommées:
 
 (_id-de-la-tâche-principale-liée_) Titre
 
-## Lecture suggéré
+## Lecture suggérée
 [article sur composants fonctionnels et différentes utilisations](https://www.robinwieruch.de/react-function-component)
