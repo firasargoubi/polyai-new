@@ -11,110 +11,110 @@ export interface Event {
 const eventsData = [
   {
     id: 0,
-    date: new Date("2020/09/25"),
-    title: "Compétition informatique CodeML",
-    place: "Auditorium",
+    date: new Date('2020/09/25'),
+    title: 'Compétition informatique CodeML',
+    place: 'Auditorium',
     description:
-      "Contrary to popular belief, Lorem Ipsum is not simply random text. It has roots in a piece of classical Latin literature from 45 BC, making it over 2000 years old. Richard McClintock, a Latin professor at Hampden-Sydney College in Virginia.",
+      'Contrary to popular belief, Lorem Ipsum is not simply random text. It has roots in a piece of classical Latin literature from 45 BC, making it over 2000 years old. Richard McClintock, a Latin professor at Hampden-Sydney College in Virginia.',
     description2:
-      "Contrary to popular belief, Lorem Ipsum is not simply random text. It has roots in a piece of classical Latin literature from 45 BC, making it over 2000 years old. Richard McClintock, a Latin professor at Hampden-Sydney College in Virginia.",
-    image: require("../../../images/codeML.jpeg"),
+      'Contrary to popular belief, Lorem Ipsum is not simply random text. It has roots in a piece of classical Latin literature from 45 BC, making it over 2000 years old. Richard McClintock, a Latin professor at Hampden-Sydney College in Virginia.',
+    image: require('../../../images/codeML.jpeg'),
   },
   {
     id: 1,
-    date: new Date("2020/09/15"),
-    title: "Conférence IVADO",
-    place: "Auditorium",
+    date: new Date('2020/09/15'),
+    title: 'Conférence IVADO',
+    place: 'Auditorium',
     description:
-      "Conférence sur l'intelligence artificielle, Conférence sur l'intelligence artificielle, Conférence sur l'intelligence artificielle, Conférence sur l'intelligence artificielle",
+      'Conférence sur l\'intelligence artificielle, Conférence sur l\'intelligence artificielle, Conférence sur l\'intelligence artificielle, Conférence sur l\'intelligence artificielle',
     description2:
-      "Conférence sur l'intelligence artificielle, Conférence sur l'intelligence artificielle, Conférence sur l'intelligence artificielle, Conférence sur l'intelligence artificielle",
-    image: "",
+      'Conférence sur l\'intelligence artificielle, Conférence sur l\'intelligence artificielle, Conférence sur l\'intelligence artificielle, Conférence sur l\'intelligence artificielle',
+    image: '',
   },
   {
     id: 2,
-    date: new Date("2020/10/15"),
-    title: "Introduction à l'intelligence artificielle",
-    place: "Auditorium",
+    date: new Date('2020/10/15'),
+    title: 'Introduction à l\'intelligence artificielle',
+    place: 'Auditorium',
     description:
-      "Présentation sur l'intelligence artificielle, Présentation sur l'intelligence artificielle, Présentation sur l'intelligence artificielle, Présentation sur l'intelligence artificielle",
+      'Présentation sur l\'intelligence artificielle, Présentation sur l\'intelligence artificielle, Présentation sur l\'intelligence artificielle, Présentation sur l\'intelligence artificielle',
     description2:
-      "Présentation sur l'intelligence artificielle, Présentation sur l'intelligence artificielle, Présentation sur l'intelligence artificielle, Présentation sur l'intelligence artificielle",
-    image: "",
+      'Présentation sur l\'intelligence artificielle, Présentation sur l\'intelligence artificielle, Présentation sur l\'intelligence artificielle, Présentation sur l\'intelligence artificielle',
+    image: '',
   },
   {
     id: 3,
-    date: new Date("2020/10/12"),
-    title: "Recherche en IA à Polytechnique Montréal",
-    place: "Auditorium",
+    date: new Date('2020/10/12'),
+    title: 'Recherche en IA à Polytechnique Montréal',
+    place: 'Auditorium',
     description:
-      "Présentation sur le travail des chercheurs à Poly, Présentation sur le travail des chercheurs à Poly, Présentation sur le travail des chercheurs à Poly, Présentation sur le travail des chercheurs à Poly",
+      'Présentation sur le travail des chercheurs à Poly, Présentation sur le travail des chercheurs à Poly, Présentation sur le travail des chercheurs à Poly, Présentation sur le travail des chercheurs à Poly',
     description2:
-      "Présentation sur le travail des chercheurs à Poly, Présentation sur le travail des chercheurs à Poly, Présentation sur le travail des chercheurs à Poly, Présentation sur le travail des chercheurs à Poly",
-    image: "",
+      'Présentation sur le travail des chercheurs à Poly, Présentation sur le travail des chercheurs à Poly, Présentation sur le travail des chercheurs à Poly, Présentation sur le travail des chercheurs à Poly',
+    image: '',
   },
   {
     id: 4,
-    date: new Date("2020/10/30"),
-    title: "Workshop #1",
-    place: "Auditorium",
+    date: new Date('2020/10/30'),
+    title: 'Workshop #1',
+    place: 'Auditorium',
     description:
-      "Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla",
+      'Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla',
     description2:
-      "Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla",
-    image: "",
+      'Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla',
+    image: '',
   },
   {
     id: 5,
-    date: new Date("2020/10/27"),
-    title: "Journée d'informations pour recrutement - spécialisé PolyAI",
-    place: "Auditorium",
+    date: new Date('2020/10/27'),
+    title: 'Journée d\'informations pour recrutement - spécialisé PolyAI',
+    place: 'Auditorium',
     description:
-      "Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla",
+      'Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla',
     description2:
-      "Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla",
-    image: "",
+      'Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla',
+    image: '',
   },
   {
     id: 6,
-    date: new Date("2020/12/09"),
-    title: "Workshop #1",
-    place: "Auditorium",
+    date: new Date('2020/12/09'),
+    title: 'Workshop #1',
+    place: 'Auditorium',
     description:
-      "Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla",
+      'Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla',
     description2:
-      "Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla",
-    image: "",
+      'Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla',
+    image: '',
   },
   {
     id: 7,
-    date: new Date("2020/12/08"),
-    title: "Workshop #1",
-    place: "Auditorium",
+    date: new Date('2020/12/08'),
+    title: 'Workshop #1',
+    place: 'Auditorium',
     description:
-      "Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla",
+      'Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla',
     description2:
-      "Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla",
-    image: "",
+      'Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla',
+    image: '',
   },
   {
     id: 8,
-    date: new Date("2020/12/05"),
-    title: "Workshop #1",
-    place: "Auditorium",
+    date: new Date('2020/12/05'),
+    title: 'Workshop #1',
+    place: 'Auditorium',
     description:
-      "Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla",
+      'Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla',
     description2:
-      "Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla",
-    image: "",
+      'Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla',
+    image: '',
   },
 ];
 
-const dateSort = (a: Event, b: Event) => {
+const dateSort = (a: Event, b: Event) : number => {
   return a.date.getTime() - b.date.getTime();
 };
 
-const dateCondition = (eventDate: Date) => {
+const dateCondition = (eventDate: Date) : boolean => {
   const currentDate = new Date();
   if (eventDate.getMonth() !== currentDate.getMonth()) {
     return true;
@@ -125,26 +125,26 @@ const dateCondition = (eventDate: Date) => {
   }
 };
 
-const generator = (month: number) => {
-  return function () {
-    let filteredByMonth = eventsData.filter(function (evenement) {
+const generator = (month: number) : () => Event[] => {
+  return () => {
+    const eventsByMonth = eventsData.filter((event) =>{
       return (
-        evenement.date.getMonth() === month && dateCondition(evenement.date)
+        event.date.getMonth() === month && dateCondition(event.date)
       );
     });
-    filteredByMonth.sort(dateSort);
-    return filteredByMonth;
+    eventsByMonth.sort(dateSort);
+    return eventsByMonth;
   };
 };
 
-const SEPTEMBER = 8,
-  OCTOBER = 9,
-  NOVEMBER = 10,
-  DECEMBER = 11;
+const SEPTEMBER = 8;
+const OCTOBER = 9;
+const NOVEMBER = 10;
+const DECEMBER = 11;
 
 export const autumnEvents = [
   {
-    month: "Septembre",
+    month: 'Septembre',
     events: () => {
       const septemberEvents = generator(SEPTEMBER);
       return septemberEvents();
@@ -152,7 +152,7 @@ export const autumnEvents = [
   },
 
   {
-    month: "Octobre",
+    month: 'Octobre',
     events: () => {
       const octoberEvents = generator(OCTOBER);
       return octoberEvents();
@@ -160,7 +160,7 @@ export const autumnEvents = [
   },
 
   {
-    month: "Novembre",
+    month: 'Novembre',
     events: () => {
       const novemberEvents = generator(NOVEMBER);
       return novemberEvents();
@@ -168,7 +168,7 @@ export const autumnEvents = [
   },
 
   {
-    month: "Décembre",
+    month: 'Décembre',
     events: () => {
       const decemberEvents = generator(DECEMBER);
       return decemberEvents();
@@ -176,14 +176,14 @@ export const autumnEvents = [
   },
 ];
 
-export const formatDate = (dateObj: Date) => {
+export const formatDate = (date: Date) : string => {
   const options = {
-    weekday: "long",
-    year: "numeric",
-    month: "long",
-    day: "numeric",
+    weekday: 'long',
+    year: 'numeric',
+    month: 'long',
+    day: 'numeric',
   };
-  return new Intl.DateTimeFormat("fr", options).format(dateObj);
+  return new Intl.DateTimeFormat('fr', options).format(date);
 };
 
 export default eventsData;

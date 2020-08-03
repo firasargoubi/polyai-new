@@ -1,6 +1,7 @@
 .section-calendar {
   width: 100%;
   padding-top: 8rem;
+  background-color: #f3f7f3;
 }
 
 .circle {
@@ -21,6 +22,10 @@
   position: relative;
 }
 
+.heading-calendar {
+  margin-bottom: 4rem;
+}
+
 .details {
   font-weight: 600;
   width: 20%;
@@ -39,7 +44,7 @@
 }
 
 .vertical-timeline-element-title,
-.vertical-timeline-element-subtitle{
+.vertical-timeline-element-subtitle {
   text-align: center;
 }
 

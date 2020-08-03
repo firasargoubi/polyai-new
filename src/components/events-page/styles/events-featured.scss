@@ -15,7 +15,6 @@
 /*************************************/
 
 .section-featured {
-  background-color: #f3f7f3;
   width: 100%;
   padding: 8rem 0;
 }
@@ -28,7 +27,7 @@
   text-align: center;
   width: 70%;
   margin-left: 15%;
-  font-size: 2vh;
+  font-size: 1.5rem;
   font-weight: 300;
   color: #555;
   margin-bottom: 5rem;
@@ -46,15 +45,15 @@
   text-align: left;
   padding-left: 3%;
   position: relative;
-  background-color: #fff;
+  background-color: #f3f7f3;
 }
 
 .section-featured-text {
-  font-size: 1.8vh;
+  font-size: 1.05rem;
   line-height: 160%;
   font-weight: 300;
   padding: 4rem 3rem 0 2rem;
-  margin-bottom: 6vh;
+  margin-bottom: 3.5rem;
 }
 
 
@@ -132,7 +131,7 @@
   }
 
   .section-featured-text {
-    margin-bottom: 4vh;
+    margin-bottom: 3.2rem;
   }
 }
 
