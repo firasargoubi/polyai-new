@@ -38,21 +38,21 @@ class EventsCalendar extends React.Component<
   renderElement(data: Event, key: number) {
     return (
       <VerticalTimelineElement
-        className='vertical-timeline-element--work'
+        className="vertical-timeline-element--work"
         iconStyle={{ background: '#ef4852', color: '#fff' }}
         key={key}
         contentStyle={{ borderTop: '3px solid #ef4852' }}
       >
-        <h3 className='vertical-timeline-element-title'>{data.title}</h3>
-        <h4 className='vertical-timeline-element-subtitle'>{data.place}</h4>
-        <h4 className='vertical-timeline-element-subtitle'>
+        <h3 className="vertical-timeline-element-title">{data.title}</h3>
+        <h4 className="vertical-timeline-element-subtitle">{data.place}</h4>
+        <h4 className="vertical-timeline-element-subtitle">
           {formatDate(data.date)}
         </h4>
-        <div onClick={() => this.toggle(key)} className='details'>
+        <div onClick={() => this.toggle(key)} className="details">
           voir&nbsp;
           <FontAwesomeIcon
             icon={this.state.collapse === key ? faMinus : faPlus}
-            className='polyai-red'
+            className="polyai-red"
           />
         </div>
         <Collapse isOpen={this.state.collapse === key}>
@@ -64,19 +64,19 @@ class EventsCalendar extends React.Component<
 
   render() {
     return (
-      <section className='section-calendar'>
-        <h2 className='heading-calendar'>{this.props.calendarHeading}</h2>
+      <section className="section-calendar">
+        <h2 className="heading-calendar">{this.props.calendarHeading}</h2>
         <VerticalTimeline>
           {autumnEvents.map((data: any, key: number) => {
             return (
               <div key={key}>
                 {data.events().length > 0 && (
                   <div
-                    className='circle'
+                    className="circle"
                     style={
                       data.month === 'Septembre' ? { marginTop: '-2rem' } : {}
                     }
-                    data-aos='fade-right'
+                    data-aos="fade-right"
                   >
                     {data.month}
                   </div>
