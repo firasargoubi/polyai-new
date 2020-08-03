@@ -1,8 +1,14 @@
-## processus de développement chez PolyAI
+# Processus de développement d'application Web chez PolyAI
 Bienvenue dans l'équipe! 
 
-## Dépendances
-Il faut que vous installiez tout ça sur votre ordinateur avant de commencer!
+![Staging](https://github.com/PolyHx/website-polyai/workflows/Deployement/badge.svg?branch=master)
+![Production](https://github.com/PolyHx/website-polyai/workflows/Deployement/badge.svg?branch=production)
+
+Sur la branche actuelle:
+![TSLint and tests](https://github.com/PolyHx/website-polyai/workflows/Lint%20and%20test/badge.svg)
+
+## IDE, outils, frameworks et autres dépendances 
+Il faut que vous installiez tout ça sur votre ordinateur avant de pouvoir commencer à programmer!
 
 - node.js: https://nodejs.org/en/ (12.18)
 - nodemon: https://www.npmjs.com/package/nodemon
@@ -11,27 +17,27 @@ Il faut que vous installiez tout ça sur votre ordinateur avant de commencer!
 - git bash: https://git-scm.com/downloads
 - tslint (il faut vs code avant): https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-typescript-tslint-plugin
 
-## Étapes avant de partir le serveur pour la première fois (sinon skippez)
-navigez dans la racine du projet (où il y a le fichier package.json) et exécutez cette commande dans un terminal:
+## Étapes avant de démarrer le serveur pour la première fois (ou après installation de nouvelles dépendances)
+Navigez dans la racine du projet (où se situe le fichier package.json) et exécutez cette commande dans un terminal:
 `npm install`
 
 ## Partir le serveur
-executez cette commande dans un terminal (dans le répertoire du projet):
+Executez cette commande dans un terminal (dans le répertoire du projet):
 `npm start`
 
 une page s'ouvrira automatiquement à `http://localhost:3000/`
 
 ## Run les tests
-Exécutez
+Exécutez la commande
 `npm test`
 pour rouler les tests!
 
 ## TSLint
-Exécuter 
+Exécuter
 `npm run lint` 
 pour lancer TSLint.
 
-Exécuter 
+Exécuter la commande 
 `npm run lint-fix` 
 pour régler automatiquement certaines erreurs de lint.
 
@@ -59,7 +65,6 @@ Vous devez coder dans une langue et une seule. Nous vous recommandons d'écrire 
 Les pull requests et les commits se font aussi en anglais!
 
 ## Autres standards
-
 Priorisez le plus possible l'utilisation de [composants fonctionnels](https://fr.reactjs.org/docs/hooks-state.html) et les [hooks](https://fr.reactjs.org/docs/hooks-overview.html)
 
 Préférer utiliser la [composition](https://fr.reactjs.org/docs/composition-vs-inheritance.html) au lieu de l'héritage pour réutiliser du code, sinon, factoriser en plus petits composants
@@ -82,12 +87,17 @@ Une fonction devrait avoir 3 paramètres ou moins.
 
 Évitez la duplication de code.
 
-## Guidelines pour Git
+## Guidelines pour Github
+
+### Git
+
 Une seule fonctionnalité par branche.
 
-Une branche fonctionnalité devrait se nommer feature/nom-du-feature.
+Les noms des branches ne doivent pas contenir d'accents ou de majuscules.
 
-Une branche correction de bogue devrait se nommer outfix/nom-du-bug.
+Une branche fonctionnalité devrait se nommer feature/_id-de-l'issue_/_nom-du-feature_.
+
+Une branche correction de bogue devrait se nommer bugfix/_id-de-l'issue_/_nom-du-bug_.
 
 Les messages de commit doivent être concis et significatifs. Ne mettez pas des messages trop long ou trop courts. On devrait être capable de comprendre ce que le commit fait sans lire les changements.
 
@@ -96,6 +106,16 @@ Vous devez garder le même courriel, peu importe l'ordinateur que vous utilisez.
 Nous vous recommandons fortement de suivre le [Github-Flow](https://guides.github.com/introduction/flow/). [Lecture suggérée](http://scottchacon.com/2011/08/31/github-flow.html)
 
 Si vous n'êtes pas familiers avec Git et le fonctionnement des branches, nous vous recommandons fortement d'explorer ce guide intéractif.
+
+### Issues
+
+Pour les tâches principale, respecter la nomenclature:
+
+[Sprint _numéro-de-sprint_] Titre
+
+Les tâches secondaires sont elles nommées:
+
+(_id-de-la-tâche-principale-liée_) Titre
 
 ## Lecture suggéré
 [article sur composants fonctionnels et différentes utilisations](https://www.robinwieruch.de/react-function-component)
