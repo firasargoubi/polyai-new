@@ -9,7 +9,7 @@ import {
 } from 'react-vertical-timeline-component';
 import 'react-vertical-timeline-component/style.min.css';
 import { Collapse } from 'reactstrap';
-import { autumnEvents, Event, formatDate } from '../resources/events-data-v2';
+import { autumnEvents, Event, formatDate, MonthBlock } from '../resources/events-data';
 import '../styles/events-calendar.scss';
 
 interface EventsCalendarProps {
@@ -67,7 +67,7 @@ class EventsCalendar extends React.Component<
       <section className="section-calendar">
         <h2 className="heading-calendar">{this.props.calendarHeading}</h2>
         <VerticalTimeline>
-          {autumnEvents.map((data: any, key: number) => {
+          {autumnEvents.map((data: MonthBlock, key: number) => {
             return (
               <div key={key}>
                 {data.events().length > 0 && (

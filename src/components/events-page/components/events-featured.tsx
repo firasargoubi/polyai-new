@@ -1,6 +1,6 @@
 import React, { FunctionComponent } from 'react';
 import { Col, Container, Row } from 'reactstrap';
-import eventsData from '../resources/events-data-v2';
+import eventsData from '../resources/events-data';
 import '../styles/events-featured.scss';
 import '../styles/events-page.scss';
 

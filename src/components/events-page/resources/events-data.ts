@@ -112,11 +112,11 @@ const eventsData: Event[] = [
   },
 ];
 
-const dateSort = (a: Event, b: Event) : number => {
+export const dateSort = (a: Event, b: Event) : number => {
   return a.date.getTime() - b.date.getTime();
 };
 
-const dateCondition = (eventDate: Date) : boolean => {
+export const dateCondition = (eventDate: Date) : boolean => {
   const currentDate = new Date();
   if (eventDate.getMonth() !== currentDate.getMonth()) {
     return true;
@@ -127,9 +127,9 @@ const dateCondition = (eventDate: Date) : boolean => {
   }
 };
 
-const generator = (month: number) : () => Event[] => {
-  return () => {
-    const eventsByMonth = eventsData.filter((event) =>{
+export const generator = (events: Event[], month: number) : () => Event[] => {
+  return (): Event[] => {
+    const eventsByMonth = events.filter((event) =>{
       return (
         event.date.getMonth() === month && dateCondition(event.date)
       );
@@ -144,35 +144,40 @@ const OCTOBER = 9;
 const NOVEMBER = 10;
 const DECEMBER = 11;
 
+export interface MonthBlock {
+  month: string;
+  events: () => Event[];
+}
+
 export const autumnEvents = [
   {
     month: 'Septembre',
-    events: () => {
-      const septemberEvents = generator(SEPTEMBER);
+    events: (): Event[] => {
+      const septemberEvents = generator(eventsData, SEPTEMBER);
       return septemberEvents();
     },
   },
 
   {
     month: 'Octobre',
-    events: () => {
-      const octoberEvents = generator(OCTOBER);
+    events: (): Event[] => {
+      const octoberEvents = generator(eventsData, OCTOBER);
       return octoberEvents();
     },
   },
 
   {
     month: 'Novembre',
-    events: () => {
-      const novemberEvents = generator(NOVEMBER);
+    events: (): Event[] => {
+      const novemberEvents = generator(eventsData, NOVEMBER);
       return novemberEvents();
     },
   },
 
   {
     month: 'Décembre',
-    events: () => {
-      const decemberEvents = generator(DECEMBER);
+    events: (): Event[] => {
+      const decemberEvents = generator(eventsData, DECEMBER);
       return decemberEvents();
     },
   },
