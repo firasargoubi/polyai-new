@@ -13,7 +13,7 @@ export interface Event {
 const eventsData: Event[] = [
   {
     id: 0,
-    date: new Date('2020/09/25'),
+    date: new Date('2020/09/05'),
     title: 'Compétition informatique CodeML',
     place: 'Auditorium',
     description:
@@ -116,22 +116,29 @@ export const dateSort = (a: Event, b: Event) : number => {
   return a.date.getTime() - b.date.getTime();
 };
 
-export const dateCondition = (eventDate: Date) : boolean => {
-  const currentDate = new Date();
-  if (eventDate.getMonth() !== currentDate.getMonth()) {
-    return true;
-  } else if (eventDate.getDate() >= currentDate.getDate()) {
-    return true;
-  } else {
+const ONE_DAY_MS = 86400000;
+
+export const dateHasPassed = (date: Date) : boolean => {
+  const currentDate: Date = new Date();
+  if (date.getTime() > currentDate.getTime() - ONE_DAY_MS) {
     return false;
+  } else {
+    return true;
   }
+};
+
+export const isToday = (date: Date): boolean => {
+  const today: Date = new Date();
+  return date.getDate() === today.getDate() &&
+  date.getMonth() === today.getMonth() &&
+  date.getFullYear() === today.getFullYear();
 };
 
 export const generator = (events: Event[], month: number) : () => Event[] => {
   return (): Event[] => {
-    const eventsByMonth = events.filter((event) =>{
+    const eventsByMonth: Event[] = events.filter((event) =>{
       return (
-        event.date.getMonth() === month && dateCondition(event.date)
+        event.date.getMonth() === month && !dateHasPassed(event.date)
       );
     });
     eventsByMonth.sort(dateSort);

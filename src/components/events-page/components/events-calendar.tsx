@@ -9,15 +9,16 @@ import {
 } from 'react-vertical-timeline-component';
 import 'react-vertical-timeline-component/style.min.css';
 import { Collapse } from 'reactstrap';
-import { autumnEvents, Event, formatDate, MonthBlock } from '../resources/events-data';
+import { autumnEvents, Event, formatDate, MonthBlock, isToday } from '../resources/events-data';
 import '../styles/events-calendar.scss';
 
 interface EventsCalendarProps {
   calendarHeading: string;
+  color: string;
 }
 
 class EventsCalendar extends React.Component<
-  { calendarHeading: string },
+  { calendarHeading: string, color: string },
   { collapse: number | null }
 > {
   constructor(props: EventsCalendarProps) {
@@ -39,14 +40,14 @@ class EventsCalendar extends React.Component<
     return (
       <VerticalTimelineElement
         className="vertical-timeline-element--work"
-        iconStyle={{ background: '#ef4852', color: '#fff' }}
+        iconStyle={{ background: `${this.props.color}`, color: '#fff' }}
         key={key}
-        contentStyle={{ borderTop: '3px solid #ef4852' }}
+        contentStyle={{ borderTop: `3px solid ${this.props.color}` }}
       >
         <h3 className="vertical-timeline-element-title">{data.title}</h3>
         <h4 className="vertical-timeline-element-subtitle">{data.place}</h4>
         <h4 className="vertical-timeline-element-subtitle">
-          {formatDate(data.date)}
+          {isToday(data.date) ? `Aujourd'hui` : formatDate(data.date)}
         </h4>
         <div onClick={() => this.toggle(key)} className="details">
           voir&nbsp;
