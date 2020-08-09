@@ -6,31 +6,30 @@
     background-color: #FF0055;
     align-items: center;
     padding: 0px;
-    height: 5em;
+    height: 6vh;
 
 }
     .brand{
         grid-area: brand;
-        padding-left: 1em;
+        padding-left: 2vh;
     }
 
     .routes{
         grid-area: routes;
-        padding-right: 5em;
+        padding-right: 2vh;
     }
 
 .nav-link{
     text-decoration: none;
     display: inline;
     padding-bottom: 0px;
-    font-size: calc(6px + 2vmin);
+    font-size: calc(4px + 2vmin);
     color: white;
-    padding-right: 1em;
+    padding-right: 2vh;
     transition: 0.3s;
     opacity: 1;
     
 }
-
 
 .nav-link:hover{
     opacity: 0.6;
@@ -41,12 +40,4 @@
     font-style: bold;
 }
 
-body { padding-top: 5em; }
-
-.switch-wrapper {
-  position: relative;
-}
- 
-.switch-wrapper > body {
-  position: absolute;
-}
+body { padding-top: 6vh; }
