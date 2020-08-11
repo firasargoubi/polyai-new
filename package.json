@@ -7,8 +7,6 @@
         "@fortawesome/fontawesome-svg-core": "^1.2.30",
         "@fortawesome/free-solid-svg-icons": "^5.14.0",
         "@fortawesome/react-fontawesome": "^0.1.11",
-        "@testing-library/jest-dom": "^4.2.4",
-        "@testing-library/react": "^9.5.0",
         "@testing-library/user-event": "^7.2.1",
         "@types/aos": "^3.0.3",
         "@types/jest": "^24.9.1",
@@ -19,6 +17,7 @@
         "@types/reactstrap": "^8.5.0",
         "aos": "^2.3.4",
         "bootstrap": "^4.5.0",
+        "intersection-observer": "^0.11.0",
         "node-sass": "^4.14.1",
         "react": "^16.13.1",
         "react-bootstrap": "^1.2.2",
@@ -53,6 +52,9 @@
         ]
     },
     "devDependencies": {
+        "@testing-library/dom": "^7.22.1",
+        "@testing-library/jest-dom": "^4.2.4",
+        "@testing-library/react": "^9.5.0",
         "prettier": "^2.0.5",
         "tslint": "^6.1.2",
         "tslint-config-prettier": "^1.18.0",
