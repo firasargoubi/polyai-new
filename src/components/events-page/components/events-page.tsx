@@ -1,5 +1,5 @@
 import React, { FunctionComponent } from 'react';
-import eventsData from './../resources/events-data';
+import eventsData, { autumnEvents } from './../resources/events-data';
 import EventsCalendar from './events-calendar';
 import EventsFeatured from './events-featured';
 import EventsHero from './events-hero';
@@ -19,6 +19,7 @@ const EventsPage: FunctionComponent = () => {
             <EventsCalendar
                 calendarHeading="Calendrier de la session"
                 color="#ef4852"
+                events= {autumnEvents}
             />
         </div>
     );

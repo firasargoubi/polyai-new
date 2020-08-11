@@ -2,9 +2,10 @@ import {
     dateHasPassed,
     dateSort,
     Event,
+    formatDate,
     generator,
-    isToday,
-} from './events-data';
+    isToday
+} from '../resources/events-data';
 
 describe('dateSort', () => {
     test('Difference in ms between two dates is one day, param1 < param2', () => {

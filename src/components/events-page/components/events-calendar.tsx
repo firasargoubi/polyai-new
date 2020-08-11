@@ -10,7 +10,6 @@ import {
 import 'react-vertical-timeline-component/style.min.css';
 import { Collapse } from 'reactstrap';
 import {
-    autumnEvents,
     Event,
     formatDate,
     isToday,
@@ -21,10 +20,11 @@ import '../styles/events-calendar.scss';
 interface EventsCalendarProps {
     calendarHeading: string;
     color: string;
+    events: MonthBlock[];
 }
 
 class EventsCalendar extends React.Component<
-    { calendarHeading: string; color: string },
+    { calendarHeading: string; color: string; events: MonthBlock[] },
     { collapse: number | null }
 > {
     constructor(props: EventsCalendarProps) {
@@ -50,13 +50,13 @@ class EventsCalendar extends React.Component<
                 key={key}
                 contentStyle={{ borderTop: `3px solid ${this.props.color}` }}
             >
-                <h3 className="vertical-timeline-element-title">
+                <h3 data-testid="title" className="vertical-timeline-element-title">
                     {data.title}
                 </h3>
-                <h4 className="vertical-timeline-element-subtitle">
+                <h4 data-testid="place" className="vertical-timeline-element-subtitle">
                     {data.place}
                 </h4>
-                <h4 className="vertical-timeline-element-subtitle">
+                <h4 data-testid="date" className="vertical-timeline-element-subtitle">
                     {isToday(data.date) ? `Aujourd'hui` : formatDate(data.date)}
                 </h4>
                 <div onClick={() => this.toggle(key)} className="details">
@@ -67,7 +67,7 @@ class EventsCalendar extends React.Component<
                     />
                 </div>
                 <Collapse isOpen={this.state.collapse === key}>
-                    <p>{data.description}</p>
+                    <p data-testid="description" >{data.description}</p>
                 </Collapse>
             </VerticalTimelineElement>
         );
@@ -76,18 +76,19 @@ class EventsCalendar extends React.Component<
     render() {
         return (
             <section className="section-calendar">
-                <h2 className="heading-calendar">
+                <h2 data-testid="heading"
+                className="heading-calendar">
                     {this.props.calendarHeading}
                 </h2>
                 <VerticalTimeline>
-                    {autumnEvents.map((data: MonthBlock, key: number) => {
+                    {this.props.events.map((data: MonthBlock, key: number) => {
                         return (
                             <div key={key}>
                                 {data.events().length > 0 && (
                                     <div
                                         className="circle"
                                         style={
-                                            data.month === 'Septembre'
+                                            key === 0
                                                 ? { marginTop: '-2rem' }
                                                 : {}
                                         }

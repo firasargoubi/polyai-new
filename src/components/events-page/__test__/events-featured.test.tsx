@@ -2,9 +2,9 @@ import '@testing-library/jest-dom/extend-expect';
 import { render } from '@testing-library/react';
 import 'intersection-observer';
 import React from 'react';
-import codeML from '../../../../images/codeML.jpeg';
-import { Event } from '../../resources/events-data';
-import EventsFeatured from '../events-featured';
+import codeML from '../../../images/codeML.jpeg';
+import EventsFeatured from '../components/events-featured';
+import { Event } from '../resources/events-data';
 
 describe('EventsFeatured', () => {
     const event: Event = {

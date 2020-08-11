@@ -2,7 +2,7 @@ import '@testing-library/jest-dom/extend-expect';
 import { render } from '@testing-library/react';
 import 'intersection-observer';
 import React from 'react';
-import EventsHero from '../events-hero';
+import EventsHero from '../components/events-hero';
 
 describe('EventsHero', () => {
     test('renders EventsHero heading', () => {
