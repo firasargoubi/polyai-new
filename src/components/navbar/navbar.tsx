@@ -22,13 +22,11 @@ const NavbarComponent: FunctionComponent = () => {
                     <NavLink exact={true} to={'/'} className='nav-link' activeClassName='selected'>Home</NavLink>
                     <NavLink to={'/contact'} className='nav-link' activeClassName='selected'>Contact</NavLink>
                     <NavLink to={'/about'} className='nav-link' activeClassName='selected'>About</NavLink>
-                    <NavLink to={'/about'} className='nav-link' activeClassName='selected'>About</NavLink>
-                    <NavLink to={'/about'} className='nav-link' activeClassName='selected'>About</NavLink>
-                    <NavLink to={'/about'} className='nav-link' activeClassName='selected'>About</NavLink>
                 </div>
             </Navbar>
             <AnimatePresence>
                 <Switch>
+                    {/* TODO replace temp routes and components */}
                         <Route exact={true} path='/' component={HomeComponent} />
                         <Route path='/contact' component={ExampleComponent} />
                         <Route path='/about' component={AboutComponent} />
