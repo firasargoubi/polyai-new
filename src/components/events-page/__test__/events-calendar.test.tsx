@@ -54,7 +54,7 @@ describe('EventsCalendar', () => {
         );
         let index = 0;
         testingEvents.forEach((month: MonthBlock) => {
-            const events = month.events();
+            const events: Event[] = month.events();
             events.forEach((event: Event) => {
                 expect(getAllByTestId('title')[index]).toHaveTextContent(event.title);
                 expect(getAllByTestId('place')[index]).toHaveTextContent(event.place);
