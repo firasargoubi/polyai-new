@@ -1,11 +1,6 @@
 import {motion} from 'framer-motion';
 import React, { FunctionComponent } from 'react';
 
-// interface ExampleComponentProps {
-//     title: string;
-//     function: () => void;
-// }
-
 const ExampleComponent: FunctionComponent = () => {
     return (
         <motion.div
