@@ -1,4 +1,5 @@
 import React, { FunctionComponent } from 'react';
+import backgroundImage from '../../../images/qui-sommes-nous-background.jpeg';
 import '../styles/qui-sommes-nous.scss';
 
 interface AccueilQuiSommesNousProps {
@@ -8,7 +9,10 @@ interface AccueilQuiSommesNousProps {
 const AccueilQuiSommesNous: FunctionComponent<AccueilQuiSommesNousProps> = (props) => {
     return (
         
-        <div className=""/>
+        <section className="background-image">
+
+        <img src={backgroundImage} alt="computer"/>
+        </section>
     );
 };
 
