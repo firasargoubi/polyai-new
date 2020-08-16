@@ -11,7 +11,7 @@ const AccueilPage: FunctionComponent = () => {
     <div className="accueil-page">
       <h2>There would be a navbar at the top</h2>
       <AccueilHero property=""/>
-       <AccueilQuiSommesNous property=""/> 
+      <AccueilQuiSommesNous property=""/> 
       <Separator property=""/>
       <AccueilNotreEquipe property=""/>
       <AccueilPartenaires property=""/>
