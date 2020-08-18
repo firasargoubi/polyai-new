@@ -1,3 +1,4 @@
+@import 'src/styles/constants';
 
 .wrapper{
     display: grid;
@@ -6,12 +7,16 @@
     background-color: #FF0055;
     align-items: center;
     padding: 0px;
-    height: 6vh;
+    height: $navbar_height;
 
 }
     .brand{
         grid-area: brand;
         padding-left: 2vh;
+
+        svg {
+            height: $navbar_height;
+        }
     }
 
     .routes{
@@ -40,4 +45,4 @@
     font-style: bold;
 }
 
-body { padding-top: 6vh; }
+body { padding-top: $navbar_height; }
