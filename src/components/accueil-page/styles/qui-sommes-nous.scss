@@ -36,26 +36,19 @@ img {
   letter-spacing: -0.2rem;
   grid-column: 1/2;
   margin-top: -1rem;
+  margin-right: 1.5rem;
 
 }
 .text-grid div:nth-child(4) {
   grid-column: 2/9;
-
+  width: 80%;
   font-size: 1.8rem;
 }
 
 
 
 
-@media only screen and (max-width: 2400px) {
-  
 
-  .text-grid div:nth-child(4) {
-    padding-left: 1.5rem;
-    width: 80%;
-  }
-  
-  }
 @media only screen and (max-width: 1600px) {
   
   .text-grid {
