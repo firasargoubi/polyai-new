@@ -5,7 +5,7 @@ import {Navbar} from 'reactstrap';
 import AboutComponent from '../about/about';
 import EventsPage from '../events-page/components/events-page';
 import ExampleComponent from '../example-component/example-component';
-import HomeComponent from '../home/home';
+import AccueilPage from '../accueil-page/components/accueil-page';
 import { ReactComponent as LogoSvg} from './../../images/logo_polyai_blanc.svg';
 import './navbar.scss';
 
@@ -29,7 +29,7 @@ const NavbarComponent: FunctionComponent = () => {
             <AnimatePresence>
                 <Switch>
                     {/* TODO replace temp routes and components */}
-                        <Route exact={true} path="/" component={HomeComponent} />
+                        <Route exact={true} path="/" component={AccueilPage} />
                         <Route path="/evenements" component={EventsPage} />
                         <Route path="/contact" component={ExampleComponent} />
                         <Route path="/about" component={AboutComponent} />
