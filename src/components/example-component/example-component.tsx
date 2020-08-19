@@ -1,13 +1,15 @@
+import {motion} from 'framer-motion';
 import React, { FunctionComponent } from 'react';
 
-interface ExampleComponentProps {
-    title: string;
-    function: () => void;
-}
-
-const ExampleComponent: FunctionComponent<ExampleComponentProps> = (props) => {
+const ExampleComponent: FunctionComponent = () => {
     return (
-        <p>{props.title}</p>
+        <motion.div
+        initial={{opacity: 0}}
+        exit={{opacity: 0}}
+        animate={{opacity: 1}}
+        >
+            <p>this is example</p>
+        </motion.div>
     );
 };
 

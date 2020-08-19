@@ -1,0 +1,30 @@
+h2 {
+    font-weight: 300;
+    letter-spacing: 0.2rem;
+    color: #555;
+    font-size: 2.7rem;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+@media (max-width: 991.98px) {
+    h2 {
+        font-size: 2.4rem;
+    }
+}
+
+@media (max-width: 575.98px) {
+    h2 {
+        font-size: 2.2rem;
+    }
+}
+
+h2:after {
+    display: block;
+    height: 0.1rem;
+    background-color: #ef4852;
+    content: '';
+    width: 7rem;
+    margin: 0 auto;
+    margin-top: 2rem;
+}
