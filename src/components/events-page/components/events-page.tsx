@@ -1,5 +1,5 @@
-import React, { FunctionComponent } from 'react';
 import {motion} from 'framer-motion';
+import React, { FunctionComponent } from 'react';
 import eventsData, { autumnEvents } from './../resources/events-data';
 import EventsCalendar from './events-calendar';
 import EventsFeatured from './events-featured';

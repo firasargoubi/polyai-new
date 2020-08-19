@@ -10,7 +10,7 @@ import './home.scss';
 // placeholder home component
 const HomeComponent: FunctionComponent = () => {
     return (
-        <motion.div className='home-container'
+        <motion.div className="home-container"
         initial={{opacity: 0}}
         exit={{opacity: 0}}
         animate={{opacity: 1}}

@@ -4,8 +4,8 @@ import './footer.scss';
 
 const FooterComponent: FunctionComponent = () => {
     return (
-            <div className='footer-wrapper'>
-                <div className='copyright'>
+            <div className="footer-wrapper">
+                <div className="copyright">
                 © 2020 POLYHX/POLYAI
                 </div>
 
@@ -13,7 +13,7 @@ const FooterComponent: FunctionComponent = () => {
                 <LogoSvg/>
                 </div>
 
-                <div className='social-media'>
+                <div className="social-media">
                     facebook/discord/twitter
                 </div>
             </div>
