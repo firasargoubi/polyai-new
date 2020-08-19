@@ -1,4 +1,5 @@
 import React, { FunctionComponent } from 'react';
+import {motion} from 'framer-motion';
 import eventsData, { autumnEvents } from './../resources/events-data';
 import EventsCalendar from './events-calendar';
 import EventsFeatured from './events-featured';
@@ -6,8 +7,12 @@ import EventsHero from './events-hero';
 
 const EventsPage: FunctionComponent = () => {
     return (
-        <div className="events-page">
-            <h2>There would be a navbar at the top</h2>
+        <motion.div
+        initial={{opacity: 0}}
+        exit={{opacity: 0}}
+        animate={{opacity: 1}}
+        className="events-page"
+        >
             <EventsHero
                 heroHeading="Événements"
                 heroDescription="Conférence Jeremy Pinto 2019"
@@ -21,7 +26,7 @@ const EventsPage: FunctionComponent = () => {
                 color="#ef4852"
                 events= {autumnEvents}
             />
-        </div>
+        </motion.div>
     );
 };
 
