@@ -1,0 +1,49 @@
+
+Form{
+    //background-color:red;
+    box-sizing: border-box;
+
+   Label{
+       font-family:"Open Sans";
+       font-weight:bold;
+       font-size:14px;
+   }
+
+    input, select,textarea{
+       margin-bottom:1em;
+       box-sizing:border-box;
+       border:none !important;
+   }
+
+   textarea{
+       margin-bottom:2em;
+   }
+
+   Button{
+       font-size:16px!important;
+       border:none!important;
+       color:#FFFFFF;
+       transition-duration: 0.2s;
+       border-radius:1.25em;
+       background-color: #EF485D!important;
+       font-family:"Open Sans";
+   }
+
+    Button:hover {
+        background-color: #f0102c!important; /* Green */
+    }
+
+    .error-email{
+            color:#f0102c;
+            font-family:"Open Sans";
+            font-size:14px;
+            font-weight: bold;
+        }
+
+    .error-required{
+        color:#f0102c;
+        font-family:"Open Sans";
+        font-size:14px;
+        font-weight:bold;
+    }
+}
