@@ -1,15 +1,89 @@
-import React, { FunctionComponent } from 'react';
+import 'bootstrap/dist/css/bootstrap.min.css';
+import React, { useState } from 'react';
+import {
+  Carousel,
+  CarouselControl,
+  CarouselIndicators,
+  CarouselItem
+} from 'reactstrap';
+import estherPicture from '../../../images/esther.jpg';
+import fabriceAIPicture from '../../../images/fabrice.png';
+import jeremyPicture from '../../../images/jeremy.jpeg';
+import youcefPicture from '../../../images/youcef.jpeg';
 import '../styles/notre-equipe.scss';
 
-interface AccueilNotreEquipeProps {
-    property: string;
-}
+const items = [
+  {
+    src: youcefPicture,
+    position: 'dev',
+    name: 'Youcef Anis Dilmi',
+  },
+  {
+    src: fabriceAIPicture,
+    position: 'Ambassadeur',
+    name: 'FabriceAI',
+  },
+  {
+    src: estherPicture,
+    position: 'Présidente',
+    name: 'Esther',
+  },
+  {
+    src: jeremyPicture,
+    position: 'Événements',
+    name: 'Jérémy',
+  },
+];
 
-const AccueilNotreEquipe: FunctionComponent<AccueilNotreEquipeProps> = (props) => {
+const Example = () => {
+  const [activeIndex, setActiveIndex] = useState(0);
+  const [animating, setAnimating] = useState(false);
+
+  const next = () => {
+    if (animating) return;
+    const nextIndex = activeIndex === items.length - 1 ? 0 : activeIndex + 1;
+    setActiveIndex(nextIndex);
+  };
+
+  const previous = () => {
+    if (animating) return;
+    const nextIndex = activeIndex === 0 ? items.length - 1 : activeIndex - 1;
+    setActiveIndex(nextIndex);
+  };
+
+  const goToIndex = (newIndex: number) => {
+    if (animating) return;
+    setActiveIndex(newIndex);
+  };
+
+  const slides = items.map((item) => {
     return (
-        
-        <div className=""/>
+      <CarouselItem
+        onExiting={() => setAnimating(true)}
+        onExited={() => setAnimating(false)}
+        key={item.src}
+      > 
+        <div className="member-card">
+        <div className="member-position">{item.position}</div>
+        <img className="member-portrait" src={item.src}/>
+        <div className="member-name">{item.name}</div>
+        </div>
+      </CarouselItem>
     );
+  });
+
+  return (
+    <Carousel
+      activeIndex={activeIndex}
+      next={next}
+      previous={previous}
+    >
+      <CarouselIndicators items={items} activeIndex={activeIndex} onClickHandler={goToIndex} />
+      {slides}
+      <CarouselControl direction="prev" directionText="Previous" onClickHandler={previous} />
+      <CarouselControl direction="next" directionText="Next" onClickHandler={next} />
+    </Carousel>
+  );
 };
 
-export default AccueilNotreEquipe;
+export default Example;

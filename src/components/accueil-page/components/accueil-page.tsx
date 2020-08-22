@@ -13,7 +13,7 @@ const AccueilPage: FunctionComponent = () => {
       <AccueilHero property=""/>
       <AccueilQuiSommesNous property=""/> 
       <Separator property=""/>
-      <AccueilNotreEquipe property=""/>
+      <AccueilNotreEquipe/>
       <AccueilPartenaires property=""/>
     </div>
   );

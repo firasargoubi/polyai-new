@@ -9,11 +9,12 @@ img {
   clip-path: polygon(0 95%, 100% 50%, 100% 100%, 0 100%);
   position: absolute;
   right: 0;
-  bottom: 0rem;
+  bottom: 0;
+  margin-bottom: -5px;
   background-color: #fff;
 }
 
-.container {
+.container-hero {
   position: relative;
 }
 

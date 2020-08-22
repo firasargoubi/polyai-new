@@ -8,7 +8,7 @@ interface AccueilHeroProps {
 
 const AccueilHero: FunctionComponent<AccueilHeroProps> = (props) => {
     return (
-        <div className="container">
+        <div className="container-hero">
                     <img src={heroAccueil} alt="Data has a better idea"/>
                     <div className="triangle"/>
         </div>
