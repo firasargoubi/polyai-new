@@ -15,7 +15,7 @@ import '../styles/notre-equipe.scss';
 const items = [
   {
     src: youcefPicture,
-    position: 'dev',
+    position: 'Dev',
     name: 'Youcef Anis Dilmi',
   },
   {
@@ -30,7 +30,7 @@ const items = [
   },
   {
     src: jeremyPicture,
-    position: 'Événements',
+    position: 'Evénements',
     name: 'Jérémy',
   },
 ];
@@ -56,7 +56,7 @@ const Example = () => {
     setActiveIndex(newIndex);
   };
 
-  const slides = items.map((item) => {
+  const slides = items.map((item, key) => {
     return (
       <CarouselItem
         onExiting={() => setAnimating(true)}
@@ -73,16 +73,19 @@ const Example = () => {
   });
 
   return (
+      <>
+      <div className="heading">notre équipe</div>
     <Carousel
+    enableTouch={false}
       activeIndex={activeIndex}
       next={next}
       previous={previous}
     >
-      <CarouselIndicators items={items} activeIndex={activeIndex} onClickHandler={goToIndex} />
       {slides}
       <CarouselControl direction="prev" directionText="Previous" onClickHandler={previous} />
       <CarouselControl direction="next" directionText="Next" onClickHandler={next} />
     </Carousel>
+    </>
   );
 };
 
