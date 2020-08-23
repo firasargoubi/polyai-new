@@ -12,18 +12,18 @@ import './navbar.scss';
 const NavbarComponent: FunctionComponent = () => {
     return (
         <div>
-            <Navbar className="nav-wrapper" fixed="top" >
-                <div className="brand">
+            <Navbar className="custom-nav-wrapper" fixed="top" >
+                <div className="custom-navbar-brand">
                     <Link to={'/'} > 
                         <LogoSvg/>
                     </Link>
                 </div>
 
-                <div className="routes">
-                    <NavLink exact={true} to={'/'} className="nav-link" activeClassName="selected">Home</NavLink>
-                    <NavLink to={'/evenements'} className="nav-link" activeClassName="selected">Événements</NavLink>
-                    <NavLink to={'/contact'} className="nav-link" activeClassName="selected">Contact</NavLink>
-                    <NavLink to={'/about'} className="nav-link" activeClassName="selected">About</NavLink>
+                <div className="custom-navbar-routes">
+                    <NavLink exact={true} to={'/'} className="custom-nav-link" activeClassName="custom-navbar-selected">Home</NavLink>
+                    <NavLink to={'/evenements'} className="custom-nav-link" activeClassName="custom-navbar-selected">Événements</NavLink>
+                    <NavLink to={'/contact'} className="custom-nav-link" activeClassName="custom-navbar-selected">Contact</NavLink>
+                    <NavLink to={'/about'} className="custom-nav-link" activeClassName="custom-navbar-selected">About</NavLink>
                 </div>
             </Navbar>
             <AnimatePresence>
