@@ -39,7 +39,7 @@ return (
             }
     </FormGroup>
     <FormGroup>
-        <Label for='subject'>Sujet</Label>
+        <Label className="a-propos-label" for='subject'>Sujet</Label>
             <Input type='select' name='selectSubject' id='subject' innerRef={register({ required: true })}>
             <option>1</option>
             <option>2</option>
@@ -56,7 +56,7 @@ return (
                 || errors.message && errors.message.type === "required")
                 && <p className='error-required'> Veuillez remplir tous les champs</p>}
     </FormGroup>
-    <Button data-testid='submit-test' md={{}}>Submit</Button>
+    <Button className="btn-a-propos-submit" data-testid='submit-test' md={{}}>Submit</Button>
 </Form>);
   
 };
