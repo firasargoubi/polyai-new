@@ -27,16 +27,10 @@ Form {
     .btn-a-propos-submit:hover {
         background-color: #f0102c;
     }
-    .error-email {
-        color: #f0102c;
-        font-family: "Open Sans";
-        font-size: 14px;
-        font-weight: bold;
-    }
     .error-required {
+        border-color: #f0102c;
+    }
+    .error-message {
         color: #f0102c;
-        font-family: "Open Sans";
-        font-size: 14px;
-        font-weight: bold;
     }
 }
