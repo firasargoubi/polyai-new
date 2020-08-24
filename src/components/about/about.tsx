@@ -14,7 +14,7 @@ library.add(fab);
 
 const AboutComponent: FunctionComponent = () => {
     return (
-        <motion.div className="about-container"
+        <motion.div
         initial={{opacity: 0}}
         exit={{opacity: 0}}
         animate={{opacity: 1}}
