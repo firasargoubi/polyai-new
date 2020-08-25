@@ -1,6 +1,6 @@
 import React, { FunctionComponent } from 'react';
 import { Col,Container,Row } from 'reactstrap';
-import MissionDiv from '../missionDiv/missionDiv';
+import MissionDiv from '../mission-div/mission-div';
 import './mission.scss';
 
 const Mission: FunctionComponent = () => (

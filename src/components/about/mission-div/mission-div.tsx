@@ -1,6 +1,6 @@
 import React from 'react';
 import { Container} from "reactstrap";
-import './missionDiv.scss';
+import './mission-div.scss';
 
 interface MissionProps{
     name : string;

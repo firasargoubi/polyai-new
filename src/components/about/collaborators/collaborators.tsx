@@ -1,6 +1,6 @@
 import React, { FunctionComponent } from 'react';
 import { Col, Container, Row } from 'reactstrap';
-import CollaboratorsCard from '../collaboratorsCard/collaboratorsCard';
+import CollaboratorsCard from '../collaborators-card/collaborators-card';
 import './collaborators.scss';
 
 

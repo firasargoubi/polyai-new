@@ -1,7 +1,7 @@
 import React, { FunctionComponent } from 'react';
 import { useForm } from 'react-hook-form';
 import { Col, Container, Row, Button, Form, FormGroup, Label, Input, FormText} from 'reactstrap';
-import './formPropos.scss';
+import './form-propos.scss';
 
 interface FormInputs {
     firstName: string,

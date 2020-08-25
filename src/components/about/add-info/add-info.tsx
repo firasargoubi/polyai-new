@@ -1,6 +1,6 @@
 import React, { FunctionComponent } from 'react';
 import { Col, Container, Row } from 'reactstrap';
-import './addInfo.scss';
+import './add-info.scss';
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 
 const AddInfo: FunctionComponent = () => (

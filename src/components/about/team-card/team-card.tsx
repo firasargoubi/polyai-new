@@ -1,6 +1,6 @@
 import React, { FunctionComponent } from 'react';
 import { Col, Container, Row } from 'reactstrap';
-import './teamCard.scss';
+import './team-card.scss';
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 
 interface TeamProps{

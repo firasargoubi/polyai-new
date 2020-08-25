@@ -1,6 +1,6 @@
 import React, { FunctionComponent } from 'react';
 import { Col, Container, Row } from 'reactstrap';
-import TeamCard from '../teamCard/teamCard';
+import TeamCard from '../team-card/team-card';
 import './team.scss';
 
 const Team: FunctionComponent = () => (

@@ -1,7 +1,7 @@
 import React, { FunctionComponent } from 'react';
-import FormPropos from '../formPropos/formPropos';
-import AddInfo from '../addInfo/addInfo';
-import './downPage.scss';
+import FormPropos from '../form-propos/form-propos';
+import AddInfo from '../add-info/add-info';
+import './down-page.scss';
 import { Col, Container, Row } from 'reactstrap';
 
 

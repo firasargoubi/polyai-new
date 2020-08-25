@@ -27,6 +27,9 @@ Form {
     .btn-a-propos-submit:hover {
         background-color: #f0102c;
     }
+    .btn-a-propos-submit:focus {
+        background-color: #f0102c;
+    }
     .error-required {
         border-color: #f0102c;
     }
