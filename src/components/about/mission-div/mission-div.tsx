@@ -1,5 +1,5 @@
 import React from 'react';
-import { Container} from "reactstrap";
+import { Container} from 'reactstrap';
 import './mission-div.scss';
 
 interface MissionProps{
@@ -8,9 +8,9 @@ interface MissionProps{
 
 const MissionDiv = ({name} : MissionProps) => {
     return (
-      <Container data-testid='missiondiv-test' fluid className={'container-' + name}>
-        <div className='back-color'/>
-        <div className='image'/>
+      <Container data-testid="missiondiv-test" fluid={true} className={'container-' + name}>
+        <div className="back-color"/>
+        <div className="image"/>
       </Container>
     );
 };

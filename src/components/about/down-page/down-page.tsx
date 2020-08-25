@@ -1,13 +1,12 @@
 import React, { FunctionComponent } from 'react';
-import FormPropos from '../form-propos/form-propos';
-import AddInfo from '../add-info/add-info';
-import './down-page.scss';
 import { Col, Container, Row } from 'reactstrap';
-
+import AddInfo from '../add-info/add-info';
+import FormPropos from '../form-propos/form-propos';
+import './down-page.scss';
 
 const DownPage: FunctionComponent = () => {
     return (
-      <Container data-testid='downpage-test'>
+      <Container data-testid="downpage-test">
         <Row xs={1} md={2}>
           <Col md={{ size: 5 }} className="col-formulaire">
             <h1>Nous rejoindre</h1>

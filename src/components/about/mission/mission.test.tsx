@@ -1,8 +1,8 @@
+import '@testing-library/jest-dom/extend-expect';
+import { render } from '@testing-library/react';
+// import 'mutationobserver-shim';
 import React from 'react';
-import '../about/downPage/node_modules/mutationobserver-shim';
-import { render, fireEvent, queryByTestId } from '@testing-library/react';
-import Mission from "./mission";
-import '../about/collaborators/node_modules/@testing-library/jest-dom/extend-expect';
+import Mission from './mission';
 
 test('DownPage renders correctly', () => {
   const { queryByTestId } = render(<Mission />);

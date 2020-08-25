@@ -1,7 +1,7 @@
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import React, { FunctionComponent } from 'react';
 import { Col, Container, Row } from 'reactstrap';
 import './team-card.scss';
-import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 
 interface TeamProps{
     name:string;
@@ -13,12 +13,12 @@ interface TeamProps{
 
 const TeamCard: FunctionComponent<TeamProps> = ({name,image,poste,texte,linkedin}) => {
     return (
-      <Container data-testid="teamcard-test" fluid>
+      <Container data-testid="teamcard-test" fluid={true}>
         <div className="div-card">
           <div className="card-presentation">
             <img
               alt={poste}
-              src={require("../../../images/members/" + image + ".jpg")}
+              src={require('../../../images/members/' + image + '.jpg')}
             />
             <h2>{name}</h2>
             <h3>{poste}</h3>
@@ -30,7 +30,7 @@ const TeamCard: FunctionComponent<TeamProps> = ({name,image,poste,texte,linkedin
             <ul>
               <li>
                 <a href={linkedin}>
-                  <FontAwesomeIcon icon={["fab", "linkedin"]} />
+                  <FontAwesomeIcon icon={['fab', 'linkedin']} />
                 </a>
               </li>
             </ul>

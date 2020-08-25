@@ -1,8 +1,8 @@
+import '@testing-library/jest-dom/extend-expect';
+import { render } from '@testing-library/react';
+// import 'mutationobserver-shim';
 import React from 'react';
-import '../about/downPage/node_modules/mutationobserver-shim';
-import { render, fireEvent, queryByTestId } from '@testing-library/react';
 import Team from './team';
-import '../about/collaborators/node_modules/@testing-library/jest-dom/extend-expect';
 
 test('Team renders correctly', () => {
   const { queryByTestId } = render(<Team />);

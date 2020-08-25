@@ -1,7 +1,7 @@
-import React from 'react'
-import { render, fireEvent, queryByTestId } from '@testing-library/react'
-import Collaborators from './collaborators';
 import '@testing-library/jest-dom/extend-expect';
+import { fireEvent, queryByTestId, render } from '@testing-library/react';
+import React from 'react';
+import Collaborators from './collaborators';
 
 test('Collaborators renders correctly', () => {
 
@@ -9,4 +9,4 @@ test('Collaborators renders correctly', () => {
 
     expect(queryByTestId('collaborators-test')).toBeTruthy();
 });
-
+

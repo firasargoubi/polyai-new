@@ -1,8 +1,8 @@
-import React from "react";
-import "mutationobserver-shim";
-import { render, fireEvent, queryByTestId } from "@testing-library/react";
-import DownPage from "./down-page";
-import "../about/collaborators/node_modules/@testing-library/jest-dom/extend-expect";
+import '@testing-library/jest-dom/extend-expect';
+import { render } from '@testing-library/react';
+import 'mutationobserver-shim';
+import React from 'react';
+import DownPage from './down-page';
 
 test('DownPage renders correctly', () => {
   const { queryByTestId } = render(< DownPage/>);

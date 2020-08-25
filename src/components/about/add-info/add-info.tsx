@@ -1,10 +1,10 @@
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import React, { FunctionComponent } from 'react';
 import { Col, Container, Row } from 'reactstrap';
 import './add-info.scss';
-import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 
 const AddInfo: FunctionComponent = () => (
-  <Container className="container-addinfo" fluid>
+  <Container className="container-addinfo" fluid={true}>
     <Row xs={1}>
       <Col>
         <h1>PolyAI</h1>
@@ -22,35 +22,35 @@ const AddInfo: FunctionComponent = () => (
         <h1>Suivez-nous</h1>
       </Col>
       <Col>
-        <ul className='second-list'>
-          <li id='first-li-element'>
-            <a href='https://www.facebook.com/branchPolyAi/'>
-              <FontAwesomeIcon icon={["fab", "facebook"]} />
+        <ul className="second-list">
+          <li id="first-li-element">
+            <a href="https://www.facebook.com/branchPolyAi/">
+              <FontAwesomeIcon icon={['fab', 'facebook']} />
             </a>
           </li>
           <li>
-            <a href='https://discord.gg/'>
-              <FontAwesomeIcon icon={["fab", "discord"]} />
+            <a href="https://discord.gg/">
+              <FontAwesomeIcon icon={['fab', 'discord']} />
             </a>
           </li>
           <li>
-            <a href='https://www.linkedin.com/company/poly-ai/'>
-              <FontAwesomeIcon icon={["fab", "linkedin"]} />
+            <a href="https://www.linkedin.com/company/poly-ai/">
+              <FontAwesomeIcon icon={['fab', 'linkedin']} />
             </a>
           </li>
           <li>
-            <a href='https://github.com/orgs/PolyHx/teams/polyai'>
-              <FontAwesomeIcon icon={["fab", "github"]} />
+            <a href="https://github.com/orgs/PolyHx/teams/polyai">
+              <FontAwesomeIcon icon={['fab', 'github']} />
             </a>
           </li>
           <li>
-            <a href=''>
-              <FontAwesomeIcon icon={["fab", "kaggle"]} />
+            <a href="">
+              <FontAwesomeIcon icon={['fab', 'kaggle']} />
             </a>
           </li>
           <li>
-            <a href=''>
-              <FontAwesomeIcon icon={["fab", "stack-overflow"]} />
+            <a href="">
+              <FontAwesomeIcon icon={['fab', 'stack-overflow']} />
             </a>
           </li>
         </ul>

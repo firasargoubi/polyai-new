@@ -1,17 +1,16 @@
-import React from "react";
-import "../about/downPage/node_modules/mutationobserver-shim";
-import { render, fireEvent, queryByTestId } from "@testing-library/react";
-import FormPropos from "./form-propos";
-import "../about/collaborators/node_modules/@testing-library/jest-dom/extend-expect";
-
+import '@testing-library/jest-dom/extend-expect';
+import { render } from '@testing-library/react';
+import 'mutationobserver-shim';
+import React from 'react';
+import FormPropos from './form-propos';
 
 describe.only('Form', () => {
   
-test('FormPropos renders correctly', () => {
-  const { queryByTestId } = render(< FormPropos />);
+  test('FormPropos renders correctly', () => {
+    const { queryByTestId } = render(< FormPropos />);
 
-  expect(queryByTestId('formpropos-test')).toBeTruthy();
-});
+    expect(queryByTestId('formpropos-test')).toBeTruthy();
+  });
 
 });
 

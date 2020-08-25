@@ -1,7 +1,7 @@
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import React, { FunctionComponent } from 'react';
 import { Col, Container, Row } from 'reactstrap';
 import './collaborators-card.scss';
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 
 interface CollaboratorsProps {
     name: string;
@@ -12,7 +12,7 @@ interface CollaboratorsProps {
 
 const CollaboratorsCard: FunctionComponent<CollaboratorsProps> = ({name,image,poste,texte}:CollaboratorsProps) => (
 
-    <Container data-testid="collaboratorsCard-test" fluid>
+    <Container data-testid="collaboratorsCard-test" fluid={true}>
         <div className="div-cardCollab">
             <div className="card-presentationCollab">
                 <img alt={poste} src={require('../../../images/collaborators/' + image + '.jpg')} />

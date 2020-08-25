@@ -4,7 +4,7 @@ import MissionDiv from '../mission-div/mission-div';
 import './mission.scss';
 
 const Mission: FunctionComponent = () => (
-  <Container data-testid='mission-test' className='container-mission'>
+  <Container data-testid="mission-test" className="container-mission">
     <Row className="header-mission">
       <h1> Notre Mission</h1>
       <h2>
@@ -53,12 +53,12 @@ const Mission: FunctionComponent = () => (
       </Col>
     </Row>
 
-    <Row className='row-opportunite' xs={1} lg={2}>
+    <Row className="row-opportunite" xs={1} lg={2}>
       <Col xs={{ order: 2 }} lg={{ size: 5, order: 1 }} xl={{ size: 6 }}>
-        <MissionDiv name='opportunite' />
+        <MissionDiv name="opportunite" />
       </Col>
       <Col xs={{ order: 1 }} lg={{ size: 5, order: 2, offset: 1 }}>
-        <div className='opportunite-text'>
+        <div className="opportunite-text">
           <h2>Créant des opportunités professionnelles</h2>
           <p>
             Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec
