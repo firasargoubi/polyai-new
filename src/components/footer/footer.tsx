@@ -1,4 +1,7 @@
+import { faFacebook } from '@fortawesome/free-brands-svg-icons';
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import React, { FunctionComponent } from 'react';
+import ReactDOM from 'react-dom';
 import { ReactComponent as LogoSvg} from './../../images/logo_polyai_blanc.svg';
 import './footer.scss';
 
@@ -6,7 +9,7 @@ const FooterComponent: FunctionComponent = () => {
     return (
             <div className="footer-wrapper">
                 <div className="copyright">
-                © 2020 POLYHX/POLYAI
+                © 2020 POLYAI
                 </div>
 
                 <div>
@@ -14,7 +17,9 @@ const FooterComponent: FunctionComponent = () => {
                 </div>
 
                 <div className="social-media">
-                    facebook/discord/twitter
+                    <a href="https://www.facebook.com/branchPolyAi/" target="_blank">
+                        <FontAwesomeIcon icon={faFacebook} size="lg" className="facebook-icon" />
+                    </a>
                 </div>
             </div>
 
