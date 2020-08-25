@@ -5,10 +5,7 @@ Bienvenue dans l'équipe!
 
 ![Staging](https://github.com/PolyHx/website-polyai/workflows/Deployement/badge.svg?branch=master)
 
-**[Production:](https://polyai-e1281.web.app/)**
-
-![Production](https://github.com/PolyHx/website-polyai/workflows/Deployement/badge.svg?branch=production)
-
+u![Prodution](https://github.com/PolyHx/website-polyai/w
 **Branche actuelle:**
 
 ![TSLint and tests](https://github.com/PolyHx/website-polyai/workflows/Lint%20and%20test/badge.svg)
@@ -76,6 +73,8 @@ Priorisez le plus possible l'utilisation de [composants fonctionnels](https://fr
 Préférer utiliser la [composition](https://fr.reactjs.org/docs/composition-vs-inheritance.html) au lieu de l'héritage pour réutiliser du code, sinon, factoriser en plus petits composants
 
 N'utilisez jamais var. Utilisez let et const.
+
+N'utilisez jamais !important dans vos fichiers CSS.
 
 N'utilisez jamais any, que ce soit implicitement ou explicitement.
 

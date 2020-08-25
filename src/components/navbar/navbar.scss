@@ -1,48 +1,49 @@
 @import 'src/styles/constants';
-
-.wrapper{
+.custom-nav-wrapper {
+    justify-items: center;
     display: grid;
-    grid-template-areas:
-        "brand routes";
-    background-color: #FF0055;
-    align-items: center;
-    padding: 0px;
+    grid-template-areas: "brand routes";
+    background-color: hsl(340, 100%, 50%);
     height: $navbar_height;
-
-}
-    .brand{
+    padding: 0px;
+    .custom-navbar-brand {
         grid-area: brand;
-        padding-left: 2vh;
-
+        padding: 0px;
+        padding-left: 1vh;
         svg {
             height: $navbar_height;
         }
     }
-
-    .routes{
+    .custom-navbar-routes {
         grid-area: routes;
         padding-right: 2vh;
     }
+}
 
-.nav-link{
+// necessary to overwrite react-strap bs padding
+.navbar {
+    padding: 0px !important;
+}
+
+.custom-nav-link {
     text-decoration: none;
     display: inline;
-    padding-bottom: 0px;
     font-size: calc(4px + 2vmin);
     color: white;
     padding-right: 2vh;
     transition: 0.3s;
     opacity: 1;
-    
 }
 
-.nav-link:hover{
+.custom-nav-link:hover {
     opacity: 0.6;
 }
 
-.selected{
+.custom-navbar-selected {
     color: black;
     font-style: bold;
 }
 
-body { padding-top: $navbar_height; }
+body {
+    padding-top: $navbar_height;
+}

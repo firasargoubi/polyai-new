@@ -9,15 +9,15 @@ interface EventsFeaturedProps {
     date: string;
 }
 
-const EventsFeatured: FunctionComponent<EventsFeaturedProps> = (props) => {
+const EventsFeatured: FunctionComponent<EventsFeaturedProps> = ({featuredEvent, date}) => {
     return (
         <section className="section-featured">
             <Container>
                 <h2 data-testid="heading" className="section-featured-heading">
-                    {props.featuredEvent.title}
+                    {featuredEvent.title}
                 </h2>
                 <p data-testid="date" className="section-featured-date">
-                    {props.date}
+                    {date}
                 </p>
 
                 <Row>
@@ -28,7 +28,7 @@ const EventsFeatured: FunctionComponent<EventsFeaturedProps> = (props) => {
                                     <div className="image-top-wrapper">
                                         <img
                                             className="image-top"
-                                            src={props.featuredEvent.image}
+                                            src={featuredEvent.image}
                                             alt="Team Work"
                                         />
                                     </div>
@@ -37,7 +37,7 @@ const EventsFeatured: FunctionComponent<EventsFeaturedProps> = (props) => {
                                     <img
                                         data-testid="image"
                                         className="image-bottom"
-                                        src={props.featuredEvent.image}
+                                        src={featuredEvent.image}
                                         alt=""
                                     />
                                 </div>
@@ -49,18 +49,18 @@ const EventsFeatured: FunctionComponent<EventsFeaturedProps> = (props) => {
                             data-testid="description1"
                             className="section-featured-text"
                         >
-                            {props.featuredEvent.description}
+                            {featuredEvent.description}
                         </p>
                         <p
                             data-testid="description2"
                             className="section-featured-text"
                         >
-                            {props.featuredEvent.description2}
+                            {featuredEvent.description2}
                         </p>
                         {/* TODO: Temporary fix. An empty href prevents 
                         the CI/CD from completing. Set the appropriate link 
                         based of the event data. */}
-                        <a href="http://www.google.com" className="link">
+                        <a href="http://www.codeml.ca" className="link">
                             Voir le Site Web
                         </a>
                     </Col>

@@ -23,10 +23,11 @@ interface EventsCalendarProps {
     events: MonthBlock[];
 }
 
-class EventsCalendar extends React.Component<
-    { calendarHeading: string; color: string; events: MonthBlock[] },
-    { collapse: number | null }
-> {
+interface EventsCalendarState {
+    collapse: number | null;
+}
+
+class EventsCalendar extends React.Component<EventsCalendarProps, EventsCalendarState> {
     constructor(props: EventsCalendarProps) {
         super(props);
         AOS.init();

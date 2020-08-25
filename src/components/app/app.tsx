@@ -6,8 +6,8 @@ import NavbarComponent from '../navbar/navbar';
 const App: FunctionComponent = () => {
   return (
       <BrowserRouter>
-              <NavbarComponent/>
-              <FooterComponent/>  
+        <NavbarComponent/>
+        <FooterComponent/>
       </BrowserRouter>
   );
 };
