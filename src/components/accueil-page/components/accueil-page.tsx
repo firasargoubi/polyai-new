@@ -1,11 +1,11 @@
+import {motion} from 'framer-motion';
 import React, { FunctionComponent } from 'react';
 import '../styles/accueil-page.scss';
-import {motion} from 'framer-motion';
+import AccueilEvenemnets from './evenements';
 import AccueilHero from './hero';
 import AccueilNotreEquipe from './notre-equipe';
 import AccueilPartenaires from './partenaires';
 import AccueilQuiSommesNous from './qui-sommes-nous';
-import AccueilEvenemnets from './evenements';
 
 const EVENT_TITLES = ['sauce', 'lol', 'ok'];
 const EVENT_DESCRIPTIONS = [

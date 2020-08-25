@@ -9,8 +9,13 @@
     text-align: left;
     color: rgb(161, 153, 153);
     padding-bottom: 6vh;
-
 }
+
+@media only screen and (max-width: 768px) {
+    .home-events-wrapper {
+      grid-template-columns: 1fr;
+    }
+  }
 
 .home-events-image{
     width: 100%;

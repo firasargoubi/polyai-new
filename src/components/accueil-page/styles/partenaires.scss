@@ -10,6 +10,12 @@
 
 }
 
+@media only screen and (max-width: 768px) {
+    .home-partners-wrapper {
+      grid-template-columns: 1fr;
+    }
+  }
+
 .home-partners-image{
     width: 80%;
 }

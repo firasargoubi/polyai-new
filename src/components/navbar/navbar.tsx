@@ -3,9 +3,9 @@ import React, { FunctionComponent } from 'react';
 import {  Link, NavLink, Route, Switch} from 'react-router-dom';
 import {Navbar} from 'reactstrap';
 import AboutComponent from '../about/about';
+import AccueilPage from '../accueil-page/components/accueil-page';
 import EventsPage from '../events-page/components/events-page';
 import ExampleComponent from '../example-component/example-component';
-import AccueilPage from '../accueil-page/components/accueil-page';
 import { ReactComponent as LogoSvg} from './../../images/logo_polyai_blanc.svg';
 import './navbar.scss';
 
