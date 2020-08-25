@@ -77,6 +77,8 @@ Préférer utiliser la [composition](https://fr.reactjs.org/docs/composition-vs-
 
 N'utilisez jamais var. Utilisez let et const.
 
+N'utilisez jamais !important dans vos fichiers CSS.
+
 N'utilisez jamais any, que ce soit implicitement ou explicitement.
 
 N'utilisez pas le mot-clé function, utilisez les fonctions anonymes: () => {...}.
