@@ -1,11 +1,14 @@
 import React, { FunctionComponent } from 'react';
-import AccueilPage from '../accueil-page/components/accueil-page';
-import './app.scss';
+import { BrowserRouter} from 'react-router-dom';
+import FooterComponent from '../footer/footer';
+import NavbarComponent from '../navbar/navbar';
 
 const App: FunctionComponent = () => {
   return (
-      
-      <AccueilPage/>
+      <BrowserRouter>
+              <NavbarComponent/>
+              <FooterComponent/>  
+      </BrowserRouter>
   );
 };
 

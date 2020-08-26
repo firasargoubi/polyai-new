@@ -2,11 +2,11 @@ import React, { FunctionComponent } from 'react';
 import '../styles/separator.scss';
 
 interface SeparatorProps {
-  property: string;
+  marginTop: string;
 }
 
 const Separator: FunctionComponent<SeparatorProps> = (props) => {
-  return <div className="separator" />;
+  return <div style={ props.marginTop ? {marginTop: `${props.marginTop}`} : {} } className="separator" />;
 };
 
 export default Separator;

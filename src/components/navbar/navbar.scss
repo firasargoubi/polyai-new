@@ -1,0 +1,48 @@
+@import 'src/styles/constants';
+
+.wrapper{
+    display: grid;
+    grid-template-areas:
+        "brand routes";
+    background-color:#ef485d;
+    align-items: center;
+    padding: 0px;
+    height: $navbar_height;
+
+}
+    .brand{
+        grid-area: brand;
+        padding-left: 2vh;
+
+        svg {
+            height: $navbar_height;
+        }
+    }
+
+    .routes{
+        grid-area: routes;
+        padding-right: 2vh;
+    }
+
+.nav-link{
+    text-decoration: none;
+    display: inline;
+    padding-bottom: 0px;
+    font-size: calc(4px + 2vmin);
+    color: white;
+    padding-right: 2vh;
+    transition: 0.3s;
+    opacity: 1;
+    
+}
+
+.nav-link:hover{
+    opacity: 0.6;
+}
+
+.selected{
+    color: black;
+    font-style: bold;
+}
+
+body { padding-top: $navbar_height; }
