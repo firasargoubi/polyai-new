@@ -135,6 +135,7 @@ const Example = () => {
         <div className="section-notre-equipe">
             <div className="heading">notre équipe</div>
             <Carousel
+                pause={false}
                 ride="carousel"
                 interval="3500"
                 enableTouch={false}
