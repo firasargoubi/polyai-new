@@ -105,22 +105,21 @@ const Example = () => {
                     <div className="member-position">{item.position}</div>
                     <img className="member-portrait" src={item.src} />
                     <div className="member-name">{item.name}</div>
-                    <a                    className="right-margin"href="">
+                    <a className="right-margin" href="">
                         <FontAwesomeIcon
-                        style={{ paddingTop: '2px',color: '#7289DA'  }}     
-                        size="3x"
+                            style={{ paddingTop: '2px', color: '#7289DA' }}
+                            size="3x"
                             icon={faDiscord}
-
                         />
                     </a>
-                    <a                        className="right-margin"href="">
+                    <a className="right-margin" href="">
                         <FontAwesomeIcon
-                          size="3x"
+                            size="3x"
                             icon={faLinkedin}
                             style={{ color: '#2867B2' }}
                         />
                     </a>
-                    <a                        className="right-margin"href="">
+                    <a className="right-margin" href="">
                         <FontAwesomeIcon
                             size="3x"
                             icon={faGithubSquare}
@@ -133,9 +132,11 @@ const Example = () => {
     });
 
     return (
-        <>
+        <div className="section-notre-equipe">
             <div className="heading">notre équipe</div>
             <Carousel
+                ride="carousel"
+                interval="3500"
                 enableTouch={false}
                 activeIndex={activeIndex}
                 next={next}
@@ -153,7 +154,7 @@ const Example = () => {
                     onClickHandler={next}
                 />
             </Carousel>
-        </>
+        </div>
     );
 };
 

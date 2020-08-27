@@ -1,33 +1,36 @@
-.home-partners-wrapper{
+.home-partners-wrapper {
     display: grid;
-    margin-left: 10vh;
-    margin-right: 10vh;
-    grid-gap: 6vh;
+    margin-left: 30vh;
+    margin-right: 30vh;
+    grid-gap: 2vh;
     grid-template-columns: 1fr 1fr 1fr;
     justify-items: center;
-    text-align: left;
     margin-bottom: 5rem;
     padding-bottom: 6vh;
-
 }
 
 @media only screen and (max-width: 768px) {
     .home-partners-wrapper {
-      grid-template-columns: 1fr;
+        grid-template-columns: 1fr;
     }
-  }
+}
 
-.home-partners-image{
+.section-partenaires {
+    padding: 10rem 0;
+    background-color: #f2f7fa;
+}
+
+.home-partners-image {
     width: 80%;
 }
 
-.home-partners-title{
+.home-partners-title {
     text-align: center;
     margin-bottom: 6vh;
-    margin-top: 6vh;   
+    margin-top: 6vh;
 }
 
-.some-bullshit{
+.some-bullshit {
     width: 10%;
     border: 4px red;
     justify-self: center;
@@ -37,7 +40,6 @@
 //PolyAI red: #ef4852
 @import '~bootstrap/scss/bootstrap';
 
-
 /*************************************/
 /*              TEXTBOX              */
 /*************************************/
@@ -46,11 +48,11 @@
     text-align: left;
     padding-left: 3%;
     position: relative;
-    background-color: #f3f7f3;
+    background-color: #fff;
 }
 
 .text {
-    font-size: .9rem;
+    font-size: 0.9rem;
     line-height: 160%;
     font-weight: 300;
     padding: 4rem 3rem 0 2rem;
@@ -93,7 +95,7 @@
 
 .image-stack {
     display: grid;
-    float:right;
+    float: right;
     grid-template-rows: 1fr;
     width: 400px;
     margin: 0 auto 2rem auto;
@@ -140,10 +142,9 @@
     .box:first-child {
         text-align: center;
         padding-right: 3%;
-
     }
 
     .image-stack {
-        float:none;
+        float: none;
     }
 }

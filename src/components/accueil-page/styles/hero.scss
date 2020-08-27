@@ -1,45 +1,72 @@
-img {
-  max-width: 100%;
+
+.hero-image-accueil {
+  width: 60%;
   height: auto;
+  position: absolute;
+  top: 50%;
+  right: 0;
+  transform: translate(0, -50%);
+
 }
 
+.logo-polyai {
+  width :20rem;
+  height: auto;
+}
+.hero-text {
+    position: absolute;
+    top: 50%;
+    left: 40%;
+    transform: translate(-50%, -50%);
+
+}
+
+.hero-text p {
+  width: 50%;
+}
+
+
 .triangle {
-  width: 100%;
-  height: 22rem;
-  clip-path: polygon(0 95%, 100% 50%, 100% 100%, 0 100%);
-  position: absolute;
-  right: 0;
-  bottom: 0;
-  margin-bottom: -5px;
-  background-color: #fff;
+    width: 100%;
+    height: 22rem;
+    clip-path: polygon(0 95%, 100% 50%, 100% 100%, 0 100%);
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    margin-bottom: -5px;
+    background-color: #fff;
 }
 
 .container-hero {
-  position: relative;
+    position: relative;
+    background-color: #f2f7fa;
+    width: auto;
+    height: 100vh;
+
 }
 
 // Large devices (desktops, less than 1200px)
 @media only screen and (max-width: 1199.98px) {
-  .triangle {
-    height: 18rem;
-  }
+    .triangle {
+        height: 18rem;
+    }
 }
 
 // Medium devices (tablets, less than 992px)
 @media only screen and (max-width: 991.98px) {
-  .triangle {
-    height: 14rem;
-  }
+    .triangle {
+        height: 14rem;
+    }
 }
 // Small devices (landscape phones, less than 768px)
 @media only screen and (max-width: 767.98px) {
-  .triangle {
-    height: 12rem;
-  }
+    .triangle {
+        height: 12rem;
+    }
 }
 
 @media only screen and (max-width: 575.98px) {
-  .triangle {
-    height: 6rem;
-  }
+    .triangle {
+        height: 6rem;
+    }
 }
