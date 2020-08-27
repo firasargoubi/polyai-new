@@ -1,6 +1,6 @@
 .member-portrait {
     border-radius: 50%;
-    width: 350px;
+    width: 100%;
     height: auto;
 }
 .member-card {
@@ -33,6 +33,15 @@
     background-image: url('../../../images/left-arrow.svg') !important;
 }
 
+
+.right-margin {
+    margin-right: 1.5rem;
+}
+
+.section-notre-equipe {
+    padding: 10rem 0;
+}
+
 @media only screen and (max-width: 767.98px) {
     .member-position {
         font-size: 1.3rem;
@@ -57,11 +66,8 @@
         margin: 0 25%;
         text-align: center;
     }
-}
-.right-margin {
-    margin-right: 1.5rem;
-}
 
-.section-notre-equipe {
-    padding: 10rem 0;
+    .section-notre-equipe {
+        padding: 5rem 0;
+    }
 }

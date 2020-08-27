@@ -1,6 +1,6 @@
 
 .hero-image-accueil {
-  width: 60%;
+  width: 60vw;
   height: auto;
   position: absolute;
   top: 50%;
@@ -47,26 +47,85 @@
 
 // Large devices (desktops, less than 1200px)
 @media only screen and (max-width: 1199.98px) {
-    .triangle {
-        height: 18rem;
-    }
+
 }
 
-// Medium devices (tablets, less than 992px)
 @media only screen and (max-width: 991.98px) {
-    .triangle {
-        height: 14rem;
+    .logo-polyai {
+        width :10rem;
+        height: auto;
+      }
+      .hero-text {
+          position: absolute;
+          top: 50%;
+          left: 40%;
+          transform: translate(-50%, -50%);
+      
+      }
+      .hero-text p {
+        width: 50%;
+        font-size: 0.5rem;
+      }
+
+      .container-hero {
+        height: 80vw;
+    
     }
 }
 // Small devices (landscape phones, less than 768px)
 @media only screen and (max-width: 767.98px) {
-    .triangle {
-        height: 12rem;
-    }
+
 }
 
 @media only screen and (max-width: 575.98px) {
-    .triangle {
-        height: 6rem;
+
+
+    .container-hero {
+        text-align: center;
+    
     }
+    .hero-image-accueil {
+        width: 75vw;
+        height: auto;
+        position: static;
+        transform: none;
+
+      
+      }
+      
+      .hero-text {
+          position: static;
+          transform: none;
+          width: 50%;
+          margin-left: 25%;
+
+      
+
+      
+      }
+
+    .logo-polyai {
+        width :6rem;
+      }
+      .hero-text p {
+        font-size: 0.5rem;
+        width: auto;
+        text-align: justify;
+
+      }
+
+      .container-hero {
+        height: 120vw;
+        padding: 1rem 0;
+}
+}
+
+
+@media only screen and (max-width: 400px) {
+
+    .hero-text p {
+      font-size:7px;
+
+    }
+
 }

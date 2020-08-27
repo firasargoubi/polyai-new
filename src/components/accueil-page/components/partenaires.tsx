@@ -44,7 +44,7 @@ const AccueilPartenaires: FunctionComponent<AccueilPartenairesProps> = (
             <Container>
                 <Row>
                     <Col lg={2} />
-                    <Col lg={4} md={12} className="box">
+                    <Col lg={4} xs={12} className="box">
                         <div className="image-stack-container">
                             <div className="image-stack">
                                 <div className="image-stack__item--top">
@@ -67,7 +67,7 @@ const AccueilPartenaires: FunctionComponent<AccueilPartenairesProps> = (
                             </div>
                         </div>
                     </Col>
-                    <Col lg={5} md={12} className="box">
+                    <Col lg={5} xs={12} className="box">
                         <p data-testid="description1" className="text">
                             Contrary to popular belief, Lorem Ipsum is not
                             simply random text. It has roots in a piece of

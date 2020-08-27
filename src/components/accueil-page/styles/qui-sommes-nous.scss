@@ -46,6 +46,7 @@ right: 0;
     grid-column: 2/9;
     width: 80%;
     font-size: 1.3rem;
+    text-align: justify;
 }
 
 @media only screen and (max-width: 1600px) {
@@ -80,15 +81,29 @@ right: 0;
 // Medium devices (tablets, less than 992px)
 @media only screen and (max-width: 991.98px) {
     .text-grid div:nth-child(1) {
-        font-size: 3.2rem;
+        font-size: 3rem;
     }
     .text-grid div:nth-child(3) {
-        font-size: 3.2rem;
+        font-size: 3rem;
     }
 
     .text-grid div:nth-child(4) {
-        font-size: 1rem;
+        font-size: 0.8rem;
         padding-top: 0;
+    }
+
+    .qui-sommes-nous-image {
+        height: 50vw;
+        top: 20vw;
+      }
+
+      .section-qui-sommes-nous {
+height: 80vw;
+    }
+    .text-grid {
+
+        left: 40%;
+  
     }
 }
 
@@ -121,21 +136,36 @@ right: 0;
     .text-grid div:nth-child(4) {
         font-size: 0.6rem;
     }
+
+    .qui-sommes-nous-image {
+        height: 70vw;
+        top: 20vw;
+      }
+
+      .section-qui-sommes-nous {
+height: 110vw;
+    }
+    .text-grid {
+
+        left: 38%;
+  
+    }
+
 }
 
 @media only screen and (max-width: 480px) {
     .text-grid div:nth-child(1) {
-        font-size: 1.5rem;
+        font-size: 1.3rem;
     }
 
     .text-grid div:nth-child(3) {
-        font-size: 1.5rem;
+        font-size: 1.3rem;
         margin-top: -0.5rem;
         margin-right: 0.7rem;
     }
     .text-grid div:nth-child(4) {
-        font-size: 9px;
-        width: 100%;
+        font-size: 7px;
+        width: 90%;
     }
 }
 

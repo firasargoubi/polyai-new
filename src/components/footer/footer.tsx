@@ -14,7 +14,7 @@ const FooterComponent: FunctionComponent = () => {
                 </div>
 
                 <div className="social-media">
-                    facebook/discord/twitter
+                    facebook/discord
                 </div>
             </div>
 

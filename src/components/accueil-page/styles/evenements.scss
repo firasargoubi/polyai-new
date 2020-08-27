@@ -11,10 +11,25 @@
 
 }
 
-@media only screen and (max-width: 768px) {
+.section-events {
+    background-color: #f3f7f3;
+    padding: 10rem 0;
+  }
+  
+@media only screen and (max-width: 991.98px) {
     .home-events-wrapper {
+        margin-left: 5vh;
+        margin-right: 5vh;
+    }
+        .home-events-wrapper {
         grid-template-columns: 1fr;
     }
+}
+
+@media only screen and (max-width: 600px) {
+    .section-events {
+        padding: 5rem 0;
+      }
 }
 
 .home-events-image {
@@ -27,7 +42,3 @@
     margin-top: 6vh;
 }
 
-.section-events {
-  background-color: #f3f7f3;
-  padding: 10rem 0;
-}
