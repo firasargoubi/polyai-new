@@ -18,10 +18,11 @@ const PersonCard: FunctionComponent<PersonCardProps> = ({name,image,poste,texte,
       <Container data-testid="teamcard-test" fluid={true}>
         <div className="div-card">
           <div className="card-presentation">
-            <img
-              alt={poste}
-              src={require('../../../images/' + folder + '/' + image + '.jpg')}
-            />
+              <img
+                height={120}
+                alt={poste}
+                src={require('../../../images/' + folder + '/' + image + '.jpg')}
+              />
             <h3>{name}</h3>
             <h4>{poste}</h4>
           </div>
