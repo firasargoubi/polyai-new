@@ -12,9 +12,11 @@ const AccueilHero: FunctionComponent<AccueilHeroProps> = (props) => {
         <div className="container-hero">
             <img src={heroAccueil} className="hero-image-accueil" alt="Data has a better idea" />
             <div className="hero-text">
-                <img className="logo-polyai" src={logoPolyAI} alt=""/>
-                <p>
-                Lorem Ipsum is simply dummy text of the printing and
+                <div className="headline">Nous sommes <span><img className="logo-polyai" src={logoPolyAI} alt=""/></span></div>
+                <div className="headline">le regroupement
+                étudiant sur l'intelligence artificielle de Polytechnique Montréal</div>
+                {/* <p>
+                Lorem Ipsum is simply dummy text of the printing and`
                     typesetting industry. Lorem Ipsum has been the industry's
                     standard dummy text ever since the 1500s, when an unknown
                     printer took a galley of type and scrambled it to make a
@@ -24,7 +26,7 @@ const AccueilHero: FunctionComponent<AccueilHeroProps> = (props) => {
                     the release of Letraset sheets containing Lorem Ipsum
                     passages, and more recently with desktop publishing software
                     like Aldus PageMaker including versions of Lorem Ipsum.
-                </p>
+                </p> */}
             </div>
             {/* <div className="triangle" /> */}
         </div>

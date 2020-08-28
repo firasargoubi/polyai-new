@@ -7,15 +7,15 @@ interface AccueilQuiSommesNousProps {
 }
 
 const AccueilQuiSommesNous: FunctionComponent<AccueilQuiSommesNousProps> = (
-    props
+    props,
 ) => {
     return (
         <section className="section-qui-sommes-nous">
                             <img className="qui-sommes-nous-image"src={backgroundImage} alt="computer" />
             <div className="text-grid">
-                <div>qui sommes-</div>
+                <div>notre <span style={{color: '#ef485d'}}>mission</span></div>
                 <div />
-                <div>nous</div>
+                <div/>
                 <div>
                     Lorem Ipsum is simply dummy text of the printing and
                     typesetting industry. Lorem Ipsum has been the industry's

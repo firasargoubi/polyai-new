@@ -4,8 +4,8 @@
     height: auto;
 }
 .member-card {
-    width: 30%;
-    margin: 0 35%;
+    width: 20%;
+    margin: 0 40%;
     text-align: center;
 }
 
@@ -49,6 +49,12 @@
 
     .member-name {
         font-size: 1.3rem;
+    }
+
+    .member-card {
+        width: 30%;
+        margin: 0 35%;
+        text-align: center;
     }
 }
 

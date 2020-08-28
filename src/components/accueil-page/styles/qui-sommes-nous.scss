@@ -127,6 +127,7 @@ height: 80vw;
 @media only screen and (max-width: 600px) {
     .text-grid div:nth-child(1) {
         font-size: 2rem;
+        letter-spacing: -0.1rem;
     }
 
     .text-grid div:nth-child(3) {
@@ -164,7 +165,7 @@ height: 110vw;
         margin-right: 0.7rem;
     }
     .text-grid div:nth-child(4) {
-        font-size: 7px;
+        font-size: 9px;
         width: 90%;
     }
 }
