@@ -1,6 +1,6 @@
 import React, { FunctionComponent } from 'react';
 import { Col, Container, Row } from 'reactstrap';
-import CollaboratorsCard from '../collaborators-card/collaborators-card';
+import PersonCard from '../person-card/person-card';
 import './collaborators.scss';
 
 const Collaborators: FunctionComponent = () => (
@@ -11,8 +11,15 @@ const Collaborators: FunctionComponent = () => (
         </Row>
 
         <Row xs={1} lg={3}>
-            <CollaboratorsCard image="levistheriault" name="Lévis Thériault" poste="Maître d'enseignement"
-                texte="texte à mettre nanananananananananananananana" />
+            <PersonCard 
+                image="levistheriault" 
+                name="Lévis Thériault" 
+                poste="Maître d'enseignement"
+                texte="Lévis est un maître d'enseignement à Polytechnique au sein du département génie informatique et génie logiciel. Son expertise de recherche passe de conception de systèmes d'informations, théorie de l'apprentissage et de l'inférence à l'intelligence artificielle." 
+                backBackgroundColor="#9A808E" 
+                folder="collaborators"
+                linkedin="https://www.linkedin.com/in/l%C3%A9vis-th%C3%A9riault-7bbaab1/"
+            />
         </Row>
 </Container>
 

@@ -1,29 +1,31 @@
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import React, { FunctionComponent } from 'react';
 import { Col, Container, Row } from 'reactstrap';
-import './team-card.scss';
+import './person-card.scss';
 
-interface TeamProps{
-    name:string;
-    image:string;
-    poste:string;
-    texte:string;
-    linkedin:string;
+interface PersonCardProps{
+    name: string;
+    image: string;
+    poste: string;
+    texte: string;
+    linkedin: string;
+    backBackgroundColor: string;
+    folder: string;
 }
 
-const TeamCard: FunctionComponent<TeamProps> = ({name,image,poste,texte,linkedin}) => {
+const PersonCard: FunctionComponent<PersonCardProps> = ({name,image,poste,texte,linkedin,backBackgroundColor, folder}) => {
     return (
       <Container data-testid="teamcard-test" fluid={true}>
         <div className="div-card">
           <div className="card-presentation">
             <img
               alt={poste}
-              src={require('../../../images/members/' + image + '.jpg')}
+              src={require('../../../images/' + folder + '/' + image + '.jpg')}
             />
             <h3>{name}</h3>
             <h4>{poste}</h4>
           </div>
-          <div className="card-text">
+          <div className="card-text" style={ {background: backBackgroundColor} }>
             <h3>{name}</h3>
             <h4>{poste}</h4>
             <p>{texte}</p>
@@ -40,4 +42,4 @@ const TeamCard: FunctionComponent<TeamProps> = ({name,image,poste,texte,linkedin
     );
 };
 
-export default TeamCard;
+export default PersonCard;
