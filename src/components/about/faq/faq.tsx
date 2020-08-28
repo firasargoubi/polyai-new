@@ -1,6 +1,13 @@
 import React, { FunctionComponent } from 'react';
 import { Col, Container, Form, FormGroup, FormText, Input, Label, Row } from 'reactstrap';
+import Accordion from './accordion/accordion';
 import './faq.scss';
+
+const blockElements = {
+    content: 'tabs-content',
+    panel: 'tabs-panel',
+    label: 'tabs-title',
+};
 
 const Faq: FunctionComponent = () => (
 
@@ -8,60 +15,24 @@ const Faq: FunctionComponent = () => (
         <Row className="header-faq">
             <h1> FAQ </h1>
         </Row>
-        <FormGroup>
-            <Input type="select" name="selectQ1" id="question1">
-                <option>1</option>
-                <option>2</option>
-                <option>3</option>
-                <option>4</option>
-                <option>5</option>
-            </Input>
-        </FormGroup>
-        <FormGroup>
-            <Input type="select" name="selectQ2" id="question2">
-                <option>1</option>
-                <option>2</option>
-                <option>3</option>
-                <option>4</option>
-                <option>5</option>
-            </Input>
-        </FormGroup>
-        <FormGroup>
-            <Input type="select" name="selectQ3" id="question3">
-                <option>1</option>
-                <option>2</option>
-                <option>3</option>
-                <option>4</option>
-                <option>5</option>
-            </Input>
-        </FormGroup>
-        <FormGroup>
-            <Input type="select" name="selectQ4" id="question4">
-                <option>1</option>
-                <option>2</option>
-                <option>3</option>
-                <option>4</option>
-                <option>5</option>
-            </Input>
-        </FormGroup>
-        <FormGroup>
-            <Input type="select" name="selectQ5" id="question5">
-                <option>1</option>
-                <option>2</option>
-                <option>3</option>
-                <option>4</option>
-                <option>5</option>
-            </Input>
-        </FormGroup>
-        <FormGroup>
-            <Input type="select" name="selectQ5" id="question5">
-                <option>1</option>
-                <option>2</option>
-                <option>3</option>
-                <option>4</option>
-                <option>5</option>
-            </Input>
-        </FormGroup>
+        <Accordion
+        title="What is your return policy?"
+        content="Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+      />
+      <Accordion
+        title="How do I track my order?"
+        content="Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+      />
+      <Accordion
+        title="Can I purchase items again?"
+        content="
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+        </br>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+        </br>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+        "
+      />
     </Container>
 );
 
