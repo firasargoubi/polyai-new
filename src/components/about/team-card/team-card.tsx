@@ -20,12 +20,12 @@ const TeamCard: FunctionComponent<TeamProps> = ({name,image,poste,texte,linkedin
               alt={poste}
               src={require('../../../images/members/' + image + '.jpg')}
             />
-            <h2>{name}</h2>
-            <h3>{poste}</h3>
+            <h3>{name}</h3>
+            <h4>{poste}</h4>
           </div>
           <div className="card-text">
-            <h2>{name}</h2>
-            <h3>{poste}</h3>
+            <h3>{name}</h3>
+            <h4>{poste}</h4>
             <p>{texte}</p>
             <ul>
               <li>
