@@ -30,6 +30,7 @@
         "react-hook-form": "^6.0.7",
         "react-router-dom": "^5.2.0",
         "react-scripts": "3.4.1",
+        "react-tabbordion": "^1.0.5",
         "react-vertical-timeline-component": "^3.0.2",
         "reactstrap": "^8.5.1"
     },

@@ -1,7 +1,9 @@
 import React, { FunctionComponent } from 'react';
-import { Col, Container, Row } from 'reactstrap';
+import { Col, Container, Row, Button } from 'reactstrap';
 import PersonCard from '../person-card/person-card';
 import './team.scss';
+
+const URL = "https://docs.google.com/forms/d/e/1FAIpQLSf6giHap-r7tGXrn7yawK_Lh3DfWfkanLhagaqrJmvWJT8nPA/viewform?usp=pp_url";
 
 const Team: FunctionComponent = () => (
   <Container data-testid="team-test" className="container-team">
@@ -99,6 +101,12 @@ const Team: FunctionComponent = () => (
           folder="members"
         />
       </Col>
+    </Row>
+
+    <Row className="center">
+        <Button className="pink" onClick={ () => window.open(URL, '_blank')}>
+          Rejoignez notre équipe!
+        </Button>
     </Row>
   </Container>
 );
