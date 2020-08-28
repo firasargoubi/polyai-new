@@ -21,11 +21,11 @@ const Mission: FunctionComponent = () => (
         <div className="communaute-text">
           <h2>Créant une communauté</h2>
           <p>
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec
-            vestibulum gravida erat, sed pellentesque velit imperdiet tempus.
-            Vivamus luctus nisi quam, vel tincidunt nulla auctor sit amet. In
-            tincidunt condimentum bibendum. Mauris semper dapibus leo nec
-            ultrices. Proin sed mauris.
+          Nous aimerions offrir des outils pour aider à l'épanouissement 
+          de la communauté d’IA à Polytechnique. Nous voulons encourager les transferts de 
+          connaissances entre les novices, les adeptes et les chercheurs dans le domaine. 
+          Nous voulons encourager la passion d’apprendre et l'élaboration de nouveaux projets ensemble,
+          en communauté, et que ces projets bénéficient à tous. 
           </p>
         </div>
       </Col>
@@ -36,11 +36,11 @@ const Mission: FunctionComponent = () => (
         <div className="etudiants-text">
           <h2>Encourageant et aidant les étudiants</h2>
           <p>
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec
-            vestibulum gravida erat, sed pellentesque velit imperdiet tempus.
-            Vivamus luctus nisi quam, vel tincidunt nulla auctor sit amet. In
-            tincidunt condimentum bibendum. Mauris semper dapibus leo nec
-            ultrices. Proin sed mauris.
+          Beaucoup d’étudiants aimeraient lancer leur premier projet, 
+          mais ils ne savent pas par où commencer ou même où trouver de l’aide. 
+          Nous voulons mettre à leur disposition des ressources matérielles et en 
+          ligne pour aider à leur développement tel que des cours, workshops, ainsi 
+          que l’accès à des experts et à une communauté solidaire qui peut les conseiller.
           </p>
         </div>
       </Col>
@@ -61,11 +61,10 @@ const Mission: FunctionComponent = () => (
         <div className="opportunite-text">
           <h2>Créant des opportunités professionnelles</h2>
           <p>
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec
-            vestibulum gravida erat, sed pellentesque velit imperdiet tempus.
-            Vivamus luctus nisi quam, vel tincidunt nulla auctor sit amet. In
-            tincidunt condimentum bibendum. Mauris semper dapibus leo nec
-            ultrices. Proin sed mauris.
+          L’industrie est toujours en quête de nouveaux talents. 
+          Néanmoins, il peut s'avérer difficile pour une entreprise 
+          de decouvrir des étudiants initiés au domaine de l’IA. Les 
+          événements que l’on organise visent à combler ce manque d’interaction.
           </p>
         </div>
       </Col>
