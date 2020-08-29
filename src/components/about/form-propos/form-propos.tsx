@@ -76,14 +76,13 @@ const FormPropos: FunctionComponent = () => {
             </FormGroup>
             <FormGroup>
                 <Label className="a-propos-label" for="subject">Sujet</Label>
-                    <Input type="select" name="subject" id="subject"
-                        innerRef={register({ required: true })}>
-                    <option>1</option>
-                    <option>2</option>
-                    <option>3</option>
-                    <option>4</option>
-                    <option>5</option>
-                </Input>
+                    <Input 
+                        name="subject" 
+                        id="subject" 
+                        innerRef={register({ required: true })} 
+                        className={errors.subject ? 'error-required' : ''}
+                    />
+                    
             </FormGroup>
             <FormGroup>
                 <Label for="message" className="label-message">Message</Label>

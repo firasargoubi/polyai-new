@@ -1,110 +1,89 @@
-
-.container-mission{
-    
-    .row-communaute{
+.container-mission {
+    .row-communaute {
         margin-bottom: 4em;
     }
-
-    .row-etudiants{
+    .row-etudiants {
         margin-bottom: 6em;
     }
-
-    .header-mission{
-
-        h1{
-            font-weight:700;
-            font-size:60px;
-            margin:auto;
-            margin-bottom:0.2em;
+    .header-mission {
+        h1 {
+            font-weight: 700;
+            font-size: 60px;
+            margin: auto;
+            margin-bottom: 0.2em;
         }
-
-        h2{
-            font-weight:400;
-            font-size:30px;
+        h2 {
+            font-weight: 400;
+            font-size: 30px;
             margin-bottom: 1.3em;
         }
     }
-
-    .communaute-text, .etudiants-text, .opportunite-text{
-        h2{
-             font-size:36px;
-             margin-bottom:0.4em;
-             font-weight:500;
+    .communaute-text,
+    .etudiants-text,
+    .opportunite-text {
+        h2 {
+            font-size: 36px;
+            margin-bottom: 0.4em;
+            font-weight: 500;
         }
-
-        p{
-             font-size: 26px;
-             text-align: justify;
+        p {
+            font-size: 26px;
+            text-align: justify;
         }
     }
 }
 
 @media (max-width: 600px) {
-
-     .header-mission{
-
-        h1{
-            font-size:50px!important;
-            margin-bottom:0.2em;
+    .header-mission {
+        h1 {
+            font-size: 50px!important;
+            margin-bottom: 0.2em;
         }
-
-        h2{
-            font-weight:400;
-            font-size:22px!important;
+        h2 {
+            font-weight: 400;
+            font-size: 22px!important;
             margin-bottom: 1.3em;
         }
     }
-
-  .communaute-text, .etudiants-text, .opportunite-text{
-
-    h2{
-        font-size:30px!important;
-        margin-bottom:0.4em;
-        font-weight:500;
+    .communaute-text,
+    .etudiants-text,
+    .opportunite-text {
+        h2 {
+            font-size: 30px!important;
+            margin-bottom: 0.4em;
+            font-weight: 500;
+        }
+        p {
+            font-size: 20px!important;
+            text-align: justify;
+        }
     }
-
-    p{
-        font-size: 20px!important;
-        word-spacing: -5px;
-        text-align: justify;
-    }
-    
-  }
-
-   
 }
 
 @media (max-width: 300px) {
-
-     .header-mission{
-
-        h1{
-            font-size:40px!important;
-            margin-bottom:0.2em;
+    .header-mission {
+        h1 {
+            font-size: 40px!important;
+            margin-bottom: 0.2em;
         }
-
-        h2{
-            font-weight:400;
-            font-size:20px!important;
+        h2 {
+            font-weight: 400;
+            font-size: 20px!important;
             margin-bottom: 1.3em;
         }
     }
-
-  .communaute-text, .etudiants-text, .opportunite-text{
-
-    h2{
-        font-size:24px!important;
-        margin-bottom:0.4em;
-        font-weight:500;
+    .communaute-text,
+    .etudiants-text,
+    .opportunite-text {
+        h2 {
+            font-size: 24px!important;
+            margin-bottom: 0.4em;
+            font-weight: 500;
+        }
+        p {
+            font-size: 18px!important;
+            word-spacing: -3px;
+            text-align: justify;
+        }
     }
-
-    p{
-        font-size: 18px!important;
-        word-spacing: -3px;
-        text-align: justify;
-    }
-    
-  }
-
- 
 }
