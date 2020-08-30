@@ -1,4 +1,4 @@
-import codeML from '../../../images/codeML.jpeg';
+import codeML from '../../../images/codeml.png';
 
 export interface Event {
     id: number;
