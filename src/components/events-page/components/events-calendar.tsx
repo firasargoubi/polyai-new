@@ -37,9 +37,9 @@ class EventsCalendar extends React.Component<EventsCalendarProps, EventsCalendar
         this.renderElement = this.renderElement.bind(this);
     }
 
-    toggle(eventKey: number): void {
+    toggle(eventID: number): void {
         this.setState({
-            collapse: this.state.collapse === eventKey ? null : eventKey,
+            collapse: this.state.collapse === eventID? null : eventID,
         });
     }
 
@@ -60,14 +60,14 @@ class EventsCalendar extends React.Component<EventsCalendarProps, EventsCalendar
                 <h4 data-testid="date" className="vertical-timeline-element-subtitle">
                     {isToday(data.date) ? `Aujourd'hui` : formatDate(data.date)}
                 </h4>
-                <div onClick={() => this.toggle(key)} className="details">
+                <div onClick={() => this.toggle(data.id)} className="details">
                     voir&nbsp;
                     <FontAwesomeIcon
-                        icon={this.state.collapse === key ? faMinus : faPlus}
+                        icon={this.state.collapse === data.id ? faMinus : faPlus}
                         className="polyai-red"
                     />
                 </div>
-                <Collapse isOpen={this.state.collapse === key}>
+                <Collapse isOpen={this.state.collapse === data.id}>
                     <p data-testid="description" >{data.description}</p>
                 </Collapse>
             </VerticalTimelineElement>

@@ -172,27 +172,27 @@ height: 110vw;
 
 @media only screen and (max-width: 400px) {
     .text-grid div:nth-child(1) {
-        font-size: 0.9rem;
+        font-size: 1rem;
     }
 
     .text-grid div:nth-child(3) {
-        font-size: 0.9rem;
+        font-size: 1rem;
         margin-right: 0rem;
     }
     .text-grid div:nth-child(4) {
-        font-size: 7px;
+        font-size: 9px;
     }
 }
 
 @media only screen and (max-width: 300px) {
     .text-grid div:nth-child(1) {
-        font-size: 0.7rem;
+        font-size: 0.8rem;
     }
 
     .text-grid div:nth-child(3) {
-        font-size: 0.7rem;
+        font-size: 0.8rem;
     }
     .text-grid div:nth-child(4) {
-        font-size: 5px;
+        font-size: 7px;
     }
 }

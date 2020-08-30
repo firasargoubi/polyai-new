@@ -72,6 +72,8 @@
     background-color: #ef4852;
     color: #fff;
     margin-left: 2rem;
+    margin-bottom: 4rem;
+
 }
 
 .link:hover {
@@ -128,9 +130,7 @@
 /*************************************/
 
 @media only screen and (max-width: 1200px) {
-    .link {
-        margin-bottom: 4rem;
-    }
+
 
     .text {
         margin-bottom: 3.2rem;
