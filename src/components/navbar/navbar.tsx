@@ -5,6 +5,7 @@ import {Navbar} from 'reactstrap';
 import AboutComponent from '../about/about';
 import AccueilPage from '../accueil-page/components/accueil-page';
 import EventsPage from '../events-page/components/events-page';
+import ScrollToTop from '../scrollToTop/scrollToTop';
 import { ReactComponent as LogoSvg} from './../../images/logo_polyai_blanc.svg';
 import './navbar.scss';
 
@@ -31,6 +32,7 @@ const NavbarComponent: FunctionComponent = () => {
                 </div>
             </Navbar>
             <AnimatePresence>
+                <ScrollToTop/>
                 <Switch>
                     {/* TODO replace temp routes and components */}
                         <Route exact={true} path="/" component={AccueilPage} />
