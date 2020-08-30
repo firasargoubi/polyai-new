@@ -1,7 +1,7 @@
 import React, { FunctionComponent } from 'react';
 import heroAccueil from '../../../images/hero-accueil.jpeg';
-import '../styles/hero.scss';
 import logoPolyAI from '../../../images/logo_polyai_transparent.png';
+import '../styles/hero.scss';
 
 interface AccueilHeroProps {
     property: string;

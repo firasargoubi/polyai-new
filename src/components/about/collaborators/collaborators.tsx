@@ -1,9 +1,9 @@
 import React, { FunctionComponent } from 'react';
-import { Col, Container, Row, Button } from 'reactstrap';
+import { Button, Col, Container, Row } from 'reactstrap';
 import PersonCard from '../person-card/person-card';
 import './collaborators.scss';
 
-const URL = "https://google.com";
+const URL = 'https://google.com';
 
 const Collaborators: FunctionComponent = () => (
 

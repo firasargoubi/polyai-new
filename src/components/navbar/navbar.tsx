@@ -21,8 +21,12 @@ const NavbarComponent: FunctionComponent = () => {
                 <div className="custom-navbar-routes">
                     <NavLink exact={true} to={'/'} className="custom-nav-link" activeClassName="custom-navbar-selected">Accueil</NavLink>
                     <NavLink to={'/evenements'} className="custom-nav-link" activeClassName="custom-navbar-selected">Événements</NavLink>
-                    {/* <NavLink to={'/contact'} className="custom-nav-link" activeClassName="custom-navbar-selected">Contact</NavLink> */}
-                    <NavLink to={'/about'} className="custom-nav-link" activeClassName="custom-navbar-selected">À propos de nous</NavLink>
+                    <NavLink to={'/about'} className="custom-nav-link" activeClassName="custom-navbar-selected">À Propos</NavLink>
+                    <a
+                        className="custom-nav-link"
+                        href="https://docs.google.com/forms/d/e/1FAIpQLSf6giHap-r7tGXrn7yawK_Lh3DfWfkanLhagaqrJmvWJT8nPA/viewform?usp=pp_url"
+                        target="_blank"
+                    >Rejoindre PolyAI</a>
                 </div>
             </Navbar>
             <AnimatePresence>

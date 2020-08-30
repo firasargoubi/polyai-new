@@ -1,7 +1,7 @@
 import React, { FunctionComponent } from 'react';
 import '../styles/evenements.scss';
-import EVENT_1_IMG from './../../../images/temp_event_picture.jpg';
 import EVENT_2_IMG from './../../../images/server.jpeg';
+import EVENT_1_IMG from './../../../images/temp_event_picture.jpg';
 
 enum EVENT_INDEXES {
     EVENT_1 = 0,
@@ -15,7 +15,7 @@ interface AccueilEvenementsProps {
 }
 
 const AccueilEvenements: FunctionComponent<AccueilEvenementsProps> = (
-    props
+    props,
 ) => {
     return (
         <div className="section-events">

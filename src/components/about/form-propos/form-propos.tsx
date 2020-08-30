@@ -2,7 +2,7 @@ import axios from 'axios';
 import React, { FunctionComponent, useState } from 'react';
 import { useForm } from 'react-hook-form';
 import Loader from 'react-loader-spinner';
-import { Button, Col, Container, Form, FormGroup, FormText, Input, Label, Row, Alert} from 'reactstrap';
+import { Alert, Button, Col, Container, Form, FormGroup, FormText, Input, Label, Row} from 'reactstrap';
 import './form-propos.scss';
 
 interface FormInputs {
@@ -32,18 +32,22 @@ const FormPropos: FunctionComponent = () => {
           email: data.email,
           subject: data.subject,
           message: data.message,
-        }
+        },
       }).then((response) => {
         console.log(response);
         setLoading(false);
         setSuccess(true);
         setError(false);
 
-      }).catch((error) => {
-        console.log(error.response);
+        setTimeout( () => setSuccess(false), 5000);
+
+      }).catch((requestError) => {
+        console.log(requestError.response);
         setLoading(false);
         setSuccess(false);
         setError(true);
+
+        setTimeout( () => setError(false), 5000);
       });
 
 };
@@ -103,11 +107,11 @@ const FormPropos: FunctionComponent = () => {
                 {loading ? (
                      <div
                           style={{
-                            width: "100%",
-                            height: "100%",
-                            display: "flex",
-                            justifyContent: "center",
-                            alignItems: "center"
+                            width: '100%',
+                            height: '100%',
+                            display: 'flex',
+                            justifyContent: 'center',
+                            alignItems: 'center',
                           }}
                         >
                           <Loader type="ThreeDots" color="#FFFFFF" height={10} width={30} />
@@ -117,8 +121,8 @@ const FormPropos: FunctionComponent = () => {
                 }
 
             </Button>
-            {success && <Alert color="success"> Votre message a été envoyé avec succes! </Alert>}
-            {error && <Alert color="danger"> Il y a eu une erreur, veuillez recommencer</Alert>}
+            {success && <Alert isOpen={success}  color="success"> Votre message a été envoyé avec succes! </Alert>}
+            {error && <Alert isOpen={error} color="danger"> Il y a eu une erreur, veuillez recommencer</Alert>}
         </Form>
     );
 };

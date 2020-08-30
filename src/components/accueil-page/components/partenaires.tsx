@@ -13,7 +13,7 @@ interface AccueilPartenairesProps {
 }
 
 const AccueilPartenaires: FunctionComponent<AccueilPartenairesProps> = (
-    props
+    props,
 ) => {
     return (
         <div className="section-partenaires">
