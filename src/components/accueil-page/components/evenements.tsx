@@ -1,8 +1,10 @@
 import React, { FunctionComponent } from 'react';
 import '../styles/evenements.scss';
+import '../styles/home-buttons.scss';
 import EVENT_3_IMG from './../../../images/ace_data_scientist.png';
 import EVENT_1_IMG from './../../../images/On_Recrute_PolyAI.png';
 import EVENT_2_IMG from './../../../images/semaine_ia.png';
+import {Link} from 'react-router-dom';
 
 enum EVENT_INDEXES {
     EVENT_1 = 0,
@@ -54,6 +56,11 @@ const AccueilEvenements: FunctionComponent<AccueilEvenementsProps> = (
                     <br />
                     <p>{props.eventDescriptions[EVENT_INDEXES.EVENT_3]}</p>
                 </div>
+            </div>''
+            <div className='home-buttons-wrapper'>
+                <h3>
+                    <Link to={'/evenements'} className='home-buttons-link' >Voir Les Événements</Link>
+                </h3>
             </div>
         </div>
     );
