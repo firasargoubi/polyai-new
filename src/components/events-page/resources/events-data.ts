@@ -23,7 +23,7 @@ const eventsData: Event[] = [
             différents aspects des méthodes d’apprentissage machine!`,
         description2:
             `Pour les nouveaux du domaine, cette compétition vous permettra d'en apprendre beaucoup! Pour les vétérans,
-            nous vous avons aussi concocté des défis costaud pour vous amuser!
+            nous vous avons aussi concocté des défis costaud pour vous amuser! Plusieurs prix à gagner!
             `,
         image: codeML,
     },
