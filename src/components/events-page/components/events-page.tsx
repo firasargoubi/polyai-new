@@ -18,7 +18,7 @@ const EventsPage: FunctionComponent = () => {
                 heroDescription="Conférence Jeremy Pinto 2019"
             />
             <EventsFeatured
-                date="Pendant la semaine de l'IA, du 22 au 29 septembre 2020"
+                date="21 au 22 novembre 2020"
                 featuredEvent={eventsData[0]}
             />
             <EventsCalendar

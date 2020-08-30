@@ -13,103 +13,118 @@ export interface Event {
 const eventsData: Event[] = [
     {
         id: 0,
-        date: new Date('2020/09/05'),
-        title: 'Compétition informatique CodeML',
-        place: 'Auditorium',
+        date: new Date('2020/11/21'),
+        title: 'CodeML',
+        place: 'TBA',
         description:
-            'Contrary to popular belief, Lorem Ipsum is not simply random text. It has roots in a piece of classical Latin literature from 45 BC, making it over 2000 years old. Richard McClintock, a Latin professor at Hampden-Sydney College in Virginia.',
+            `CodeML est un hackathon unique en son genre. Étendu sur
+            48 heures, il consiste en une série de défis sur l’apprentissage machine de difficulté croissante. Cet
+            événement est l’occasion parfaite pour les participants de se familiariser avec
+            différents aspects des méthodes d’apprentissage machine!`,
         description2:
-            'Contrary to popular belief, Lorem Ipsum is not simply random text. It has roots in a piece of classical Latin literature from 45 BC, making it over 2000 years old. Richard McClintock, a Latin professor at Hampden-Sydney College in Virginia.',
+            `Pour les nouveaux du domaine, cette compétition vous permettra d'en apprendre beaucoup! Pour les vétérans,
+            nous vous avons aussi concocté des défis costaud pour vous amuser!
+            `,
         image: codeML,
     },
     {
         id: 1,
-        date: new Date('2020/09/15'),
-        title: 'Conférence IVADO',
-        place: 'Auditorium',
+        date: new Date('2020/09/28'),
+        title: 'Semaine de l\'IA',
+        place: 'Zoom',
         description:
-            'Conférence sur l\'intelligence artificielle, Conférence sur l\'intelligence artificielle, Conférence sur l\'intelligence artificielle, Conférence sur l\'intelligence artificielle',
+            `La semaine de l’IA est un nouvel événement ayant l’objectif de promouvoir 
+            le domaine de l’intelligence artificielle au sein du campus de l’Université de Montréal! Nous vous réservons 
+            un événement différent par jour en plus d’un défi kaggle créé par les membres pour vous amuser pendant la semaine! 
+            Les meilleurs auront la chance de gagner des prix! Que se soit pour trouver un stage ou un emploi, en apprendre plus 
+            sur l’intelligence ou apprendre ce qui se passe en recherche, nous avons quelque chose pour vous!
+            `,
         description2:
             'Conférence sur l\'intelligence artificielle, Conférence sur l\'intelligence artificielle, Conférence sur l\'intelligence artificielle, Conférence sur l\'intelligence artificielle',
         image: '',
     },
     {
         id: 2,
-        date: new Date('2020/10/15'),
-        title: 'Introduction à l\'intelligence artificielle',
-        place: 'Auditorium',
+        date: new Date('2020/10/8'),
+        title: 'Comment réussir une entrevue pour le rôle de Data Scientist',
+        place: 'Zoom',
         description:
-            'Présentation sur l\'intelligence artificielle, Présentation sur l\'intelligence artificielle, Présentation sur l\'intelligence artificielle, Présentation sur l\'intelligence artificielle',
+            `Est-ce que vous êtes interessé à travailler dans le domaine de l'intelligence artificielle, mais vous vous interrogé sur 
+            le format de l'entrevue? Sinon, est-ce que vous êtes en période de recherche d'emploi et vous êtes inquiets par rapport
+            à ce que peut ressembler votre entrevue? N'allez-pas plus loin! Vin Vashishta, une des meilleurs voix sur LinkedIn
+            dans le domaine de l'IA, travaillant dans le domaine depuis plus de 9 ans et donnant des entrevues régulièrement, 
+            offrira des conseils pour bien vous préparer et offrira une pratique d'entrevue en live!`,        
         description2:
             'Présentation sur l\'intelligence artificielle, Présentation sur l\'intelligence artificielle, Présentation sur l\'intelligence artificielle, Présentation sur l\'intelligence artificielle',
         image: '',
     },
     {
         id: 3,
-        date: new Date('2020/10/12'),
-        title: 'Recherche en IA à Polytechnique Montréal',
-        place: 'Auditorium',
+        date: new Date('2020/09/03'),
+        title: 'Séance de recrutement',
+        place: 'Zoom',
         description:
-            'Présentation sur le travail des chercheurs à Poly, Présentation sur le travail des chercheurs à Poly, Présentation sur le travail des chercheurs à Poly, Présentation sur le travail des chercheurs à Poly',
+            `Venez nous rencontrer et en apprendre plus sur notre organisation! Si vous êtes interessé à vous impliquer, cette séance vous permettra
+            de connaître tous les volets et de savoir comment tu peux t'impliquer! On recherche des personnes de tous les génies!`,
         description2:
-            'Présentation sur le travail des chercheurs à Poly, Présentation sur le travail des chercheurs à Poly, Présentation sur le travail des chercheurs à Poly, Présentation sur le travail des chercheurs à Poly',
+            'Contrary to popular belief, Lorem Ipsum is not simply random text. It has roots in a piece of classical Latin literature from 45 BC, making it over 2000 years old. Richard McClintock, a Latin professor at Hampden-Sydney College in Virginia.',
         image: '',
     },
-    {
-        id: 4,
-        date: new Date('2020/10/30'),
-        title: 'Workshop #1',
-        place: 'Auditorium',
-        description:
-            'Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla',
-        description2:
-            'Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla',
-        image: '',
-    },
-    {
-        id: 5,
-        date: new Date('2020/10/27'),
-        title: 'Journée d\'informations pour recrutement - spécialisé PolyAI',
-        place: 'Auditorium',
-        description:
-            'Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla',
-        description2:
-            'Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla',
-        image: '',
-    },
-    {
-        id: 6,
-        date: new Date('2020/12/09'),
-        title: 'Workshop #1',
-        place: 'Auditorium',
-        description:
-            'Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla',
-        description2:
-            'Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla',
-        image: '',
-    },
-    {
-        id: 7,
-        date: new Date('2020/12/08'),
-        title: 'Workshop #1',
-        place: 'Auditorium',
-        description:
-            'Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla',
-        description2:
-            'Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla',
-        image: '',
-    },
-    {
-        id: 8,
-        date: new Date('2020/12/05'),
-        title: 'Workshop #1',
-        place: 'Auditorium',
-        description:
-            'Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla',
-        description2:
-            'Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla',
-        image: '',
-    },
+    // {
+    //     id: 4,
+    //     date: new Date('2020/10/30'),
+    //     title: 'Workshop #1',
+    //     place: 'Auditorium',
+    //     description:
+    //         'Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla',
+    //     description2:
+    //         'Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla',
+    //     image: '',
+    // },
+    // {
+    //     id: 5,
+    //     date: new Date('2020/10/27'),
+    //     title: 'Journée d\'informations pour recrutement - spécialisé PolyAI',
+    //     place: 'Auditorium',
+    //     description:
+    //         'Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla',
+    //     description2:
+    //         'Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla',
+    //     image: '',
+    // },
+    // {
+    //     id: 6,
+    //     date: new Date('2020/12/09'),
+    //     title: 'Workshop #1',
+    //     place: 'Auditorium',
+    //     description:
+    //         'Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla',
+    //     description2:
+    //         'Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla',
+    //     image: '',
+    // },
+    // {
+    //     id: 7,
+    //     date: new Date('2020/12/08'),
+    //     title: 'Workshop #1',
+    //     place: 'Auditorium',
+    //     description:
+    //         'Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla',
+    //     description2:
+    //         'Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla',
+    //     image: '',
+    // },
+    // {
+    //     id: 8,
+    //     date: new Date('2020/12/05'),
+    //     title: 'Workshop #1',
+    //     place: 'Auditorium',
+    //     description:
+    //         'Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla',
+    //     description2:
+    //         'Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla',
+    //     image: '',
+    // },
 ];
 
 export const dateSort = (a: Event, b: Event): number => {
