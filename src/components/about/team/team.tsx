@@ -11,16 +11,16 @@ const Team: FunctionComponent = () => (
       <h1> Notre équipe</h1>
     </Row>
 
-    <Row xs={1} lg={3}>
+    <Row xs={1} md={2} lg={3}>
       <Col>
-      <PersonCard
-          image="esther"
-          poste="Présidente"
-          name="Esther Guerrier"
-          texte="Esther est une étudiante en 4ème année en génie logiciel. Elle a participé à plusieurs compétitions en intelligence artificielle et apprends dans son temps libre. Elle est intéressée par le développement Web et l'ingénierie des données."
-          linkedin="https://www.linkedin.com/in/esther-guerrier-973865179/"
-          backBackgroundColor="#EF485D"
-          folder="members"
+        <PersonCard
+            image="esther"
+            poste="Présidente"
+            name="Esther Guerrier"
+            texte="Esther est une étudiante en 4ème année en génie logiciel. Elle a participé à plusieurs compétitions en intelligence artificielle et apprends dans son temps libre. Elle est intéressée par le développement Web et l'ingénierie des données."
+            linkedin="https://www.linkedin.com/in/esther-guerrier-973865179/"
+            backBackgroundColor="#EF485D"
+            folder="members"
         />
       </Col>
       <Col>
@@ -57,14 +57,14 @@ const Team: FunctionComponent = () => (
         />
       </Col>
       <Col>
-      <PersonCard
-          image="alexandreM"
-          poste="Secrétaire"
-          name="Alexandre Musaraganyi"
-          texte="Alexandre est un étudiant en génie informatique. Curieux du fonctionnement de l'ensemble de l'infrastructure informatique, il s'est vu dernièrement grandir un intérêt pour l'intelligence artificielle."
-          linkedin="https://www.linkedin.com/in/alexandre-musaraganyi-5295a7117/"
-          backBackgroundColor="#EF485D"
-          folder="members"
+        <PersonCard
+            image="alexandreM"
+            poste="Secrétaire"
+            name="Alexandre Musaraganyi"
+            texte="Alexandre est un étudiant en génie informatique. Curieux du fonctionnement de l'ensemble de l'infrastructure informatique, il s'est vu dernièrement grandir un intérêt pour l'intelligence artificielle."
+            linkedin="https://www.linkedin.com/in/alexandre-musaraganyi-5295a7117/"
+            backBackgroundColor="#EF485D"
+            folder="members"
         />
       </Col>
       <Col>
