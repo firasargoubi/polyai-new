@@ -70,61 +70,6 @@ const eventsData: Event[] = [
             'Contrary to popular belief, Lorem Ipsum is not simply random text. It has roots in a piece of classical Latin literature from 45 BC, making it over 2000 years old. Richard McClintock, a Latin professor at Hampden-Sydney College in Virginia.',
         image: '',
     },
-    // {
-    //     id: 4,
-    //     date: new Date('2020/10/30'),
-    //     title: 'Workshop #1',
-    //     place: 'Auditorium',
-    //     description:
-    //         'Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla',
-    //     description2:
-    //         'Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla',
-    //     image: '',
-    // },
-    // {
-    //     id: 5,
-    //     date: new Date('2020/10/27'),
-    //     title: 'Journée d\'informations pour recrutement - spécialisé PolyAI',
-    //     place: 'Auditorium',
-    //     description:
-    //         'Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla',
-    //     description2:
-    //         'Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla',
-    //     image: '',
-    // },
-    // {
-    //     id: 6,
-    //     date: new Date('2020/12/09'),
-    //     title: 'Workshop #1',
-    //     place: 'Auditorium',
-    //     description:
-    //         'Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla',
-    //     description2:
-    //         'Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla',
-    //     image: '',
-    // },
-    // {
-    //     id: 7,
-    //     date: new Date('2020/12/08'),
-    //     title: 'Workshop #1',
-    //     place: 'Auditorium',
-    //     description:
-    //         'Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla',
-    //     description2:
-    //         'Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla',
-    //     image: '',
-    // },
-    // {
-    //     id: 8,
-    //     date: new Date('2020/12/05'),
-    //     title: 'Workshop #1',
-    //     place: 'Auditorium',
-    //     description:
-    //         'Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla',
-    //     description2:
-    //         'Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla, Tutoriel sur blablablabla',
-    //     image: '',
-    // },
 ];
 
 export const dateSort = (a: Event, b: Event): number => {
