@@ -1,7 +1,8 @@
 import React, { FunctionComponent } from 'react';
 import '../styles/evenements.scss';
-import EVENT_2_IMG from './../../../images/server.jpeg';
-import EVENT_1_IMG from './../../../images/temp_event_picture.jpg';
+import EVENT_3_IMG from './../../../images/ace_data_scientist.png';
+import EVENT_1_IMG from './../../../images/On_Recrute_PolyAI.png';
+import EVENT_2_IMG from './../../../images/semaine_ia.png';
 
 enum EVENT_INDEXES {
     EVENT_1 = 0,
@@ -27,7 +28,7 @@ const AccueilEvenements: FunctionComponent<AccueilEvenementsProps> = (
                         src={EVENT_1_IMG}
                         alt={IMG_ALT_TXT}
                     />
-                    <p>{props.eventTitles[EVENT_INDEXES.EVENT_1]}</p>
+                    <h4>{props.eventTitles[EVENT_INDEXES.EVENT_1]}</h4>
                     <br />
                     <p>{props.eventDescriptions[EVENT_INDEXES.EVENT_1]}</p>
                 </div>
@@ -38,7 +39,7 @@ const AccueilEvenements: FunctionComponent<AccueilEvenementsProps> = (
                         src={EVENT_2_IMG}
                         alt={IMG_ALT_TXT}
                     />
-                    <p>{props.eventTitles[EVENT_INDEXES.EVENT_2]}</p>
+                    <h4>{props.eventTitles[EVENT_INDEXES.EVENT_2]}</h4>
                     <br />
                     <p>{props.eventDescriptions[EVENT_INDEXES.EVENT_2]}</p>
                 </div>
@@ -46,10 +47,10 @@ const AccueilEvenements: FunctionComponent<AccueilEvenementsProps> = (
                 <div>
                     <img
                         className="home-events-image"
-                        src={EVENT_1_IMG}
+                        src={EVENT_3_IMG}
                         alt={IMG_ALT_TXT}
                     />
-                    <p>{props.eventTitles[EVENT_INDEXES.EVENT_3]}</p>
+                    <h4>{props.eventTitles[EVENT_INDEXES.EVENT_3]}</h4>
                     <br />
                     <p>{props.eventDescriptions[EVENT_INDEXES.EVENT_3]}</p>
                 </div>

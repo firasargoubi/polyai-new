@@ -19,7 +19,6 @@ const PersonCard: FunctionComponent<PersonCardProps> = ({name,image,poste,texte,
         <div className="div-card">
           <div className="card-presentation">
               <img
-                height={120}
                 alt={poste}
                 src={require('../../../images/' + folder + '/' + image + '.jpg')}
               />

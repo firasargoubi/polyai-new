@@ -101,6 +101,17 @@ const Team: FunctionComponent = () => (
           folder="members"
         />
       </Col>
+      <Col>
+        <PersonCard
+          image="michelle"
+          poste="Membre Événements"
+          name="Michelle Sepkap"
+          texte="Michelle est une étudiante en 2eme année en génie informatique. Curieuse, elle aime apprendre et s’intéresse à plusieurs domaines de l’informatique dont l’intelligence artificielle. Elle aime aussi la nature, la danse, la musique, le théâtre, etc (la liste est longue!)."
+          linkedin="https://www.linkedin.com/in/michelle-sepkap-78aa19145/"
+          backBackgroundColor="#EF485D"
+          folder="members"
+        />
+      </Col>
     </Row>
 
     <Row id="rejoindre-lequipe" className="center">
