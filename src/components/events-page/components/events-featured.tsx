@@ -60,9 +60,9 @@ const EventsFeatured: FunctionComponent<EventsFeaturedProps> = ({featuredEvent, 
                         {/* TODO: Temporary fix. An empty href prevents 
                         the CI/CD from completing. Set the appropriate link 
                         based of the event data. */}
-                        <a href="http://www.codeml.ca" className="link">
+                        {/* <a href="http://www.codeml.ca" className="link">
                             Voir le Site Web
-                        </a>
+                        </a> */}
                     </Col>
                 </Row>
             </Container>
