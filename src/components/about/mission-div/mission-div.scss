@@ -56,14 +56,14 @@
     .container-communaute,
     .container-etudiants,
     .container-opportunite {
-        height: 30vh;
+        height: 60vh;
         .back-color {
-            height: 65%;
-            width: 75%;
+            height: 85%;
+            width: 85%;
         }
         .image {
-            height: 65%;
-            width: 75%;
+            height: 85%;
+            width: 85%;
         }
     }
 }
@@ -74,14 +74,13 @@
     .container-opportunite {
         height: 60vh;
         .back-color {
-            left: 10%;
-            height: 65%;
-            width: 75%;
+            height: 0;
+            width: 0;
         }
         .image {
             left: 10%;
-            height: 65%;
-            width: 75%;
+            // height: 65%;
+            width: 80%;
         }
     }
 }
@@ -92,7 +91,8 @@
     .container-opportunite {
         height: 50vh;
         .back-color {
-            left: 10%;
+            height: 0;
+            width: 0;
         }
         .image {
             left: 10%;

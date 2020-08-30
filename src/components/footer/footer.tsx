@@ -1,4 +1,4 @@
-import { faFacebook } from '@fortawesome/free-brands-svg-icons';
+import { faFacebookF, faFacebookSquare, faLinkedin } from '@fortawesome/free-brands-svg-icons';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import React, { FunctionComponent } from 'react';
 import ReactDOM from 'react-dom';
@@ -17,8 +17,11 @@ const FooterComponent: FunctionComponent = () => {
                 </div>
 
                 <div className="social-media">
-                    <a href="https://www.facebook.com/branchPolyAi/" target="_blank">
-                        <FontAwesomeIcon icon={faFacebook} size="lg" className="facebook-icon" />
+                    <a href="https://www.facebook.com/branchPolyAi/" target="_blank" rel="noopener noreferrer">
+                        <FontAwesomeIcon icon={faFacebookSquare} size="lg" className="facebook-icon" />
+                    </a>
+                    <a href="https://www.facebook.com/branchPolyAi/" target="_blank" rel="noopener noreferrer">
+                        <FontAwesomeIcon icon={faLinkedin} size="lg" className="linkedin-icon" />
                     </a>
                 </div>
             </div>
