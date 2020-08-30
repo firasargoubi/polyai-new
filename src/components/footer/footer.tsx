@@ -1,4 +1,4 @@
-import { faFacebookF, faLinkedin, faFacebookSquare } from '@fortawesome/free-brands-svg-icons';
+import { faFacebookF, faFacebookSquare, faLinkedin } from '@fortawesome/free-brands-svg-icons';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import React, { FunctionComponent } from 'react';
 import ReactDOM from 'react-dom';
