@@ -1,17 +1,9 @@
-import { History, Location } from 'history';
 import {PureComponent} from 'react';
+import { RouteComponentProps } from 'react-router';
 import {withRouter} from 'react-router-dom';
 
-interface ScrollToTopProps {
-  location: Location;
-  history: History;
-  // ?? send help
-  match: any;
-
-}
-
-class ScrollToTop extends PureComponent<ScrollToTopProps> {
-  componentDidUpdate(prevProps: ScrollToTopProps) {
+class ScrollToTop extends PureComponent<RouteComponentProps> {
+  componentDidUpdate(prevProps: RouteComponentProps) {
     if (this.props.location.pathname !== prevProps.location.pathname) {
       window.scrollTo(0, 0);
     }
