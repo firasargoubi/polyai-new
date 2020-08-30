@@ -89,11 +89,6 @@ const Example = () => {
         setActiveIndex(nextIndex);
     };
 
-    const goToIndex = (newIndex: number) => {
-        if (animating) return;
-        setActiveIndex(newIndex);
-    };
-
     const slides = items.map((item, key) => {
         return (
             <CarouselItem
@@ -107,23 +102,9 @@ const Example = () => {
                     <div className="member-name">{item.name}</div>
                     <a className="right-margin" href="">
                         <FontAwesomeIcon
-                            style={{ paddingTop: '2px', color: '#7289DA' }}
-                            size="3x"
-                            icon={faDiscord}
-                        />
-                    </a>
-                    <a className="right-margin" href="">
-                        <FontAwesomeIcon
                             size="3x"
                             icon={faLinkedin}
                             style={{ color: '#2867B2' }}
-                        />
-                    </a>
-                    <a className="right-margin" href="">
-                        <FontAwesomeIcon
-                            size="3x"
-                            icon={faGithubSquare}
-                            style={{ color: '#6cc644' }}
                         />
                     </a>
                 </div>
