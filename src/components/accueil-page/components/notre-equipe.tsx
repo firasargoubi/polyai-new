@@ -12,62 +12,57 @@ import {
     CarouselIndicators,
     CarouselItem,
 } from 'reactstrap';
-import alexM from '../../../images/alexM.jpeg';
-import alexR from '../../../images/alexR.jpeg';
-import esther from '../../../images/esther.jpg';
-import fabriceAI from '../../../images/fabrice.png';
-import jeremy from '../../../images/jeremy.jpeg';
+import alexM from '../../../images/members/alexandreM.jpg';
+import alexR from '../../../images/members/alexandreR.jpg';
+import esther from '../../../images/members/esther.jpg';
+import fabriceAI from '../../../images/members/fabriceAI.jpg';
+import jeremy from '../../../images/members/jeremy.jpg';
+import michelle from '../../../images/members/michelle.jpg';
 import youcef from '../../../images/youcef.jpeg';
 import '../styles/notre-equipe.scss';
 
 const items = [
     {
         src: youcef,
-        position: 'Dev',
+        position: 'Développeur',
         name: 'Youcef Anis Dilmi',
-        github: '',
-        linkedin: '',
-        discord: '',
+        linkedin: 'https://www.linkedin.com/in/youcef-anis-dilmi/',
     },
     {
         src: fabriceAI,
-        position: 'Ambassadeur',
+        position: 'Directeur Projets',
         name: 'Fabrice Simo Defo',
-        github: '',
-        linkedin: '',
-        discord: '',
+        linkedin: 'https://www.linkedin.com/in/fabrice-simo-defo-b76160114/',
     },
     {
         src: esther,
         position: 'Présidente',
         name: 'Esther Guerrier',
-        github: '',
-        linkedin: '',
-        discord: '',
+        linkedin: 'https://www.linkedin.com/in/esther-guerrier-973865179/',
     },
     {
         src: jeremy,
-        position: 'Événements',
+        position: 'Membre Événements',
         name: 'Jérémy Thai',
-        github: '',
-        linkedin: '',
-        discord: '',
+        linkedin: 'https://www.linkedin.com/in/jeremy-thai/',
     },
     {
         src: alexM,
-        position: 'Ambassadeur',
+        position: 'Secrétaire',
         name: 'Alexandre Musaraganyi',
-        github: '',
-        linkedin: '',
-        discord: '',
+        linkedin: 'https://www.linkedin.com/in/alexandre-musaraganyi-5295a7117/',
     },
     {
         src: alexR,
         position: 'Ambassadeur',
         name: 'Alexandre Ramtoula',
-        github: '',
-        linkedin: '',
-        discord: '',
+        linkedin: 'https://www.linkedin.com/in/alexandre-ramtoula/',
+    },
+    {
+        src: michelle,
+        position: 'Membre Événements',
+        name: 'Michelle Sepkap',
+        linkedin: 'https://www.linkedin.com/in/michelle-sepkap-78aa19145/',
     },
 ];
 
@@ -100,7 +95,7 @@ const Example = () => {
                     <div className="member-position">{item.position}</div>
                     <img className="member-portrait" src={item.src} />
                     <div className="member-name">{item.name}</div>
-                    <a className="right-margin" href="">
+                    <a className="right-margin" href={item.linkedin} target="_blank" rel="noopener noreferrer">
                         <FontAwesomeIcon
                             size="3x"
                             icon={faLinkedin}

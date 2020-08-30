@@ -1,8 +1,8 @@
 import React, { FunctionComponent } from 'react';
 import '../styles/evenements.scss';
 import EVENT_3_IMG from './../../../images/ace_data_scientist.png';
-import EVENT_2_IMG from './../../../images/semaine_ia.png';
 import EVENT_1_IMG from './../../../images/On_Recrute_PolyAI.png';
+import EVENT_2_IMG from './../../../images/semaine_ia.png';
 
 enum EVENT_INDEXES {
     EVENT_1 = 0,
