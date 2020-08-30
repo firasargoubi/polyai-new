@@ -55,6 +55,7 @@
     line-height: 160%;
     font-weight: 300;
     padding: 4rem 3rem 0 2rem;
+    text-align: justify;
 }
 
 .text:last-of-type {
@@ -188,4 +189,12 @@
         width: auto;
     }
     
+}
+
+@media only screen and (max-width: 400px) {
+    .home-partners-wrapper {
+        margin-left: 6vh;
+        margin-right: 6vh;
+    }
+
 }

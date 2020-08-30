@@ -24,17 +24,18 @@ right: 0;
 
 .text-grid div:nth-child(1) {
     font-family: 'Open Sans';
-    font-size: 4rem;
+    font-size: 4.4rem;
     text-transform: uppercase;
     letter-spacing: -0.2rem;
-    grid-column: 1/5;
+    grid-column: 1/8;
+    white-space: nowrap
 }
 .text-grid div:nth-child(2) {
     grid-column: 5/9;
 }
 .text-grid div:nth-child(3) {
     font-family: Open Sans;
-    font-size: 4rem;
+    font-size: 4.4rem;
     text-transform: uppercase;
     color: #ef485d;
     letter-spacing: -0.2rem;
@@ -45,7 +46,7 @@ right: 0;
 .text-grid div:nth-child(4) {
     grid-column: 2/9;
     width: 80%;
-    font-size: 1.3rem;
+    font-size: 1.5rem;
     text-align: justify;
 }
 
@@ -74,21 +75,29 @@ right: 0;
 // Large devices (desktops, less than 1200px)
 @media only screen and (max-width: 1199.98px) {
     .text-grid div:nth-child(3) {
+
         margin-top: -0.7rem;
     }
+    .text-grid {
+left:40%
+    }
+
+
+    
+    
 }
 
 // Medium devices (tablets, less than 992px)
 @media only screen and (max-width: 991.98px) {
     .text-grid div:nth-child(1) {
-        font-size: 3rem;
+        font-size: 3.3rem;
     }
     .text-grid div:nth-child(3) {
-        font-size: 3rem;
+        font-size: 3.3rem;
     }
 
     .text-grid div:nth-child(4) {
-        font-size: 0.8rem;
+        font-size: 1rem;
         padding-top: 0;
     }
 
