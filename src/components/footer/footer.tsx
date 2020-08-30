@@ -17,10 +17,10 @@ const FooterComponent: FunctionComponent = () => {
                 </div>
 
                 <div className="social-media">
-                    <a href="https://www.facebook.com/branchPolyAi/" target="_blank">
+                    <a href="https://www.facebook.com/branchPolyAi/" target="_blank" rel="noopener noreferrer">
                         <FontAwesomeIcon icon={faFacebookSquare} size="lg" className="facebook-icon" />
                     </a>
-                    <a href="https://www.facebook.com/branchPolyAi/" target="_blank">
+                    <a href="https://www.facebook.com/branchPolyAi/" target="_blank" rel="noopener noreferrer">
                         <FontAwesomeIcon icon={faLinkedin} size="lg" className="linkedin-icon" />
                     </a>
                 </div>

@@ -26,6 +26,7 @@ const NavbarComponent: FunctionComponent = () => {
                         className="custom-nav-link"
                         href="https://docs.google.com/forms/d/e/1FAIpQLSf6giHap-r7tGXrn7yawK_Lh3DfWfkanLhagaqrJmvWJT8nPA/viewform?usp=pp_url"
                         target="_blank"
+                        rel="noopener noreferrer"
                     >Rejoindre PolyAI</a>
                 </div>
             </Navbar>

@@ -23,12 +23,12 @@ const AddInfo: FunctionComponent = () => (
       <Col>
         <ul className="second-list">
           <li id="first-li-element">
-            <a href="https://www.facebook.com/branchPolyAi/" target="_blank">
+            <a href="https://www.facebook.com/branchPolyAi/" target="_blank" rel="noopener noreferrer">
               <FontAwesomeIcon icon={['fab', 'facebook']} />
             </a>
           </li>
           <li>
-            <a href="https://www.linkedin.com/company/poly-ai/" target="_blank">
+            <a href="https://www.linkedin.com/company/poly-ai/" target="_blank" rel="noopener noreferrer">
               <FontAwesomeIcon icon={['fab', 'linkedin']} />
             </a>
           </li>
