@@ -8,7 +8,7 @@ const URL = 'https://docs.google.com/forms/d/e/1FAIpQLSf6giHap-r7tGXrn7yawK_Lh3D
 const Team: FunctionComponent = () => (
   <Container data-testid="team-test" className="container-team">
     <Row className="header-team">
-      <h1> Notre équipe</h1>
+      <div className="heading">Notre équipe</div>
     </Row>
 
     <Row xs={1} md={2} lg={3}>

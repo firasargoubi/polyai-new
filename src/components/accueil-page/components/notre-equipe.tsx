@@ -18,7 +18,7 @@ import esther from '../../../images/members/esther.jpg';
 import fabriceAI from '../../../images/members/fabriceAI.jpg';
 import jeremy from '../../../images/members/jeremy.jpg';
 import michelle from '../../../images/members/michelle.jpg';
-import youcef from '../../../images/youcef.jpeg';
+import youcef from '../../../images/members/youcef.jpg';
 import '../styles/notre-equipe.scss';
 
 const items = [
@@ -111,10 +111,9 @@ const Example = () => {
         <div className="section-notre-equipe">
             <div className="heading">notre équipe</div>
             <Carousel
-                pause={false}
+                // pause={false}
                 ride="carousel"
                 interval="3500"
-                enableTouch={false}
                 activeIndex={activeIndex}
                 next={next}
                 previous={previous}

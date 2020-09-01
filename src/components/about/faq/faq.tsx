@@ -13,7 +13,7 @@ const Faq: FunctionComponent = () => (
 
     <Container data-testid="faq-test" className="container-faq">
         <Row className="header-faq">
-            <h1> FAQ </h1>
+            <div className="heading"> FAQ </div>
         </Row>
         <Accordion
             title="Qu'est-ce que vous organisez comme événements?"

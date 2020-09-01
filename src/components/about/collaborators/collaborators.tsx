@@ -9,7 +9,7 @@ const Collaborators: FunctionComponent = () => (
 
 <Container data-testid="collaborators-test" className="container-collaborator">
     <Row>
-        <h1>Nos Collaborateurs</h1>
+        <div className="heading">Nos Collaborateurs</div>
     </Row>
 
     <Row xs={1} lg={3}>

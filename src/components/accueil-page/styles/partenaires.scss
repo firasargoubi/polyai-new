@@ -52,9 +52,10 @@
 
 .text {
     font-size: 0.9rem;
-    line-height: 160%;
+    line-height: 180%;
     font-weight: 300;
     padding: 4rem 3rem 0 2rem;
+    text-align: justify;
 }
 
 .text:last-of-type {
@@ -72,6 +73,8 @@
     background-color: #ef4852;
     color: #fff;
     margin-left: 2rem;
+    margin-bottom: 4rem;
+
 }
 
 .link:hover {
@@ -128,9 +131,7 @@
 /*************************************/
 
 @media only screen and (max-width: 1200px) {
-    .link {
-        margin-bottom: 4rem;
-    }
+
 
     .text {
         margin-bottom: 3.2rem;
@@ -188,4 +189,12 @@
         width: auto;
     }
     
+}
+
+@media only screen and (max-width: 400px) {
+    .home-partners-wrapper {
+        margin-left: 6vh;
+        margin-right: 6vh;
+    }
+
 }

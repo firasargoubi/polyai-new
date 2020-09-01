@@ -6,7 +6,7 @@ import './mission.scss';
 const Mission: FunctionComponent = () => (
   <Container data-testid="mission-test" className="container-mission">
     <Row className="header-mission">
-      <h1> Notre Mission</h1>
+      <div className="heading"> Notre Mission</div>
       <h2>
         Nous sommes très motivés à rendre l'intelligence artificielle plus
         accessible en ...
@@ -17,9 +17,9 @@ const Mission: FunctionComponent = () => (
       <Col xs={{ order: 2 }} lg={{ size: 5, order: 1 }} xl={{ size: 6 }}>
         <MissionDiv name="communaute" />
       </Col>
-      <Col xs={{ order: 1 }} lg={{ size: 5, order: 2, offset: 1 }}>
+      <Col xs={{ order: 1 }} lg={{ size: 6, order: 2, offset: 0 }}>
         <div className="communaute-text">
-          <h2>Créant une communauté</h2>
+          <div className="heading">Créant une communauté</div>
           <p>
           Nous aimerions offrir des outils pour aider à l'épanouissement 
           de la communauté d’IA à Polytechnique. Nous voulons encourager les transferts de 
@@ -32,9 +32,9 @@ const Mission: FunctionComponent = () => (
     </Row>
 
     <Row className="row-etudiants" xs={1} lg={2}>
-      <Col xs={{ order: 1 }} lg={{ size: 5, order: 1 }}>
+      <Col xs={{ order: 1 }} lg={{ size: 6, order: 1 }}>
         <div className="etudiants-text">
-          <h2>Encourageant et aidant les étudiants</h2>
+          <div className="heading">Encourageant et aidant les étudiants</div>
           <p>
           Beaucoup d’étudiants aimeraient lancer leur premier projet, 
           mais ils ne savent pas par où commencer ou même où trouver de l’aide. 
@@ -46,7 +46,7 @@ const Mission: FunctionComponent = () => (
       </Col>
       <Col
         xs={{ order: 2 }}
-        lg={{ size: 5, order: 2, offset: 1 }}
+        lg={{ size: 5, order: 2, offset: 0 }}
         xl={{ size: 6 }}
       >
         <MissionDiv name="etudiants" />
@@ -57,9 +57,9 @@ const Mission: FunctionComponent = () => (
       <Col xs={{ order: 2 }} lg={{ size: 5, order: 1 }} xl={{ size: 6 }}>
         <MissionDiv name="opportunite" />
       </Col>
-      <Col xs={{ order: 1 }} lg={{ size: 5, order: 2, offset: 1 }}>
+      <Col xs={{ order: 1 }} lg={{ size: 6, order: 2, offset: 0 }}>
         <div className="opportunite-text">
-          <h2>Créant des opportunités professionnelles</h2>
+          <div className="heading">Créant des opportunités professionnelles</div>
           <p>
           L’industrie est toujours en quête de nouveaux talents. 
           Néanmoins, il peut s'avérer difficile pour une entreprise 
