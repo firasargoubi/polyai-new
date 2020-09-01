@@ -37,10 +37,42 @@
 }
 
 .custom-navbar-selected {
-    color: black;
+    color: #000;
     font-style: bold;
 }
 
 body {
     padding-top: $navbar_height;
+}
+
+.mobile-brand{
+    margin-top: 0rem;
+    margin-left: 1rem;
+}
+
+// .mobile-toggler{
+//     margin-top: 1rem;
+// }
+
+.mobile-collapse {
+    margin-left: 2rem;
+    margin-top: 1rem;
+
+}
+
+
+.custom-nav-link-mobile {
+    text-decoration: none;
+    display: inline;
+    font-size: calc(8px + 2vmin);
+    color: black;
+    padding-right: 2vh;
+    transition: 0.3s;
+    opacity: 1;
+    background-color: rgba(255, 255, 255, 0.7);
+}
+
+.custom-nav-link-logo { 
+    width: calc(80px + 2vmin);
+    height: auto;
 }

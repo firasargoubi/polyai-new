@@ -32,6 +32,18 @@
     text-transform: uppercase;
 }
 
+
+.heading-calendar:after {
+    display: block;
+    height: 0.1rem;
+    background-color: #ef4852;
+    content: '';
+    width: 7rem;
+    margin: 0 auto;
+    margin-top: 2rem;
+}
+
+
 .details {
     font-weight: 600;
     width: 20%;

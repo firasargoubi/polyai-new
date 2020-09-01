@@ -1,48 +1,213 @@
-import {AnimatePresence} from 'framer-motion';
-import React, { FunctionComponent } from 'react';
-import {  Link, NavLink, Route, Switch} from 'react-router-dom';
-import {Navbar} from 'reactstrap';
+import { AnimatePresence } from 'framer-motion';
+import React, { FunctionComponent, useEffect, useState } from 'react';
+import { Link, NavLink, Route, Switch } from 'react-router-dom';
+import {
+    Collapse,
+    Nav,
+    Navbar,
+    NavbarBrand,
+    NavbarToggler,
+    NavItem,
+} from 'reactstrap';
 import AboutComponent from '../about/about';
 import AccueilPage from '../accueil-page/components/accueil-page';
 import EventsPage from '../events-page/components/events-page';
 import ScrollToTop from '../scrollToTop/scrollToTop';
-import { ReactComponent as LogoSvg} from './../../images/logo_polyai_blanc.svg';
+import { ReactComponent as LogoSvg } from './../../images/logo_polyai_blanc.svg';
+import LogoSvgColor from './../../images/logo_polyai_transparent.png';
+
 import './navbar.scss';
 
 const NavbarComponent: FunctionComponent = () => {
-    return (
-        <div>
-            <Navbar className="custom-nav-wrapper" fixed="top" >
-                <div className="custom-navbar-brand">
-                    <Link to={'/'} > 
-                        <LogoSvg/>
-                    </Link>
-                </div>
+    const size = useWindowSize();
 
-                <div className="custom-navbar-routes">
-                    <NavLink exact={true} to={'/'} className="custom-nav-link" activeClassName="custom-navbar-selected">Accueil</NavLink>
-                    <NavLink to={'/evenements'} className="custom-nav-link" activeClassName="custom-navbar-selected">Événements</NavLink>
-                    <NavLink to={'/about'} className="custom-nav-link" activeClassName="custom-navbar-selected">À Propos</NavLink>
-                    <a
-                        className="custom-nav-link"
-                        href="https://docs.google.com/forms/d/e/1FAIpQLSf6giHap-r7tGXrn7yawK_Lh3DfWfkanLhagaqrJmvWJT8nPA/viewform?usp=pp_url"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                    >Rejoindre PolyAI</a>
-                </div>
-            </Navbar>
-            <AnimatePresence>
-                <ScrollToTop/>
-                <Switch>
-                    {/* TODO replace temp routes and components */}
+    const [collapsed, setCollapsed] = useState(true);
+    const toggleNavbar = () => setCollapsed(!collapsed);
+
+    if (size.width > 480) {
+        return (
+            <div>
+                <Navbar className="custom-nav-wrapper" fixed="top">
+                    <div className="custom-navbar-brand">
+                        <Link to={'/'}>
+                            <LogoSvg />
+                        </Link>
+                    </div>
+
+                    <div className="custom-navbar-routes">
+                        <NavLink
+                            exact={true}
+                            to={'/'}
+                            className="custom-nav-link"
+                            activeClassName="custom-navbar-selected"
+                        >
+                            Accueil
+                        </NavLink>
+                        <NavLink
+                            to={'/evenements'}
+                            className="custom-nav-link"
+                            activeClassName="custom-navbar-selected"
+                        >
+                            Événements
+                        </NavLink>
+                        <NavLink
+                            to={'/about'}
+                            className="custom-nav-link"
+                            activeClassName="custom-navbar-selected"
+                        >
+                            À Propos
+                        </NavLink>
+                        <a
+                            className="custom-nav-link"
+                            href="https://docs.google.com/forms/d/e/1FAIpQLSf6giHap-r7tGXrn7yawK_Lh3DfWfkanLhagaqrJmvWJT8nPA/viewform?usp=pp_url"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            Rejoindre PolyAI
+                        </a>
+                    </div>
+                </Navbar>
+                <AnimatePresence>
+                    <ScrollToTop />
+                    <Switch>
+                        {/* TODO replace temp routes and components */}
                         <Route exact={true} path="/" component={AccueilPage} />
                         <Route path="/evenements" component={EventsPage} />
                         {/* <Route path="/contact" component={HomeComponent} /> */}
                         <Route path="/about" component={AboutComponent} />
-                </Switch>
-            </AnimatePresence>
-        </div>
-    );
+                    </Switch>
+                </AnimatePresence>
+            </div>
+        );
+    } else {
+        return (
+            <div>
+                <Navbar color="faded" fixed="top" light={true}>
+                    <NavbarBrand href="/" className="mr-auto mobile-brand ">
+                        
+                        <img
+                            src={LogoSvgColor}
+                            className="custom-nav-link-logo"
+                            alt=""
+                        />
+                    
+                    </NavbarBrand>
+                    <NavbarToggler
+                        onClick={toggleNavbar}
+                        className="mr-2 mobile-toggler"
+                    />
+                    <Collapse
+                        className="mobile-collapse"
+                        isOpen={!collapsed}
+                        navbar={true}
+                    >
+                        <Nav navbar={true}>
+                            <NavItem>
+                                <NavLink
+                                    exact={true}
+                                    to={'/'}
+                                    className="custom-nav-link-mobile"
+                                    activeClassName="custom-navbar-selected"
+                                >
+                                    Accueil
+                                </NavLink>
+                            </NavItem>
+                            <NavItem>
+                                <NavLink
+                                    to={'/evenements'}
+                                    className="custom-nav-link-mobile"
+                                    activeClassName="custom-navbar-selected"
+                                >
+                                    Événements
+                                </NavLink>
+                            </NavItem>
+
+                            <NavItem>
+                                <NavLink
+                                    to={'/about'}
+                                    className="custom-nav-link-mobile"
+                                    activeClassName="custom-navbar-selected"
+                                >
+                                    À Propos
+                                </NavLink>
+                            </NavItem>
+                            <NavItem>
+                                <a
+                                    className="custom-nav-link-mobile"
+                                    href="https://docs.google.com/forms/d/e/1FAIpQLSf6giHap-r7tGXrn7yawK_Lh3DfWfkanLhagaqrJmvWJT8nPA/viewform?usp=pp_url"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                >
+                                    Rejoindre PolyAI
+                                </a>
+                            </NavItem>
+                        </Nav>
+                    </Collapse>
+                </Navbar>
+                <AnimatePresence>
+                    <ScrollToTop />
+                    <Switch>
+                        {/* TODO replace temp routes and components */}
+                        <Route exact={true} path="/" component={AccueilPage} />
+                        <Route path="/evenements" component={EventsPage} />
+                        {/* <Route path="/contact" component={HomeComponent} /> */}
+                        <Route path="/about" component={AboutComponent} />
+                    </Switch>
+                </AnimatePresence>
+            </div>
+        );
+    }
+};
+
+{
+    /* <div>
+<Navbar color="faded" light>
+  <NavbarBrand href="/" className="mr-auto">reactstrap</NavbarBrand>
+  <NavbarToggler onClick={toggleNavbar} className="mr-2" />
+  <Collapse isOpen={!collapsed} navbar>
+    <Nav navbar>
+      <NavItem>
+        <NavLink href="/components/">Components</NavLink>
+      </NavItem>
+      <NavItem>
+        <NavLink href="https://github.com/reactstrap/reactstrap">GitHub</NavLink>
+      </NavItem>
+    </Nav>
+  </Collapse>
+</Navbar>
+</div> */
+}
+
+// Hook
+const useWindowSize = () => {
+    // Initialize state with undefined width/height so server and client renders match
+    // Learn more here: https://joshwcomeau.com/react/the-perils-of-rehydration/
+    const [windowSize, setWindowSize] = useState({
+        width: undefined,
+        height: undefined,
+    });
+
+    useEffect(() => {
+        // Handler to call on window resize
+        const handleResize = () => {
+            // Set window width/height to state
+            setWindowSize({
+                width: window.innerWidth,
+                height: window.innerHeight,
+            });
+        };
+
+        // Add event listener
+        window.addEventListener('resize', handleResize);
+
+        // Call handler right away so state gets updated with initial window size
+        handleResize();
+
+        // Remove event listener on cleanup
+        return () => window.removeEventListener('resize', handleResize);
+    }, []); // Empty array ensures that effect is only run on mount
+
+    return windowSize;
 };
 
 export default NavbarComponent;
