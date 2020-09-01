@@ -59,6 +59,14 @@
         }
         background-color: #f3f7f3;
         padding: 3rem 3rem;
+
+
+        @media (max-width: 575.98px) {
+            .heading {
+                font-size: 1.6rem;
+            }
+        }
+        
         
     }
 }
@@ -75,20 +83,7 @@
             margin-bottom: 1.3em;
         }
     }
-    .communaute-text,
-    .etudiants-text,
-    .opportunite-text {
-        // h2 {
-        //     font-size: 30px!important;
-        //     margin-bottom: 0.4em;
-        //     font-weight: 500;
-        // }
-        // p {
-        //     font-size: 20px!important;
-        //     text-align: justify;
-        // }
-    }
-}
+
 
 @media (max-width: 300px) {
     .header-mission {
