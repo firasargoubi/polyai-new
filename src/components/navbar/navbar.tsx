@@ -70,10 +70,8 @@ const NavbarComponent: FunctionComponent = () => {
                 <AnimatePresence>
                     <ScrollToTop />
                     <Switch>
-                        {/* TODO replace temp routes and components */}
                         <Route exact={true} path="/" component={AccueilPage} />
                         <Route path="/evenements" component={EventsPage} />
-                        {/* <Route path="/contact" component={HomeComponent} /> */}
                         <Route path="/about" component={AboutComponent} />
                     </Switch>
                 </AnimatePresence>
@@ -82,13 +80,13 @@ const NavbarComponent: FunctionComponent = () => {
     } else {
         return (
             <div>
-                <Navbar color="faded" fixed="top" light={true}>
+                <Navbar className="white-background" fixed="top" light={true}>
                     <NavbarBrand href="/" className="mr-auto mobile-brand ">
                         
                         <img
                             src={LogoSvgColor}
                             className="custom-nav-link-logo"
-                            alt=""
+                            alt="PolyAI"
                         />
                     
                     </NavbarBrand>
@@ -147,10 +145,8 @@ const NavbarComponent: FunctionComponent = () => {
                 <AnimatePresence>
                     <ScrollToTop />
                     <Switch>
-                        {/* TODO replace temp routes and components */}
                         <Route exact={true} path="/" component={AccueilPage} />
                         <Route path="/evenements" component={EventsPage} />
-                        {/* <Route path="/contact" component={HomeComponent} /> */}
                         <Route path="/about" component={AboutComponent} />
                     </Switch>
                 </AnimatePresence>

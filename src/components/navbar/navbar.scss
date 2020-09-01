@@ -22,6 +22,10 @@
     padding: 0px !important;
 }
 
+.white-background {
+    background-color: white;
+}
+
 .custom-nav-link {
     text-decoration: none;
     display: inline;
@@ -45,7 +49,7 @@ body {
     padding-top: $navbar_height;
 }
 
-.mobile-brand{
+.mobile-brand {
     margin-top: 0rem;
     margin-left: 1rem;
 }
@@ -53,13 +57,10 @@ body {
 // .mobile-toggler{
 //     margin-top: 1rem;
 // }
-
 .mobile-collapse {
     margin-left: 2rem;
     margin-top: 1rem;
-
 }
-
 
 .custom-nav-link-mobile {
     text-decoration: none;
@@ -72,7 +73,7 @@ body {
     background-color: rgba(255, 255, 255, 0.7);
 }
 
-.custom-nav-link-logo { 
+.custom-nav-link-logo {
     width: calc(80px + 2vmin);
     height: auto;
 }
