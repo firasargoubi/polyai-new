@@ -53,6 +53,8 @@ const DEV_PROJECTS: Project[] = [
     },
 ];
 
+const URL = 'https://docs.google.com/forms/d/e/1FAIpQLSf6giHap-r7tGXrn7yawK_Lh3DfWfkanLhagaqrJmvWJT8nPA/viewform?usp=pp_url';
+
 const ProjectsPage: FunctionComponent = () => {
     return (
         <motion.div
@@ -86,7 +88,7 @@ const ProjectsPage: FunctionComponent = () => {
                     </h5>
                 </Row>
                 <Row className="center">
-                    <Button> Rejoindre notre équipe</Button>
+                    <Button onClick={ () => window.open(URL, '_blank')}> Rejoindre notre équipe</Button>
                 </Row>
             </Container>
 
@@ -109,7 +111,7 @@ const ProjectsPage: FunctionComponent = () => {
                     </h5>
                 </Row>
                 <Row className="center">
-                    <Button> Rejoindre notre équipe</Button>
+                    <Button onClick={ () => window.open(URL, '_blank')}> Rejoindre notre équipe</Button>
                 </Row>
             </Container>
 
