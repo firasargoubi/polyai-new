@@ -3,19 +3,38 @@
     "version": "0.1.0",
     "private": true,
     "dependencies": {
-        "@testing-library/jest-dom": "^4.2.4",
-        "@testing-library/react": "^9.5.0",
+        "@babel/register": "^7.10.5",
+        "@fortawesome/fontawesome-svg-core": "^1.2.30",
+        "@fortawesome/free-brands-svg-icons": "^5.14.0",
+        "@fortawesome/free-solid-svg-icons": "^5.14.0",
+        "@fortawesome/react-fontawesome": "^0.1.11",
         "@testing-library/user-event": "^7.2.1",
+        "@types/aos": "^3.0.3",
         "@types/jest": "^24.9.1",
         "@types/node": "^12.12.50",
         "@types/react": "^16.9.43",
+        "@types/react-bootstrap": "^1.0.1",
         "@types/react-dom": "^16.9.8",
+        "@types/react-loader-spinner": "^3.1.0",
+        "@types/react-router-dom": "^5.1.5",
+        "@types/react-vertical-timeline-component": "^3.0.0",
+        "@types/reactstrap": "^8.5.0",
+        "aos": "^2.3.4",
+        "axios": "^0.20.0",
+        "bootstrap": "^4.5.0",
+        "framer-motion": "^2.5.1",
+        "intersection-observer": "^0.11.0",
+        "mutationobserver-shim": "^0.3.7",
         "node-sass": "^4.14.1",
         "react": "^16.13.1",
+        "react-bootstrap": "^1.2.2",
         "react-dom": "^16.13.1",
         "react-hook-form": "^6.0.7",
+        "react-loader-spinner": "^3.1.14",
         "react-router-dom": "^5.2.0",
-        "react-scripts": "3.4.1"
+        "react-scripts": "3.4.1",
+        "react-vertical-timeline-component": "^3.0.2",
+        "reactstrap": "^8.5.1"
     },
     "scripts": {
         "start": "react-scripts start",
@@ -26,7 +45,10 @@
         "lint-fix": "tslint --project ./tsconfig.json --format stylish --fix"
     },
     "eslintConfig": {
-        "extends": "react-app"
+        "extends": "react-app",
+        "rules": {
+            "jsx-a11y/anchor-is-valid": "off"
+        }
     },
     "browserslist": {
         "production": [
@@ -41,6 +63,9 @@
         ]
     },
     "devDependencies": {
+        "@testing-library/dom": "^7.22.1",
+        "@testing-library/jest-dom": "^4.2.4",
+        "@testing-library/react": "^9.5.0",
         "prettier": "^2.0.5",
         "tslint": "^6.1.2",
         "tslint-config-prettier": "^1.18.0",
