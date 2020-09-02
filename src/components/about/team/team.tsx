@@ -92,11 +92,11 @@ const Team: FunctionComponent = () => (
       </Col>
       <Col>
         <PersonCard
-          image="paulclas"
-          poste="Événements"
-          name="Paul Clas"
-          texte="Paul Clas est un étudiant de troisième année en génie informatique à Polytechnique Montréal. Il travaille présentement sur un projet de développement durable qui utilise de l’apprentissage profond. "
-          linkedin="https://www.linkedin.com/in/paulclas/"
+          image="manu"
+          poste="Développeur"
+          name="Manuel Pellerin"
+          texte="Manuel Pellerin est un étudiant de troisième année en génie logiciel. Ayant récemment pris intérêt à l’intelligence artificielle, il cherche présentement à approfondir ses connaissances en IA et à contribuer à des projets excitants."
+          linkedin="https://www.linkedin.com/in/manuel-pellerin-220523174/"
           backBackgroundColor="#EF485D"
           folder="members"
         />

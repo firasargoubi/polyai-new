@@ -3,7 +3,7 @@ import { Button, Col, Container, Row } from 'reactstrap';
 import PersonCard from '../person-card/person-card';
 import './collaborators.scss';
 
-const URL = 'https://google.com';
+const URL = 'mailto:comitepolyai@gmail.com';
 
 const Collaborators: FunctionComponent = () => (
 

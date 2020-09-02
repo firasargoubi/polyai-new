@@ -17,6 +17,7 @@ import alexR from '../../../images/members/alexandreR.jpg';
 import esther from '../../../images/members/esther.jpg';
 import fabriceAI from '../../../images/members/fabriceAI.jpg';
 import jeremy from '../../../images/members/jeremy.jpg';
+import manu from '../../../images/members/manu.jpg';
 import michelle from '../../../images/members/michelle.jpg';
 import youcef from '../../../images/members/youcef.jpg';
 import '../styles/notre-equipe.scss';
@@ -62,6 +63,12 @@ const items = [
         src: michelle,
         position: 'Membre Événements',
         name: 'Michelle Sepkap',
+        linkedin: 'https://www.linkedin.com/in/michelle-sepkap-78aa19145/',
+    },
+    {
+        src: manu,
+        position: 'Développeur',
+        name: 'Manuel Pellerin',
         linkedin: 'https://www.linkedin.com/in/michelle-sepkap-78aa19145/',
     },
 ];

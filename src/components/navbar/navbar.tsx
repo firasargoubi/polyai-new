@@ -16,6 +16,7 @@ import ScrollToTop from '../scrollToTop/scrollToTop';
 import { ReactComponent as LogoSvg } from './../../images/logo_polyai_blanc.svg';
 import LogoSvgColor from './../../images/logo_polyai_transparent.png';
 
+import ProjectsPage from '../projects/projects';
 import './navbar.scss';
 
 const NavbarComponent: FunctionComponent = () => {
@@ -24,7 +25,7 @@ const NavbarComponent: FunctionComponent = () => {
     const [collapsed, setCollapsed] = useState(true);
     const toggleNavbar = () => setCollapsed(!collapsed);
 
-    if (size.width > 480) {
+    if (size !== undefined && size.width > 480) {
         return (
             <div>
                 <Navbar className="custom-nav-wrapper" fixed="top">
@@ -51,6 +52,13 @@ const NavbarComponent: FunctionComponent = () => {
                             Événements
                         </NavLink>
                         <NavLink
+                            to={'/projects'}
+                            className="custom-nav-link"
+                            activeClassName="custom-navbar-selected"
+                        >
+                            Projets
+                        </NavLink>
+                        <NavLink
                             to={'/about'}
                             className="custom-nav-link"
                             activeClassName="custom-navbar-selected"
@@ -73,6 +81,7 @@ const NavbarComponent: FunctionComponent = () => {
                         <Route exact={true} path="/" component={AccueilPage} />
                         <Route path="/evenements" component={EventsPage} />
                         <Route path="/about" component={AboutComponent} />
+                        <Route path="/projects" component={ProjectsPage} />
                     </Switch>
                 </AnimatePresence>
             </div>
@@ -119,7 +128,15 @@ const NavbarComponent: FunctionComponent = () => {
                                     Événements
                                 </NavLink>
                             </NavItem>
-
+                            <NavItem>
+                                <NavLink
+                                    to={'/projects'}
+                                    className="custom-nav-link-mobile"
+                                    activeClassName="custom-navbar-selected"
+                                >
+                                    Projets
+                                </NavLink>
+                            </NavItem>
                             <NavItem>
                                 <NavLink
                                     to={'/about'}
@@ -148,6 +165,7 @@ const NavbarComponent: FunctionComponent = () => {
                         <Route exact={true} path="/" component={AccueilPage} />
                         <Route path="/evenements" component={EventsPage} />
                         <Route path="/about" component={AboutComponent} />
+                        <Route path="/projects" component={ProjectsPage} />
                     </Switch>
                 </AnimatePresence>
             </div>
