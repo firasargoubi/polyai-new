@@ -20,10 +20,10 @@ const RESEARCH_PROJECTS: Project[] = [
             modèle et délivrer des résultats.`,
         image: METIS,
         members: [
-            'Manuel Pellerin',
+            'Youcef Anis Dilmi', 'Sanmar Simon', 'Michelle Sepkap', 'Jeremy Thai',
         ],
         mentors: [
-            'Fabrice Simo Defo',
+            'Fabrice Simo Defo', 'André Diler',
         ],
     },
     {
@@ -34,10 +34,10 @@ const RESEARCH_PROJECTS: Project[] = [
             Notre rôle est de les aider en travaillant de paire avec eux à l'élaboration de leur modèle et délivrer des résultats.`,
         image: POLYCORTEX,
         members: [
-            'Manuel Pellerin',
+            'Manuel Pellerin', 'Michelle Sepkap', 'Ali Ameziane Hassani',
         ],
         mentors: [
-            'Fabrice Simo Defo',
+            'Fabrice Charbonneau',
         ],
     },
 ];
