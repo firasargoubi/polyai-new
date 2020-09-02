@@ -1,6 +1,6 @@
 import React, { FunctionComponent } from 'react';
-import Project from '../../../interfaces/project';
 import { Container } from 'reactstrap';
+import Project from '../../../interfaces/project';
 import './project-card.scss';
 
 interface ProjectCardProps {

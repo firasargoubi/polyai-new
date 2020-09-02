@@ -17,9 +17,9 @@ import alexR from '../../../images/members/alexandreR.jpg';
 import esther from '../../../images/members/esther.jpg';
 import fabriceAI from '../../../images/members/fabriceAI.jpg';
 import jeremy from '../../../images/members/jeremy.jpg';
+import manu from '../../../images/members/manu.jpg';
 import michelle from '../../../images/members/michelle.jpg';
 import youcef from '../../../images/members/youcef.jpg';
-import manu from '../../../images/members/manu.jpg';
 import '../styles/notre-equipe.scss';
 
 const items = [

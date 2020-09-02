@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion';
 import React, { FunctionComponent } from 'react';
-import { Col, Container, Jumbotron, Row, Button } from 'reactstrap';
+import { Button, Col, Container, Jumbotron, Row } from 'reactstrap';
 import METIS from '../../images/project_metis.png';
 import POLYCORTEX from '../../images/project_polycortex.jpeg';
 import DATACENTER from '../../images/server.jpeg';

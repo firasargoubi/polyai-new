@@ -16,8 +16,8 @@ import ScrollToTop from '../scrollToTop/scrollToTop';
 import { ReactComponent as LogoSvg } from './../../images/logo_polyai_blanc.svg';
 import LogoSvgColor from './../../images/logo_polyai_transparent.png';
 
-import './navbar.scss';
 import ProjectsPage from '../projects/projects';
+import './navbar.scss';
 
 const NavbarComponent: FunctionComponent = () => {
     const size = useWindowSize();
