@@ -23,7 +23,7 @@ const EventsFeatured: FunctionComponent<EventsFeaturedProps> = ({featuredEvent, 
                 <Row>
                     <Col lg={6} md={12} className="section-featured-box">
                         <div className="image-stack-container">
-                            <div className="image-stack">
+                            <div className="image-stack-events">
                                 <div className="image-stack__item--top">
                                     <div className="image-top-wrapper">
                                         <img

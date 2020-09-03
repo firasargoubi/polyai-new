@@ -18,6 +18,8 @@
         background-image: linear-gradient(rgba(255, 255, 255, 0.6), rgba(255, 255, 255, 0.4)), url(../../images/projects3.jpeg);
     }
     .our-projects {
+
+        padding: 7rem 0;
         .heading {
             font-weight: 200;
             letter-spacing: 0.2rem;
@@ -26,8 +28,27 @@
             text-transform: uppercase;
             margin: 0 auto;
         }
+
+
+
+
+@media only screen and (max-width: 480px) {
+
+
+.heading {
+    font-size: 2rem;
+                }
+        
+            
+            
+
+}
+
+        
     }
     .center {
         justify-content: center;
     }
 }
+
+

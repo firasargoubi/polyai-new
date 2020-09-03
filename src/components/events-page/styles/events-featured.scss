@@ -109,10 +109,11 @@
     width: 100%;
 }
 
-.image-stack {
+.image-stack-events {
     display: grid;
     grid-template-rows: 1fr;
     max-width: 500px;
+    width: 500px;
     margin: 0 auto 2rem auto;
 }
 
