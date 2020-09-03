@@ -69,22 +69,17 @@ const AccueilPartenaires: FunctionComponent<AccueilPartenairesProps> = (
                     </Col>
                     <Col lg={5} xs={12} className="box">
                         <p data-testid="description1" className="text">
-                            Contrary to popular belief, Lorem Ipsum is not
-                            simply random text. It has roots in a piece of
-                            classical Latin literature from 45 BC, making it
-                            over 2000 years old. Richard McClintock.
+                            Si vous êtes interessé à organiser un événement avec nous ou de
+                            supporter nos divers activités, contactez-nous! Commanditer PolyAI, c’est appuyer des 
+                            étudiants et des futurs professionnels motivés et passionnés par la science des données.
                         </p>
                         <p data-testid="description2" className="text">
-                            Contrary to popular belief, Lorem Ipsum is not
-                            simply random text. It has roots in a piece of
-                            classical Latin literature from 45 BC, making it
-                            over 2000 years old. Richard McClintock, a Latin
-                            professor at Hampden-Sydney College in Virginia,
+                        C’est l’opportunité idéale pour votre entreprise de se démarquer, 
+                        de rejoindre un grand nombre de nouveaux talents, de faire valoir 
+                        vos technologies, recruter et, bien sûr, d’avoir un impact au coeur de la
+                        communauté étudiante.
                         </p>
-                        {/* TODO: Temporary fix. An empty href prevents 
-        the CI/CD from completing. Set the appropriate link 
-        based of the event data. */}
-                        <a href="http://www.google.com" className="link">
+                        <a href="mailto:comitepolyai@gmail.com" target="_blank" rel="noopener noreferrer" className="link">
                             Devenir un partenaire
                         </a>
                     </Col>

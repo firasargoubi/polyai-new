@@ -35,7 +35,25 @@
 
 .section-featured-heading {
     margin-bottom: 2rem;
+    font-weight: 200;
+    letter-spacing: 0.2rem;
+    color: #555;
+    font-size: 2.7rem;
+    text-align: center;
+    text-transform: uppercase;
 }
+
+
+.section-featured-heading:after {
+    display: block;
+    height: 0.1rem;
+    background-color: #ef4852;
+    content: '';
+    width: 7rem;
+    margin: 0 auto;
+    margin-top: 2rem;
+}
+
 
 /*************************************/
 /*              TEXTBOX              */
@@ -50,9 +68,10 @@
 
 .section-featured-text {
     font-size: 1.05rem;
-    line-height: 160%;
+    line-height: 180%;
     font-weight: 300;
     padding: 4rem 3rem 0 2rem;
+     text-align: justify;
 }
 
 .section-featured-text:last-of-type {

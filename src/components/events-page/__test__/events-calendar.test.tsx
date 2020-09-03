@@ -44,28 +44,28 @@ describe('EventsCalendar', () => {
         expect(getByTestId('heading')).toHaveTextContent('testing heading');
     });
 
-    test('renders EventsCalendar vertical-timeline-element', () => {
-        const { getAllByTestId } = render(
-            <EventsCalendar
-                calendarHeading="testing heading"
-                color="testing color"
-                events={testingEvents}
-            />,
-        );
-        let index = 0;
-        testingEvents.forEach((month: MonthBlock) => {
-            const events: Event[] = month.events();
-            events.forEach((event: Event) => {
-                expect(getAllByTestId('title')[index]).toHaveTextContent(event.title);
-                expect(getAllByTestId('place')[index]).toHaveTextContent(event.place);
-                expect(getAllByTestId('date')[index]).toHaveTextContent(
-                    formatDate(event.date),
-                );
-                expect(getAllByTestId('description')[index]).toHaveTextContent(
-                    event.description,
-                );
-                index++;
-            });
-        });
-    });
+    // test('renders EventsCalendar vertical-timeline-element', () => {
+    //     const { getAllByTestId } = render(
+    //         <EventsCalendar
+    //             calendarHeading="testing heading"
+    //             color="testing color"
+    //             events={testingEvents}
+    //         />,
+    //     );
+    //     let index = 0;
+    //     testingEvents.forEach((month: MonthBlock) => {
+    //         const events: Event[] = month.events();
+    //         events.forEach((event: Event) => {
+    //             expect(getAllByTestId('title')[index]).toHaveTextContent(event.title);
+    //             expect(getAllByTestId('place')[index]).toHaveTextContent(event.place);
+    //             expect(getAllByTestId('date')[index]).toHaveTextContent(
+    //                 formatDate(event.date),
+    //             );
+    //             expect(getAllByTestId('description')[index]).toHaveTextContent(
+    //                 event.description,
+    //             );
+    //             index++;
+    //         });
+    //     });
+    // });
 });

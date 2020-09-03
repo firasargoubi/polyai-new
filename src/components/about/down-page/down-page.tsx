@@ -6,7 +6,7 @@ import './down-page.scss';
 
 const DownPage: FunctionComponent = () => {
     return (
-      <Container data-testid="downpage-test">
+      <Container data-testid="downpage-test" className="container-down">
         <Row xs={1} md={2}>
           <Col md={{ size: 5 }} className="col-formulaire">
             <h1>Nous rejoindre</h1>

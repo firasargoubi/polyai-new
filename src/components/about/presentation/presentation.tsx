@@ -5,7 +5,7 @@ import './presentation.scss';
 const Presentation: FunctionComponent = () => (
   <div data-testid="presentation-test" className="haut-de-page">
     <Jumbotron className="background-a-propos" fluid={true}>
-      <h1>Notre Équipe</h1>
+      <div className="about-heading">à propos</div>
     </Jumbotron>
   </div>
 );

@@ -4,8 +4,9 @@ import { render } from '@testing-library/react';
 import React from 'react';
 import PersonCard from './person-card';
 
-test('TeamCard renders correctly', () => {
-  const { queryByTestId } = render(<PersonCard name="nom" image="teamcardtest" poste="poste" texte="texte" />);
+test('PersonCard renders correctly', () => {
+  const { queryByTestId } = render(<PersonCard name="nom" 
+  image="teamcardtest" poste="poste" texte="texte" backBackgroundColor="#ffffff" linkedin="" folder="members"/>);
 
   expect(queryByTestId('teamcard-test')).toBeTruthy();
 });

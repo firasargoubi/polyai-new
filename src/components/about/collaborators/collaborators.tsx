@@ -3,13 +3,13 @@ import { Button, Col, Container, Row } from 'reactstrap';
 import PersonCard from '../person-card/person-card';
 import './collaborators.scss';
 
-const URL = 'https://google.com';
+const URL = 'mailto:comitepolyai@gmail.com';
 
 const Collaborators: FunctionComponent = () => (
 
 <Container data-testid="collaborators-test" className="container-collaborator">
     <Row>
-        <h1>Nos Collaborateurs</h1>
+        <div className="heading">Nos Collaborateurs</div>
     </Row>
 
     <Row xs={2} lg={3}>

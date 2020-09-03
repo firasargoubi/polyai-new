@@ -45,7 +45,10 @@
         "lint-fix": "tslint --project ./tsconfig.json --format stylish --fix"
     },
     "eslintConfig": {
-        "extends": "react-app"
+        "extends": "react-app",
+        "rules": {
+            "jsx-a11y/anchor-is-valid": "off"
+        }
     },
     "browserslist": {
         "production": [
