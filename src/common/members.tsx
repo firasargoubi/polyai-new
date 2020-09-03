@@ -31,7 +31,7 @@ const MEMBERS: Member[] = [
     },
     {
         imageName: 'alexandreM.jpg',
-        poste: 'Secrétaire',
+        poste: 'Tech Lead & Secrétaire',
         name: 'Alexandre Musaraganyi',
         texte: 'Alexandre est un étudiant en génie informatique. Curieux du fonctionnement de l\'ensemble de l\'infrastructure informatique, il s\'est vu dernièrement grandir un intérêt pour l\'intelligence artificielle.',
         linkedin: 'https://www.linkedin.com/in/alexandre-musaraganyi-5295a7117/',
