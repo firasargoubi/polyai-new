@@ -2,11 +2,19 @@ import '@testing-library/jest-dom/extend-expect';
 import { render } from '@testing-library/react';
 // import 'mutationobserver-shim';
 import React from 'react';
+import Member from '../../../interfaces/member';
 import PersonCard from './person-card';
 
+const member: Member = {
+    imageName: 'youcef.jpg',
+    linkedin: '',
+    name: '',
+    poste: '',
+    texte: '',
+};
+
 test('PersonCard renders correctly', () => {
-  const { queryByTestId } = render(<PersonCard name="nom" 
-  image="teamcardtest" poste="poste" texte="texte" backBackgroundColor="#ffffff" linkedin="" folder="members"/>);
+  const { queryByTestId } = render(<PersonCard member={member} backBackgroundColor="#ffffff" folder="members"/>);
 
   expect(queryByTestId('teamcard-test')).toBeTruthy();
 });
