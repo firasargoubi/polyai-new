@@ -1,17 +1,19 @@
 @import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@800&display=swap');
-
 .section-qui-sommes-nous {
     position: relative;
     width: auto;
     height: 100vh;
     padding: 10rem 0;
+    overflow: hidden;
 }
+
 .qui-sommes-nous-image {
-  width: auto;
-  height: 80vh;
-  position: absolute;
-right: 0;
+    width: auto;
+    height: 80vh;
+    position: absolute;
+    right: 0;
 }
+
 .text-grid {
     margin: 0;
     position: absolute;
@@ -30,9 +32,11 @@ right: 0;
     grid-column: 1/8;
     white-space: nowrap
 }
+
 .text-grid div:nth-child(2) {
     grid-column: 5/9;
 }
+
 .text-grid div:nth-child(3) {
     font-family: Open Sans;
     font-size: 4.4rem;
@@ -43,6 +47,7 @@ right: 0;
     margin-top: -1rem;
     margin-right: 3.2rem;
 }
+
 .text-grid div:nth-child(4) {
     grid-column: 2/9;
     width: 80%;
@@ -75,16 +80,11 @@ right: 0;
 // Large devices (desktops, less than 1200px)
 @media only screen and (max-width: 1199.98px) {
     .text-grid div:nth-child(3) {
-
         margin-top: -0.7rem;
     }
     .text-grid {
-left:40%
+        left: 40%
     }
-
-
-    
-    
 }
 
 // Medium devices (tablets, less than 992px)
@@ -95,24 +95,19 @@ left:40%
     .text-grid div:nth-child(3) {
         font-size: 3.3rem;
     }
-
     .text-grid div:nth-child(4) {
         font-size: 1rem;
         padding-top: 0;
     }
-
     .qui-sommes-nous-image {
         height: 50vw;
         top: 20vw;
-      }
-
-      .section-qui-sommes-nous {
-height: 80vw;
+    }
+    .section-qui-sommes-nous {
+        height: 80vw;
     }
     .text-grid {
-
         left: 40%;
-  
     }
 }
 
@@ -125,10 +120,8 @@ height: 80vw;
         font-size: 2.5rem;
         margin-right: 1rem;
     }
-
     .text-grid div:nth-child(4) {
         font-size: 0.8rem;
-
         margin-top: -0.1rem;
     }
 }
@@ -138,7 +131,6 @@ height: 80vw;
         font-size: 2rem;
         letter-spacing: -0.1rem;
     }
-
     .text-grid div:nth-child(3) {
         font-size: 2rem;
         margin-top: -0.5rem;
@@ -146,28 +138,22 @@ height: 80vw;
     .text-grid div:nth-child(4) {
         font-size: 0.6rem;
     }
-
     .qui-sommes-nous-image {
         height: 70vw;
         top: 20vw;
-      }
-
-      .section-qui-sommes-nous {
-height: 110vw;
+    }
+    .section-qui-sommes-nous {
+        height: 110vw;
     }
     .text-grid {
-
         left: 38%;
-  
     }
-
 }
 
 @media only screen and (max-width: 480px) {
     .text-grid div:nth-child(1) {
         font-size: 1.3rem;
     }
-
     .text-grid div:nth-child(3) {
         font-size: 1.3rem;
         margin-top: -0.5rem;
@@ -183,7 +169,6 @@ height: 110vw;
     .text-grid div:nth-child(1) {
         font-size: 1rem;
     }
-
     .text-grid div:nth-child(3) {
         font-size: 1rem;
         margin-right: 0rem;
@@ -197,7 +182,6 @@ height: 110vw;
     .text-grid div:nth-child(1) {
         font-size: 0.8rem;
     }
-
     .text-grid div:nth-child(3) {
         font-size: 0.8rem;
     }

@@ -21,7 +21,7 @@ const RESEARCH_PROJECTS: Project[] = [
         ],
     },
     {
-        title: 'Analyse intelligent des cycles du sommeil avec Polycortex',
+        title: 'Analyse intelligente des cycles du sommeil avec Polycortex',
         description: 
             `L’objectif du projet de Polycortex est d'être capable de classifier les différents types de sommeil de manière automatique grâce à l'intelligence artificielle.
             De plus, avec la classification donnée, être capable de détecter les potentiels maladies du sommeil en fonction de la proportion des différents cycles.
