@@ -1,37 +1,34 @@
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import React, { FunctionComponent } from 'react';
 import { Col, Container, Row } from 'reactstrap';
+import Member from '../../../interfaces/member';
 import './person-card.scss';
 
 interface PersonCardProps{
-    name: string;
-    image: string;
-    poste: string;
-    texte: string;
-    linkedin: string;
+    member: Member;
     backBackgroundColor: string;
     folder: string;
 }
 
-const PersonCard: FunctionComponent<PersonCardProps> = ({name,image,poste,texte,linkedin,backBackgroundColor, folder}) => {
+const PersonCard: FunctionComponent<PersonCardProps> = ({member, backBackgroundColor, folder}) => {
     return (
       <Container data-testid="teamcard-test" fluid={true}>
         <div className="div-card">
           <div className="card-presentation">
               <img
-                alt={poste}
-                src={require('../../../images/' + folder + '/' + image + '.jpg')}
+                alt={member.poste}
+                src={require('../../../images/' + folder + '/' + member.imageName)}
               />
             <h3>{name}</h3>
-            <h4>{poste}</h4>
+            <h4>{member.poste}</h4>
           </div>
           <div className="card-text" style={ {background: backBackgroundColor} }>
             <h3>{name}</h3>
-            <h4>{poste}</h4>
-            <p>{texte}</p>
+            <h4>{member.poste}</h4>
+            <p>{member.texte}</p>
             <ul>
               <li>
-                <a href={linkedin}>
+                <a href={member.linkedin}>
                   <FontAwesomeIcon icon={['fab', 'linkedin']} />
                 </a>
               </li>

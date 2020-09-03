@@ -88,6 +88,30 @@
     }
 }
 
+
+//ipad pro
+@media (min-width: 1024px) and (max-width:1200px) {
+   .card-text{
+      p{ 
+          font-size:10px !important;
+          margin-bottom:1% !important;
+      }
+   }
+}
+
+
+//ipad
+@media (min-width: 768px) and (max-width:1023px) {
+   .card-text{
+      p{
+          font-size:12px !important;
+          margin-bottom:0.5% !important;
+      }
+   }
+}
+
+
+
 @media (min-width: 300px) and (max-width:760px) {
     .div-card {
         height: 350px;
