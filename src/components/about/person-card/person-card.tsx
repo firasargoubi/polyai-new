@@ -1,8 +1,8 @@
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import React, { FunctionComponent } from 'react';
 import { Col, Container, Row } from 'reactstrap';
-import './person-card.scss';
 import Member from '../../../interfaces/member';
+import './person-card.scss';
 
 interface PersonCardProps{
     member: Member;

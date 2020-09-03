@@ -1,9 +1,9 @@
 import React, { FunctionComponent } from 'react';
 import { Button, Col, Container, Row } from 'reactstrap';
 import MEMBERS from '../../../common/members';
+import Member from '../../../interfaces/member';
 import PersonCard from '../person-card/person-card';
 import './team.scss';
-import Member from '../../../interfaces/member';
 
 const URL = 'https://docs.google.com/forms/d/e/1FAIpQLSf6giHap-r7tGXrn7yawK_Lh3DfWfkanLhagaqrJmvWJT8nPA/viewform?usp=pp_url';
 

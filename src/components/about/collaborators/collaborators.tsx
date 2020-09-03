@@ -1,6 +1,6 @@
 import React, { FunctionComponent } from 'react';
 import { Button, Col, Container, Row } from 'reactstrap';
-import COLLABORATORS from '../../../common/collaborators'
+import COLLABORATORS from '../../../common/collaborators';
 import PersonCard from '../person-card/person-card';
 import './collaborators.scss';
 
