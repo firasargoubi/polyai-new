@@ -64,6 +64,20 @@ const MEMBERS: Member[] = [
         texte: 'Michelle est une étudiante en 2eme année en génie informatique. Curieuse, elle aime apprendre et s’intéresse à plusieurs domaines de l’informatique dont l’intelligence artificielle. Elle aime aussi la nature, la danse, la musique, le théâtre, etc (la liste est longue!).',
         linkedin: 'https://www.linkedin.com/in/michelle-sepkap-78aa19145/',
     },
+    {
+        imageName: 'youcef.jpg',
+        poste: 'Développeur',
+        name: 'Youcef Anis Dilmi',
+        texte: ' Youcef ne se contente pas de ses cours, il est motivé par l’autoformation et aime s’attaquer à des problèmes dans diverses branches de la science. Youcef croit que l’imitation des caractéristiques des réseaux de neurones vivantes sera un élément clé pour la résolution de problèmes en intelligence artificielle dans l’avenir.',
+        linkedin: 'https://www.linkedin.com/in/youcef-anis-dilmi/',
+    }, 
+    // {
+    //     imageName: 'sanmar.jpg',
+    //     poste: 'Membre Commandites',
+    //     name: 'Sanmar Simon',
+    //     texte: '',
+    //     linkedin: 'https://www.linkedin.com/in/sanmar-simon-432a25177/',
+    // }
 ];
 
 export default MEMBERS;

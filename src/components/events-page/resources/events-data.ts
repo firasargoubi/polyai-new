@@ -8,6 +8,7 @@ export interface Event {
     description: string;
     description2: string;
     image: string;
+    facebook?: string;
 }
 
 const eventsData: Event[] = [
@@ -15,7 +16,7 @@ const eventsData: Event[] = [
         id: 0,
         date: new Date('2020/11/21'),
         title: 'CodeML',
-        place: 'TBA',
+        place: 'Online',
         description:
             `CodeML est un hackathon unique en son genre. Étendu sur
             48 heures, il consiste en une série de défis sur l’apprentissage machine de difficulté croissante. Cet
@@ -42,6 +43,7 @@ const eventsData: Event[] = [
         description2:
             'Conférence sur l\'intelligence artificielle, Conférence sur l\'intelligence artificielle, Conférence sur l\'intelligence artificielle, Conférence sur l\'intelligence artificielle',
         image: '',
+        facebook: 'https://www.facebook.com/events/3261913650585985/',
     },
     {
         id: 2,
@@ -69,6 +71,7 @@ const eventsData: Event[] = [
         description2:
             'Contrary to popular belief, Lorem Ipsum is not simply random text. It has roots in a piece of classical Latin literature from 45 BC, making it over 2000 years old. Richard McClintock, a Latin professor at Hampden-Sydney College in Virginia.',
         image: '',
+        facebook: 'https://www.facebook.com/events/3566711263359664/',
     },
 ];
 
