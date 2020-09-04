@@ -11,8 +11,7 @@
     font-size: 1.1rem;
     text-transform: uppercase;
     font-weight: 600;
-    box-shadow: 0 0 0 4px #fff, inset 0 2px 0 rgba(0, 0, 0, 0.08),
-        0 3px 0 4px rgba(0, 0, 0, 0.05);
+    box-shadow: 0 0 0 4px #fff, inset 0 2px 0 rgba(0, 0, 0, 0.08), 0 3px 0 4px rgba(0, 0, 0, 0.05);
     border-radius: 50%;
     background-color: #ef4852;
     width: 8rem;
@@ -32,7 +31,6 @@
     text-transform: uppercase;
 }
 
-
 .heading-calendar:after {
     display: block;
     height: 0.1rem;
@@ -42,7 +40,6 @@
     margin: 0 auto;
     margin-top: 2rem;
 }
-
 
 .details {
     font-weight: 600;
@@ -64,6 +61,29 @@
 .vertical-timeline-element-title,
 .vertical-timeline-element-subtitle {
     text-align: center;
+}
+
+.collapse-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: justify;
+    .btn-sinscrire {
+        align-content: center;
+        margin-top: 5px;
+        font-size: 16px;
+        transition-duration: 0.2s;
+        background-color: #EF485D;
+        font-family: "Open Sans";
+        border: none;
+        width: 40%;
+    }
+    .btn-sinscrire:hover {
+        background-color: #f0102c;
+    }
+    .btn-sinscrire:focus {
+        background-color: #f0102c;
+    }
 }
 
 @media only screen and (max-width: 1170px) {
