@@ -20,7 +20,7 @@ const EVENT_DESCRIPTIONS = [
     sur l’intelligence ou apprendre ce qui se passe en recherche, nous avons quelque chose pour vous!
     `,
     
-    `Est-ce que vous êtes interessé à travailler dans le domaine de l'intelligence artificielle, mais vous vous interrogé sur 
+    `Est-ce que vous êtes interessé à travailler dans le domaine de l'intelligence artificielle, mais vous vous interrogez sur 
     le format de l'entrevue? Sinon, est-ce que vous êtes en période de recherche d'emploi et vous êtes inquiets par rapport
     à ce que peut ressembler votre entrevue? N'allez-pas plus loin! Vin Vashishta, une des meilleurs voix sur LinkedIn
     dans le domaine de l'IA, travaillant dans le domaine depuis plus de 9 ans et donnant des entrevues régulièrement, 
@@ -36,14 +36,11 @@ const AccueilPage: FunctionComponent = () => {
         >
             <AccueilHero property="" />
             <AccueilQuiSommesNous property="" />
-            {/* <Separator marginTop="2rem" /> */}
             <AccueilEvenements
                 eventTitles={EVENT_TITLES}
                 eventDescriptions={EVENT_DESCRIPTIONS}
             />
-            {/* <Separator marginTop="2rem" /> */}
             <AccueilNotreEquipe />
-            {/* <Separator marginTop="4rem" /> */}
             <AccueilPartenaires property="" />
         </motion.div>
     );

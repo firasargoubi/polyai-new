@@ -71,13 +71,20 @@ const MEMBERS: Member[] = [
         texte: ' Youcef ne se contente pas de ses cours, il est motivé par l’autoformation et aime s’attaquer à des problèmes dans diverses branches de la science. Youcef croit que l’imitation des caractéristiques des réseaux de neurones vivantes sera un élément clé pour la résolution de problèmes en intelligence artificielle dans l’avenir.',
         linkedin: 'https://www.linkedin.com/in/youcef-anis-dilmi/',
     }, 
-    // {
-    //     imageName: 'sanmar.jpg',
-    //     poste: 'Membre Commandites',
-    //     name: 'Sanmar Simon',
-    //     texte: '',
-    //     linkedin: 'https://www.linkedin.com/in/sanmar-simon-432a25177/',
-    // }
+    {
+        imageName: 'sanmar.jpg',
+        poste: 'Membre Commandites',
+        name: 'Sanmar Simon',
+        texte: 'Sanmar est un étudiant en 2e année en génie informatique à Polytechnique Montréal. Il a déjà pu participer à quelques projets notamment à deux Hackathon. Grandement intéressé par l’intelligence artificielle il a rejoint PolyAi et participe activement à des projets portant sur l’IA.',
+        linkedin: 'https://www.linkedin.com/in/sanmar-simon-432a25177/',
+    },
+    {
+        imageName: 'paulclas.jpg',
+        poste: 'Membre Événements',
+        name: 'Paul Clas',
+        texte: 'Paul Clas est un étudiant de troisième année en génie informatique à Polytechnique Montréal. Il travaille présentement sur un projet de développement durable qui utilise de l’apprentissage profond',
+        linkedin: 'https://www.linkedin.com/in/paulclas/',
+    },
 ];
 
 export default MEMBERS;

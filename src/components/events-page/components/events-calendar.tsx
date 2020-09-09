@@ -8,7 +8,7 @@ import {
     VerticalTimelineElement,
 } from 'react-vertical-timeline-component';
 import 'react-vertical-timeline-component/style.min.css';
-import { Collapse, Button } from 'reactstrap';
+import { Button, Collapse } from 'reactstrap';
 import {
     Event,
     formatDate,
@@ -69,8 +69,11 @@ class EventsCalendar extends React.Component<EventsCalendarProps, EventsCalendar
                 </div>
                 <Collapse className="collapse-wrapper" isOpen={this.state.collapse === data.id}>
                     <p data-testid="description" >{data.description}</p>
+                    {data.lien &&
+                        <Button className="btn-sinscrire" onClick={() => window.open(data.lien, '_blank')}> S'inscrire</Button>
+                    }
                     {data.facebook &&
-                        <Button className="btn-sinscrire" onClick={() => window.open(data.facebook, '_blank')}> S'inscrire</Button>
+                        <Button className="btn-facebook" onClick={() => window.open(data.facebook, '_blank')}> Voir sur Facebook</Button>
                     }
                 </Collapse>
             </VerticalTimelineElement>

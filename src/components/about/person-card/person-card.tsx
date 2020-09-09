@@ -19,11 +19,11 @@ const PersonCard: FunctionComponent<PersonCardProps> = ({member, backBackgroundC
                 alt={member.poste}
                 src={require('../../../images/' + folder + '/' + member.imageName)}
               />
-            <h3>{name}</h3>
+            <h3>{member.name}</h3>
             <h4>{member.poste}</h4>
           </div>
           <div className="card-text" style={ {background: backBackgroundColor} }>
-            <h3>{name}</h3>
+            <h3>{member.name}</h3>
             <h4>{member.poste}</h4>
             <p>{member.texte}</p>
             <ul>
