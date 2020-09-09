@@ -24,6 +24,12 @@ const FooterComponent: FunctionComponent = () => {
                         <FontAwesomeIcon icon={faLinkedin} size="lg" className="linkedin-icon" />
                     </a>
                 </div>
+
+                <div className="footer-newsletter">
+                    <a href="http://eepurl.com/hc0eUD" target="_blank" rel="noopener noreferrer">
+                        Abonnes-toi à notre infolettre!
+                    </a>
+                </div>
             </div>
 
     );

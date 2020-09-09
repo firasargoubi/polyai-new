@@ -2,7 +2,7 @@
 .custom-nav-wrapper {
     justify-items: center;
     display: grid;
-    grid-template-areas: "brand routes";
+    grid-template-areas: "brand routes" "newsletter newsletter";
     background-color: #ef485d;
     height: $navbar_height;
     padding: 0px;
@@ -14,6 +14,15 @@
     .custom-navbar-routes {
         grid-area: routes;
         padding-right: 2vh;
+    }
+    .custom-navbar-newsletter {
+        grid-area: newsletter;
+        background-color: white;
+        width: 100%;
+        text-align: center;
+        a {
+            color: black;
+        }
     }
 }
 

@@ -74,7 +74,15 @@ const NavbarComponent: FunctionComponent = () => {
                             Rejoindre PolyAI
                         </a>
                     </div>
+                    <div className="custom-navbar-newsletter">
+                        <a
+                             href="http://eepurl.com/hc0eUD"
+                             target="_blank"
+                             rel="noopener noreferrer"
+                        >Abonnes-toi à notre infolettre!</a>
+                    </div>
                 </Navbar>
+
                 <AnimatePresence>
                     <ScrollToTop />
                     <Switch>
