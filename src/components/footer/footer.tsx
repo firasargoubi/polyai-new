@@ -27,7 +27,7 @@ const FooterComponent: FunctionComponent = () => {
 
                 <div className="footer-newsletter">
                     <a href="http://eepurl.com/hc0eUD" target="_blank" rel="noopener noreferrer">
-                        Abonnes-toi à notre infolettre!
+                        Abonne-toi à notre infolettre!
                     </a>
                 </div>
             </div>

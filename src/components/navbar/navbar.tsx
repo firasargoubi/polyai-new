@@ -79,7 +79,7 @@ const NavbarComponent: FunctionComponent = () => {
                              href="http://eepurl.com/hc0eUD"
                              target="_blank"
                              rel="noopener noreferrer"
-                        >Abonnes-toi à notre infolettre!</a>
+                        >Abonne-toi à notre infolettre!</a>
                     </div>
                 </Navbar>
 
