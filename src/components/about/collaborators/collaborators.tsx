@@ -13,7 +13,7 @@ const Collaborators: FunctionComponent = () => (
         <div className="heading">Nos Collaborateurs</div>
     </Row>
 
-    <Row xs={2} lg={3}>
+    <Row xs={1} md={2} lg={3}>
         <PersonCard 
             member={COLLABORATORS[0]}
             backBackgroundColor="#9A808E" 
