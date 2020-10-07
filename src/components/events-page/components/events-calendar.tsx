@@ -3,6 +3,7 @@ import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import AOS from 'aos';
 import 'aos/dist/aos.css';
 import React from 'react';
+import { withTranslation, WithTranslation } from 'react-i18next';
 import {
     VerticalTimeline,
     VerticalTimelineElement,
@@ -17,7 +18,7 @@ import {
 } from '../resources/events-data';
 import '../styles/events-calendar.scss';
 
-interface EventsCalendarProps {
+interface EventsCalendarProps extends WithTranslation {
     calendarHeading: string;
     color: string;
     events: MonthBlock[];
@@ -44,6 +45,7 @@ class EventsCalendar extends React.Component<EventsCalendarProps, EventsCalendar
     }
 
     renderElement(data: Event, key: number) {
+        const { t } = this.props;
         return (
             <VerticalTimelineElement
                 className="vertical-timeline-element--work"
@@ -58,7 +60,7 @@ class EventsCalendar extends React.Component<EventsCalendarProps, EventsCalendar
                     {data.place}
                 </h4>
                 <h4 data-testid="date" className="vertical-timeline-element-subtitle">
-                    {isToday(data.date) ? `Aujourd'hui` : formatDate(data.date)}
+                    {isToday(data.date) ? t('EventsCalendar.today'): formatDate(data.date)}
                 </h4>
                 <div onClick={() => this.toggle(data.id)} className="details">
                     voir&nbsp;
@@ -70,10 +72,14 @@ class EventsCalendar extends React.Component<EventsCalendarProps, EventsCalendar
                 <Collapse className="collapse-wrapper" isOpen={this.state.collapse === data.id}>
                     <p data-testid="description" >{data.description}</p>
                     {data.lien &&
-                        <Button className="btn-sinscrire" onClick={() => window.open(data.lien, '_blank')}> S'inscrire</Button>
+                        <Button className="btn-sinscrire" onClick={() => window.open(data.lien, '_blank')}>
+                            {t('EventsCalendar.signup')}
+                        </Button>
                     }
                     {data.facebook &&
-                        <Button className="btn-facebook" onClick={() => window.open(data.facebook, '_blank')}> Voir sur Facebook</Button>
+                        <Button className="btn-facebook" onClick={() => window.open(data.facebook, '_blank')}>
+                            {t('EventsCalendar.facebook')}
+                        </Button>
                     }
                 </Collapse>
             </VerticalTimelineElement>
@@ -116,4 +122,4 @@ class EventsCalendar extends React.Component<EventsCalendarProps, EventsCalendar
     }
 }
 
-export default EventsCalendar;
+export default withTranslation()(EventsCalendar);

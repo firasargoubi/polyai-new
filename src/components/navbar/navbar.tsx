@@ -1,7 +1,9 @@
 import { AnimatePresence } from 'framer-motion';
 import React, { FunctionComponent, useEffect, useState } from 'react';
+import { useTranslation } from 'react-i18next';
 import { Link, NavLink, Route, Switch } from 'react-router-dom';
 import {
+    Button,
     Collapse,
     Nav,
     Navbar,
@@ -9,6 +11,7 @@ import {
     NavbarToggler,
     NavItem,
 } from 'reactstrap';
+import i18n from '../../i18n';
 import AboutComponent from '../about/about';
 import AccueilPage from '../accueil-page/components/accueil-page';
 import EventsPage from '../events-page/components/events-page';
@@ -20,6 +23,18 @@ import ProjectsPage from '../projects/projects';
 import './navbar.scss';
 
 const NavbarComponent: FunctionComponent = () => {
+    const { t } = useTranslation();
+
+    const toggleLanguage = () => {
+        if (i18n.language === 'fr') {
+            i18n.changeLanguage('en');
+        } else {
+            i18n.changeLanguage('fr');
+        }
+    };
+
+    const languageButtonText = () => i18n.language === 'fr' ? 'EN': 'FR';
+
     const size = useWindowSize();
 
     const [collapsed, setCollapsed] = useState(true);
@@ -42,28 +57,28 @@ const NavbarComponent: FunctionComponent = () => {
                             className="custom-nav-link"
                             activeClassName="custom-navbar-selected"
                         >
-                            Accueil
+                            {t('NavbarComponent.home')}
                         </NavLink>
                         <NavLink
                             to={'/evenements'}
                             className="custom-nav-link"
                             activeClassName="custom-navbar-selected"
                         >
-                            Événements
+                            {t('NavbarComponent.events')}
                         </NavLink>
                         <NavLink
                             to={'/projects'}
                             className="custom-nav-link"
                             activeClassName="custom-navbar-selected"
                         >
-                            Projets
+                            {t('NavbarComponent.projects')}
                         </NavLink>
                         <NavLink
                             to={'/about'}
                             className="custom-nav-link"
                             activeClassName="custom-navbar-selected"
                         >
-                            À Propos
+                            {t('NavbarComponent.about')}
                         </NavLink>
                         <a
                             className="custom-nav-link"
@@ -71,15 +86,22 @@ const NavbarComponent: FunctionComponent = () => {
                             target="_blank"
                             rel="noopener noreferrer"
                         >
-                            Rejoindre PolyAI
+                            {t('NavbarComponent.joinUs')}
                         </a>
+
+                        <Button className="language-button" onClick={toggleLanguage}>
+                            {languageButtonText()}
+                        </Button>
+
                     </div>
                     <div className="custom-navbar-newsletter">
                         <a
                              href="http://eepurl.com/hc0eUD"
                              target="_blank"
                              rel="noopener noreferrer"
-                        >Abonne-toi à notre infolettre!</a>
+                        >
+                            {t('NavbarComponent.newsletter')}
+                        </a>
                     </div>
                 </Navbar>
 
@@ -99,13 +121,13 @@ const NavbarComponent: FunctionComponent = () => {
             <div>
                 <Navbar className="white-background" fixed="top" light={true}>
                     <NavbarBrand href="/" className="mr-auto mobile-brand ">
-                        
+
                         <img
                             src={LogoSvgColor}
                             className="custom-nav-link-logo"
                             alt="PolyAI"
                         />
-                    
+
                     </NavbarBrand>
                     <NavbarToggler
                         onClick={toggleNavbar}
@@ -124,7 +146,7 @@ const NavbarComponent: FunctionComponent = () => {
                                     className="custom-nav-link-mobile"
                                     activeClassName="custom-navbar-selected"
                                 >
-                                    Accueil
+                                    {t('NavbarComponent.home')}
                                 </NavLink>
                             </NavItem>
                             <NavItem>
@@ -133,7 +155,7 @@ const NavbarComponent: FunctionComponent = () => {
                                     className="custom-nav-link-mobile"
                                     activeClassName="custom-navbar-selected"
                                 >
-                                    Événements
+                                    {t('NavbarComponent.events')}
                                 </NavLink>
                             </NavItem>
                             <NavItem>
@@ -142,7 +164,7 @@ const NavbarComponent: FunctionComponent = () => {
                                     className="custom-nav-link-mobile"
                                     activeClassName="custom-navbar-selected"
                                 >
-                                    Projets
+                                    {t('NavbarComponent.projects')}
                                 </NavLink>
                             </NavItem>
                             <NavItem>
@@ -151,7 +173,7 @@ const NavbarComponent: FunctionComponent = () => {
                                     className="custom-nav-link-mobile"
                                     activeClassName="custom-navbar-selected"
                                 >
-                                    À Propos
+                                    {t('NavbarComponent.about')}
                                 </NavLink>
                             </NavItem>
                             <NavItem>
@@ -161,7 +183,7 @@ const NavbarComponent: FunctionComponent = () => {
                                     target="_blank"
                                     rel="noopener noreferrer"
                                 >
-                                    Rejoindre PolyAI
+                                    {t('NavbarComponent.joinUs')}
                                 </a>
                             </NavItem>
                         </Nav>

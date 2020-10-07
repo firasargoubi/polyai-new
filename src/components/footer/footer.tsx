@@ -2,10 +2,12 @@ import { faFacebookF, faFacebookSquare, faLinkedin } from '@fortawesome/free-bra
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import React, { FunctionComponent } from 'react';
 import ReactDOM from 'react-dom';
+import { useTranslation } from 'react-i18next';
 import { ReactComponent as LogoSvg} from './../../images/logo_polyai_blanc.svg';
 import './footer.scss';
 
 const FooterComponent: FunctionComponent = () => {
+    const { t } = useTranslation();
     return (
             <div className="footer-wrapper">
                 <div className="copyright">
@@ -27,7 +29,7 @@ const FooterComponent: FunctionComponent = () => {
 
                 <div className="footer-newsletter">
                     <a href="http://eepurl.com/hc0eUD" target="_blank" rel="noopener noreferrer">
-                        Abonne-toi à notre infolettre!
+                        {t('FooterComponent.newsletter')}
                     </a>
                 </div>
             </div>

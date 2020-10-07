@@ -6,6 +6,7 @@ import {
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import 'bootstrap/dist/css/bootstrap.min.css';
 import React, { useState } from 'react';
+import { useTranslation } from 'react-i18next';
 import {
     Carousel,
     CarouselControl,
@@ -19,6 +20,7 @@ import '../styles/notre-equipe.scss';
 const Example = () => {
     const [activeIndex, setActiveIndex] = useState(0);
     const [animating, setAnimating] = useState(false);
+    const { t } = useTranslation();
 
     const next = () => {
         if (animating) return;
@@ -59,7 +61,7 @@ const Example = () => {
 
     return (
         <div className="section-notre-equipe">
-            <div className="heading">notre équipe</div>
+            <div className="heading">{t('Example.ourTeam')}</div>
             <Carousel
                 // pause={false}
                 ride="carousel"

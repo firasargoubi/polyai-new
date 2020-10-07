@@ -1,4 +1,5 @@
 import React, { FunctionComponent } from 'react';
+import { useTranslation } from 'react-i18next';
 import { Container } from 'reactstrap';
 import Project from '../../../interfaces/project';
 import './project-card.scss';
@@ -8,33 +9,34 @@ interface ProjectCardProps {
 }
 
 const ProjectCard: FunctionComponent<ProjectCardProps> = ({project}) => {
+    const { t } = useTranslation();
     return (
         <Container className="card-wrapper">
             <h2>{project.title}</h2>
             <img src={project.image} alt="Photo montrant le projet" className="card-hero"/>
             <p>{project.description}</p>
-            {project.mentors && 
+            {project.mentors &&
                 <div>
-                    <h4>Superviseurs</h4>
+                    <h4>{t('ProjectCard.supervisors')}</h4>
                     <ul>
-                        {project.mentors.map( (name: string, index: number) => 
+                        {project.mentors.map( (name: string, index: number) =>
                             <li key={index}>{name}</li>,
                         )}
                     </ul>
                 </div>
             }
-            {project.members && 
+            {project.members &&
                 <div>
-                    <h4>Membres</h4>
+                    <h4>{t('ProjectCard.members')}</h4>
                     <ul>
-                        {project.members.map( (name: string, index: number) => 
+                        {project.members.map( (name: string, index: number) =>
                             <li key={index}>{name}</li>,
                         )}
                     </ul>
                 </div>
             }
         </Container>
-        
+
     );
 };
 
