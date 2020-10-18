@@ -89,9 +89,9 @@ const NavbarComponent: FunctionComponent = () => {
                             {t('NavbarComponent.joinUs')}
                         </a>
 
-                        <Button className="language-button" onClick={toggleLanguage}>
+                        <a href="#" className="language-button" onClick={toggleLanguage}>
                             {languageButtonText()}
-                        </Button>
+                        </a>
 
                     </div>
                     <div className="custom-navbar-newsletter">
@@ -184,6 +184,11 @@ const NavbarComponent: FunctionComponent = () => {
                                     rel="noopener noreferrer"
                                 >
                                     {t('NavbarComponent.joinUs')}
+                                </a>
+                            </NavItem>
+                            <NavItem>
+                                <a href="#" className="custom-nav-link-mobile" onClick={toggleLanguage}>
+                                    {languageButtonText()}
                                 </a>
                             </NavItem>
                         </Nav>

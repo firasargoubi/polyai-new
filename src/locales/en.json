@@ -115,7 +115,7 @@
     "Event.internshipFair.title": "Internship fair and IVADO jobs in digital intelligence",
     "Event.internshipFair.location": "Virtually",
     "Event.internshipFair.description1": "Are you looking for a job or internship in the field of data science, well this event is for you! Come network with over 20 companies!",
-    "Event.internshipFair.description2":"IVADO intership fair",
+    "Event.internshipFair.description2": "IVADO intership fair",
 
     "Event.ivadoConference.title": "IAVDO Digital October grand opening conference",
     "Event.ivadoConference.location": "Zoom",
@@ -141,6 +141,7 @@
     "Event.recruitment.location": "Zoom",
     "Event.recruitment.description1": "Come meet us and learn more about our organization! If you want to get involved, this information session will allow you to learn more about the different teams that make up PolyAI! We're looking for people from any sort of background!",
     "Event.recruitment.description2": "Contrary to popular belief, Lorem Ipsum is not simply random text. It has roots in a piece of classical Latin literature from 45 BC, making it over 2000 years old. Richard McClintock, a Latin professor at Hampden-Sydney College in Virginia.",
+    "EventsFeatured.seeCodeML": "See website",
     "Month.september": "September",
     "Month.october": "October",
     "Month.november": "November",
