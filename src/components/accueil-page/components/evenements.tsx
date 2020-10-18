@@ -1,5 +1,6 @@
 import React, { FunctionComponent } from 'react';
-import {Link} from 'react-router-dom';
+import { useTranslation } from 'react-i18next';
+import { Link } from 'react-router-dom';
 import '../styles/evenements.scss';
 import '../styles/home-buttons.scss';
 import EVENT_3_IMG from './../../../images/ace_data_scientist.png';
@@ -20,6 +21,7 @@ interface AccueilEvenementsProps {
 const AccueilEvenements: FunctionComponent<AccueilEvenementsProps> = (
     props,
 ) => {
+    const { t } = useTranslation();
     return (
         <div className="section-events">
             <h3 className="heading">événements</h3>
@@ -59,7 +61,7 @@ const AccueilEvenements: FunctionComponent<AccueilEvenementsProps> = (
             </div>''
             <div className="home-buttons-wrapper">
                 <h3>
-                    <Link to={'/evenements'} className="home-buttons-link" >Voir Les Événements</Link>
+                    <Link to={'/evenements'} className="home-buttons-link" >{t('AccueilEvenements.seeEvents')}</Link>
                 </h3>
             </div>
         </div>

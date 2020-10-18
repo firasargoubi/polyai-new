@@ -24,6 +24,15 @@
             color: black;
         }
     }
+
+    .language-button,
+    .language-button:hover,
+    .btn-secondary:not(:disabled):not(.disabled):active{
+        background: none;
+        border: 0px;
+        padding: 0px;
+        box-shadow:none;
+    }
 }
 
 // necessary to overwrite react-strap bs padding
@@ -35,7 +44,7 @@
     background-color: white;
 }
 
-.custom-nav-link {
+.custom-nav-link, .language-button {
     text-decoration: none;
     display: inline;
     font-size: calc(4px + 2vmin);
@@ -44,6 +53,7 @@
     transition: 0.3s;
     opacity: 1;
 }
+
 
 .custom-nav-link:hover {
     opacity: 0.6;

@@ -1,4 +1,5 @@
 import React, { FunctionComponent } from 'react';
+import { useTranslation } from 'react-i18next';
 import { Col, Container, Row } from 'reactstrap';
 import { Event } from '../resources/events-data';
 import '../styles/events-featured.scss';
@@ -10,6 +11,8 @@ interface EventsFeaturedProps {
 }
 
 const EventsFeatured: FunctionComponent<EventsFeaturedProps> = ({featuredEvent, date}) => {
+    const { t } = useTranslation();
+
     return (
         <section className="section-featured">
             <Container>
@@ -57,12 +60,9 @@ const EventsFeatured: FunctionComponent<EventsFeaturedProps> = ({featuredEvent, 
                         >
                             {featuredEvent.description2}
                         </p>
-                        {/* TODO: Temporary fix. An empty href prevents 
-                        the CI/CD from completing. Set the appropriate link 
-                        based of the event data. */}
-                        {/* <a href="http://www.codeml.ca" className="link">
-                            Voir le Site Web
-                        </a> */}
+                        <a href="http://www.codeml.ca" className="link">
+                            {t('EventsFeatured.seeCodeML')}
+                        </a>
                     </Col>
                 </Row>
             </Container>

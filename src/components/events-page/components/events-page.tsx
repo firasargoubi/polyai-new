@@ -1,11 +1,13 @@
 import {motion} from 'framer-motion';
 import React, { FunctionComponent } from 'react';
+import { useTranslation } from 'react-i18next';
 import eventsData, { autumnEvents } from './../resources/events-data';
 import EventsCalendar from './events-calendar';
 import EventsFeatured from './events-featured';
 import EventsHero from './events-hero';
 
 const EventsPage: FunctionComponent = () => {
+    const { t } = useTranslation();
     return (
         <motion.div
         initial={{opacity: 0}}
@@ -14,15 +16,15 @@ const EventsPage: FunctionComponent = () => {
         className="events-page"
         >
             <EventsHero
-                heroHeading="Événements"
-                heroDescription="Conférence Jeremy Pinto 2019"
+                heroHeading={t('EventsPage.heroHeading')}
+                heroDescription={t('EventsPage.heroDescription')}
             />
             <EventsFeatured
-                date="21 au 22 novembre 2020"
+                date={t('EventsPage.date')}
                 featuredEvent={eventsData[0]}
             />
             <EventsCalendar
-                calendarHeading="Calendrier de la session"
+                calendarHeading={t('EventsPage.calendarHeading')}
                 color="#ef4852"
                 events= {autumnEvents}
             />

@@ -1,4 +1,5 @@
 import React, { FunctionComponent } from 'react';
+import { useTranslation } from 'react-i18next';
 import { Col, Container, Row } from 'reactstrap';
 import '../styles/partenaires.scss';
 import IVADO_LOGO from './../../../images/ivado_logo.png';
@@ -15,9 +16,10 @@ interface AccueilPartenairesProps {
 const AccueilPartenaires: FunctionComponent<AccueilPartenairesProps> = (
     props,
 ) => {
+    const { t } = useTranslation();
     return (
         <div className="section-partenaires">
-            <h3 className="heading">NOS PARTENAIRES</h3>
+            <h3 className="heading">{t('AccueilPartenaires.heading')}</h3>
             <hr className="some-bullshit" />
 
             <div className="home-partners-wrapper">
@@ -69,18 +71,13 @@ const AccueilPartenaires: FunctionComponent<AccueilPartenairesProps> = (
                     </Col>
                     <Col lg={5} xs={12} className="box">
                         <p data-testid="description1" className="text">
-                            Si vous êtes interessé à organiser un événement avec nous ou de
-                            supporter nos divers activités, contactez-nous! Commanditer PolyAI, c’est appuyer des 
-                            étudiants et des futurs professionnels motivés et passionnés par la science des données.
+                            {t('AccueilPartenaires.description1')}
                         </p>
                         <p data-testid="description2" className="text">
-                        C’est l’opportunité idéale pour votre entreprise de se démarquer, 
-                        de rejoindre un grand nombre de nouveaux talents, de faire valoir 
-                        vos technologies, recruter et, bien sûr, d’avoir un impact au coeur de la
-                        communauté étudiante.
+                            {t('AccueilPartenaires.description2')}
                         </p>
                         <a href="mailto:comitepolyai@gmail.com" target="_blank" rel="noopener noreferrer" className="link">
-                            Devenir un partenaire
+                            {t('AccueilPartenaires.link')}
                         </a>
                     </Col>
                 </Row>
