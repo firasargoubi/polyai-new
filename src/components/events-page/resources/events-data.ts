@@ -21,7 +21,7 @@ const eventsData: Event[] = [
         place: i18n.t('Event.codeml.location'),
         description: i18n.t('Event.codeml.description1'),
         description2: i18n.t('Event.codeml.description2'),
-        facebook: 'https://www.facebook.com/events/3261913650585985/',
+        lien: 'https://codeml.ca/',
         image: codeML,
     },
     {
