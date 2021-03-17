@@ -15,7 +15,7 @@ const PersonCard: FunctionComponent<PersonCardProps> = ({member, backBackgroundC
       <Container data-testid="teamcard-test" fluid={true}>
         <div className="div-card">
           <div className="card-presentation">
-              <img
+              <img 
                 alt={member.poste}
                 src={require('../../../images/' + folder + '/' + member.imageName)}
               />
