@@ -2,8 +2,8 @@ interface Member {
     name: string;
     imageName: string;
     imageSource?: string;
-    poste: string;
-    texte: string;
+    posteI18nKey: string;
+    texteI18nKey: string;
     linkedin: string;
 }
 

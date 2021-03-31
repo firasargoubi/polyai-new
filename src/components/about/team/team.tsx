@@ -10,6 +10,7 @@ const URL = 'https://docs.google.com/forms/d/e/1FAIpQLSf6giHap-r7tGXrn7yawK_Lh3D
 
 const Team: FunctionComponent = () => {
   const { t } = useTranslation();
+  
   return (
     <Container data-testid="team-test" className="container-team">
       <Row className="header-team">
