@@ -12,9 +12,9 @@ const ProjectCard: FunctionComponent<ProjectCardProps> = ({project}) => {
     const { t } = useTranslation();
     return (
         <Container className="card-wrapper">
-            <h2>{project.title}</h2>
+            <h2>{t(project.titleI18nKey)}</h2>
             <img src={project.image} alt="Photo montrant le projet" className="card-hero"/>
-            <p>{project.description}</p>
+            <p>{t(project.descriptionI18nKey)}</p>
             {project.mentors &&
                 <div>
                     <h4>{t('ProjectCard.supervisors')}</h4>

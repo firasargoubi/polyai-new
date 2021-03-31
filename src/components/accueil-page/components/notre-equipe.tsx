@@ -37,6 +37,7 @@ const Example = () => {
     };
 
     const slides = MEMBERS.map((item, key) => {
+        const { t } = useTranslation();
         return (
             <CarouselItem
                 onExiting={() => setAnimating(true)}
@@ -44,7 +45,7 @@ const Example = () => {
                 key={key}
             >
                 <div className="member-card">
-                    <div className="member-position">{item.poste}</div>
+                    <div className="member-position">{t(item.posteI18nKey)}</div>
                     <img className="member-portrait" src={require('../../../images/members/' + item.imageName)} />
                     <div className="member-name">{item.name}</div>
                     <a className="right-margin" href={item.linkedin} target="_blank" rel="noopener noreferrer">
