@@ -54,10 +54,10 @@ class EventsCalendar extends React.Component<EventsCalendarProps, EventsCalendar
                 contentStyle={{ borderTop: `3px solid ${this.props.color}` }}
             >
                 <h3 data-testid="title" className="vertical-timeline-element-title">
-                    {data.title}
+                    {t(data.titleI18nKey)}
                 </h3>
                 <h4 data-testid="place" className="vertical-timeline-element-subtitle">
-                    {data.place}
+                    {t(data.placeI18nKey)}
                 </h4>
                 <h4 data-testid="date" className="vertical-timeline-element-subtitle">
                     {isToday(data.date) ? t('EventsCalendar.today'): formatDate(data.date)}
@@ -70,7 +70,7 @@ class EventsCalendar extends React.Component<EventsCalendarProps, EventsCalendar
                     />
                 </div>
                 <Collapse className="collapse-wrapper" isOpen={this.state.collapse === data.id}>
-                    <p data-testid="description" >{data.description}</p>
+                    <p data-testid="description" >{t(data.descriptionI18nKey)}</p>
                     {data.lien &&
                         <Button className="btn-sinscrire" onClick={() => window.open(data.lien, '_blank')}>
                             {t('EventsCalendar.signup')}

@@ -17,7 +17,7 @@ const EventsFeatured: FunctionComponent<EventsFeaturedProps> = ({featuredEvent, 
         <section className="section-featured">
             <Container>
                 <h2 data-testid="heading" className="section-featured-heading">
-                    {featuredEvent.title}
+                    {t(featuredEvent.titleI18nKey)}
                 </h2>
                 <p data-testid="date" className="section-featured-date">
                     {date}
@@ -52,13 +52,13 @@ const EventsFeatured: FunctionComponent<EventsFeaturedProps> = ({featuredEvent, 
                             data-testid="description1"
                             className="section-featured-text"
                         >
-                            {featuredEvent.description}
+                            {t(featuredEvent.descriptionI18nKey)}
                         </p>
                         <p
                             data-testid="description2"
                             className="section-featured-text"
                         >
-                            {featuredEvent.description2}
+                            {t(featuredEvent.description2I18nKey)}
                         </p>
                         <a href="http://www.codeml.ca" className="link">
                             {t('EventsFeatured.seeCodeML')}

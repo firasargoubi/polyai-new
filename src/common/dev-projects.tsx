@@ -5,8 +5,8 @@ import i18n from '../i18n';
 
 const DEV_PROJECTS: Project[] = [
     {
-        title: i18n.t('DevProject.dataCenter.title'),
-        description: i18n.t('DevProject.dataCenter.description'),
+        titleI18nKey: 'DevProject.dataCenter.title',
+        descriptionI18nKey: 'DevProject.dataCenter.description',
         image: DATACENTER,
     },
 ];

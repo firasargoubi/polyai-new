@@ -5,8 +5,8 @@ import Project from '../interfaces/project';
 
 const RESEARCH_PROJECTS: Project[] = [
     {
-        title: i18n.t('ResearchProject.exoskeleton.title'),
-        description: i18n.t('ResearchProject.exoskeleton.description'),
+        titleI18nKey: 'ResearchProject.exoskeleton.title',
+        descriptionI18nKey: 'ResearchProject.exoskeleton.description',
         image: METIS,
         members: [
             'Youcef Anis Dilmi', 'Sanmar Simon', 'Michelle Sepkap', 'Jeremy Thai',
@@ -16,8 +16,8 @@ const RESEARCH_PROJECTS: Project[] = [
         ],
     },
     {
-        title: i18n.t('ResearchProject.sleepCycle.title'),
-        description: i18n.t('ResearchProject.sleepCycle.description'),
+        titleI18nKey: 'ResearchProject.sleepCycle.title',
+        descriptionI18nKey: 'ResearchProject.sleepCycle.description',
         image: POLYCORTEX,
         members: [
             'Manuel Pellerin', 'Michelle Sepkap', 'Ali Ameziane Hassani',

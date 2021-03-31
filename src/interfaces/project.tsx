@@ -1,6 +1,6 @@
 interface Project {
-    title: string;
-    description: string;
+    titleI18nKey: string;
+    descriptionI18nKey: string;
     image: string;
     members?: string[];
     mentors?: string[];

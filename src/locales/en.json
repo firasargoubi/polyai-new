@@ -7,7 +7,7 @@
     "AccueilPage.eventDescription0": "Come meet us and learn more about our organization! If you want to get involved, this information session will allow you to learn more about the different teams that make up PolyAI! We're looking for people from any sort of background!",
     "AccueilPage.eventDescription1": "AI week is a new event with the intent of promoting the field of artificial intelligence on the University of Montreal campus. We've organized one event per day as well as a Kaggle challenge created by members of our society so you can fun during the week! Top performers will also get the chance to win prizes! Whether you're looking for an internship or a job or you're simply looking to learn what AO research looks like, we have something for you.",
     "AccueilPage.eventDescription2": "Are you interested in working in the field of artificial intelligence and you'd like to learn what a Data Scientist interview looks like? Look no further! Vin Vashishta, one of the best voices on LinkedIn in the field of AI, someone who has worked in the field for over 9 years and who has regularly held interviews, will offer tips for you to better prepare and will offer live interviews for anyone interested!",
-
+    "Accueilpage.Evenements.title": "Events",
     "Member.estherGuerrier.role": "President",
     "Member.estherGuerrier.text": "Esther is a 4th-year software engineering student. She's participated in many artificial intelligence competitions and seeks to deepen her knowledge whenever she has free time. Her other interests include Web Development and data science.",
 
@@ -206,4 +206,5 @@
     "ProjectPage.joinUs1": "Join our team!",
     "Example.ourTeam": "Our Team",
     "AccueilEvenements.seeEvents": "See Upcoming Events!"
+
 }
