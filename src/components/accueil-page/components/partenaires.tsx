@@ -3,6 +3,7 @@ import { useTranslation } from 'react-i18next';
 import { Col, Container, Row } from 'reactstrap';
 import '../styles/partenaires.scss';
 import IVADO_LOGO from './../../../images/ivado_logo.png';
+import BNC_LOGO from './../../../images/bnc_mf.svg';
 import POLYMTL_LOGO from './../../../images/Polytechnique_logo.png';
 import SPONSORS_AD from './../../../images/sponsors.png';
 import LOGO_TEMPLATE from './../../../images/your_logo_here.png';
@@ -27,6 +28,12 @@ const AccueilPartenaires: FunctionComponent<AccueilPartenairesProps> = (
                     <img
                         className="home-partners-image"
                         src={POLYMTL_LOGO}
+                        alt={IMG_ALT_TXT}
+                    />
+
+                    <img
+                        className="home-partners-image"
+                        src={BNC_LOGO}
                         alt={IMG_ALT_TXT}
                     />
 
