@@ -28,13 +28,15 @@ const PersonCard: FunctionComponent<PersonCardProps> = ({member, backBackgroundC
           <h3>{member.name}</h3>
           <h4>{t(member.posteI18nKey)}</h4>
           <p>{t(member.texteI18nKey)}</p>
-          <ul>
-            <li>
-              <a href={member.linkedin}>
-                <FontAwesomeIcon icon={['fab', 'linkedin']} />
-              </a>
-            </li>
-          </ul>
+          {member.linkedin &&
+            <ul>
+              <li>
+                <a href={member.linkedin}>
+                  <FontAwesomeIcon icon={['fab', 'linkedin']} />
+                </a>
+              </li>
+            </ul>
+          }
         </div>
       </div>
     </Container>
