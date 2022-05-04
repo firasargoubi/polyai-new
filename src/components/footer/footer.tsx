@@ -11,7 +11,7 @@ const FooterComponent: FunctionComponent = () => {
     return (
             <div className="footer-wrapper">
                 <div className="copyright">
-                © 2022 POLYAI
+                © {new Date().getFullYear()} POLYAI
                 </div>
 
                 <div>
