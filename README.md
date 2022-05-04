@@ -5,7 +5,7 @@ Bienvenue dans l'équipe!
 
 ![Staging](https://github.com/PolyHx/website-polyai/workflows/Deployement/badge.svg?branch=master)
 
-**[Production:](https://poly-ai.io/)**
+**[Production:](https://polyai.ca/)**
 
 ![Production](https://github.com/PolyHx/website-polyai/workflows/Deployement/badge.svg?branch=production)
 

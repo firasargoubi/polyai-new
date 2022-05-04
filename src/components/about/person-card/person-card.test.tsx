@@ -6,7 +6,7 @@ import Member from '../../../interfaces/member';
 import PersonCard from './person-card';
 
 const member: Member = {
-    imageName: 'youcef.jpg',
+    imageName: 'manu.png',
     linkedin: '',
     name: '',
     poste: '',
@@ -14,7 +14,13 @@ const member: Member = {
 };
 
 test('PersonCard renders correctly', () => {
-  const { queryByTestId } = render(<PersonCard member={member} backBackgroundColor="#ffffff" folder="members"/>);
+    const { queryByTestId } = render(
+        <PersonCard
+            member={member}
+            backBackgroundColor="#ffffff"
+            folder="members"
+        />
+    );
 
-  expect(queryByTestId('teamcard-test')).toBeTruthy();
+    expect(queryByTestId('teamcard-test')).toBeTruthy();
 });
