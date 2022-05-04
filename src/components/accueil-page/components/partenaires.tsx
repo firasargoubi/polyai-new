@@ -5,9 +5,11 @@ import '../styles/partenaires.scss';
 import IVADO_LOGO from './../../../images/ivado_logo.png';
 import BNC_LOGO from './../../../images/bnc_mf.svg';
 import POLYMTL_LOGO from './../../../images/Polytechnique_logo.png';
+import GURU_LOGO from './../../../images/guru_logo.svg';
 import SPONSORS_AD from './../../../images/sponsors.png';
 import LOGO_TEMPLATE from './../../../images/your_logo_here.png';
 
+const SELMA_LOGO = 'https://semla.quebec/static/Images/semla.png';
 const IMG_ALT_TXT = 'Could not load image';
 
 interface AccueilPartenairesProps {
@@ -41,6 +43,19 @@ const AccueilPartenaires: FunctionComponent<AccueilPartenairesProps> = (
                         className="home-partners-image"
                         src={IVADO_LOGO}
                         alt={IMG_ALT_TXT}
+                    />
+
+                    <img
+                        className="home-partners-image"
+                        src={GURU_LOGO}
+                        alt={IMG_ALT_TXT}
+                    />
+
+                    <img 
+                        className="home-partners-image"
+                        src={SELMA_LOGO}
+                        alt={IMG_ALT_TXT}
+
                     />
 
                     <img
