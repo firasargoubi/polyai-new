@@ -58,7 +58,7 @@ const AccueilEvenements: FunctionComponent<AccueilEvenementsProps> = (
                     <br />
                     <p>{props.eventDescriptions[EVENT_INDEXES.EVENT_3]}</p>
                 </div>
-            </div>''
+            </div>
             <div className="home-buttons-wrapper">
                 <h3>
                     <Link to={'/evenements'} className="home-buttons-link" >{t('AccueilEvenements.seeEvents')}</Link>
