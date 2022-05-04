@@ -4,7 +4,7 @@ import { Link } from 'react-router-dom';
 import '../styles/evenements.scss';
 import '../styles/home-buttons.scss';
 import EVENT_3_IMG from './../../../images/ace_data_scientist.png';
-import EVENT_1_IMG from './../../../images/codeml.png';
+import EVENT_1_IMG from './../../../images/code-ml-event.jpg';
 import EVENT_2_IMG from './../../../images/semaine_ia.png';
 
 enum EVENT_INDEXES {
@@ -28,7 +28,7 @@ const AccueilEvenements: FunctionComponent<AccueilEvenementsProps> = (
             <div className="home-events-wrapper">
                 <div>
                     <img
-                        className="home-events-image"
+                        className="home-events-image home-image-ajust"
                         src={EVENT_1_IMG}
                         alt={IMG_ALT_TXT}
                     />
