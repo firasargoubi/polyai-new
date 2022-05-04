@@ -4,7 +4,7 @@ import { Link } from 'react-router-dom';
 import '../styles/evenements.scss';
 import '../styles/home-buttons.scss';
 import EVENT_3_IMG from './../../../images/ace_data_scientist.png';
-import EVENT_1_IMG from './../../../images/On_Recrute_PolyAI.png';
+import EVENT_1_IMG from './../../../images/codeml.png';
 import EVENT_2_IMG from './../../../images/semaine_ia.png';
 
 enum EVENT_INDEXES {
