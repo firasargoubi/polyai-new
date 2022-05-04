@@ -26,7 +26,6 @@
         "i18next": "^19.7.0",
         "intersection-observer": "^0.11.0",
         "mutationobserver-shim": "^0.3.7",
-        "node-sass": "^4.14.1",
         "react": "^16.13.1",
         "react-bootstrap": "^1.2.2",
         "react-dom": "^16.13.1",
@@ -36,7 +35,8 @@
         "react-router-dom": "^5.2.0",
         "react-scripts": "3.4.1",
         "react-vertical-timeline-component": "^3.0.2",
-        "reactstrap": "^8.5.1"
+        "reactstrap": "^8.5.1",
+        "sass": "^1.51.0"
     },
     "scripts": {
         "start": "react-scripts start",
