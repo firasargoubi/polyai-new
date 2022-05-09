@@ -28,7 +28,7 @@ const AccueilEvenements: FunctionComponent<AccueilEvenementsProps> = (
             <div className="home-events-wrapper">
                 <div>
                     <img
-                        className="home-events-image home-image-ajust"
+                        className="home-events-image"
                         src={EVENT_1_IMG}
                         alt={IMG_ALT_TXT}
                     />
