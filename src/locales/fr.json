@@ -15,20 +15,14 @@
     "Member.alexandreRamtoula.role": "Ambassadeur",
     "Member.alexandreRamtoula.text": "Alexandre est un étudiant de troisième année en ingénierie logiciel avec une concentration en intelligence artificielle et science des données. Il s'intéresse fortement aux stratégies d’utilisation et d'implémentation d’analytique avancé en développement d’affaire et finance.",
 
-
     "Member.AntoineP.role": "Directeur Projets",
     "Member.AntoineP.text": "Antoine est un étudiant en 3e année de génie industriel.  Malgré son domaine d’étude particulier, celui-ci a une réelle passion pour l’intelligence artificielle et la gestion de projet.",
-
 
     "Member.DavidF.role": "Membre Projets",
     "Member.DavidF.text": "David est un étudiant en 3e année en génie logiciel. Son intérêt central pour l'éthique, la science, l’ingénierie et le progrès technologique et social l'ont partiellement amené à s'intéresser à la technologie prometteuse et fascinante qu'est l'IA.",
 
-
     "Member.AtmaniA.role": "Membre Projets",
     "Member.AtmaniA.text": "Je suis étudiant en 2e année génie informatique. l'IA a toujours suscité mon intérêt mais aussi une crainte et quel autre moyen la combattre que par la connaissance. C'est pourquoi j'ai traversé l'Atlantique pour approfondir ma compréhension des machines.",
-
-
-
 
     "Member.GhaliA.role": "Directeur Cohésion",
     "Member.GhaliA.text": "Ghali est un étudiant en 1ère année en génie logiciel. Sa fascination pour la complexité de l’intelligence et pour l’impact social des technologies l’a mené en ingénierie logicielle, dans le dessein de s’investir dans les innovations de demain.",
@@ -36,19 +30,17 @@
     "Member.AmirmasoodD.role": "Directeur Commandites",
     "Member.AmirmasoodD.text": "Amirmasood est un étudiant de 2e année en génie logiciel. En tant que jeune entrepreneur et un membre de PolyAI, il cherche constamment à approfondir ses connaissances pour les utiliser dans ses futurs projets.",
 
-    "Member.ChristineG.role": "Membre Communications",
+    "Member.ChristineG.role": "Développeuse",
     "Member.ChristineG.text": "Christine est une étudiante de 2ème année en génie logiciel qui se passionne pour le NLP ou l’éthique de l’IA. Sinon, vous pouvez la retrouver au sommet d’une montagne en train de skier ou d’admirer un levé de soleil.",
 
-    "Member.OlivierS.role": "Membre Projets",
+    "Member.OlivierS.role": "Superviseur de Projets",
     "Member.OlivierS.text": "Olivier est un étudiant de deuxième année intéressé par la synthèse d’image ainsi que la classification de celles-ci. Il travaille actuellement sur les modèles d’apprentissage profond dans le projet Métis.",
 
     "Member.ThomasL.role": "Membre Projets",
     "Member.ThomasL.text": "Thomas est un étudiant en génie logiciel et en neurosciences. Il aime essayer de comprendre les systèmes complexes comme l’intelligence, les cerveaux, les villes ou l’économie. Dans ses temps libres, il rêve à un futur utopique où les voitures ont disparu.",
 
-
     "Member.JulienM.role": "Membre Projets",
     "Member.JulienM.text": "Julien est un étudiant de génie logiciel de 1ére année avec une maîtrise en neurosciences. Il souhaite comprendre comment l’intelligence et la conscience peuvent être programmées dans des ordinateurs et les grandes questions philosophiques qui s’y rattachent.",
-
 
     "Member.NicolasH.role": "Membre Événements ",
     "Member.NicolasH.text": "Nicolas est un étudiant de 4ème année en génie logiciel avec une spécialisation en intelligence artificielle. Il a développé un intérêt pour le domaine pendant ses années de cégep et cherche constamment à approfondir ses connaissances depuis.",
@@ -56,9 +48,8 @@
     "Member.SimonH.role": "Membre Projets",
     "Member.SimonH.text": "Simon est un étudiant de première année de génie logiciel. Anciennement étudiant à la maîtrise en neurosciences, Simon est intéressé par les théories de la conscience et leur lien avec le AI. En plus de programmer, Simon adore surfer en rivière et faire de l’escalade.",
 
-    "Member.Debanjan.role": "Directeur Événements",
+    "Member.Debanjan.role": "Développeur",
     "Member.Debanjan.text": "Debanjan est un étudiant de deuxième année en génie électrique et un enthousiaste du développement de l'IA et des hackathons. En tant que jeune entrepreneur, il fait preuve de bonnes compétences en leadership et n'hésite pas à relever des nouveaux défis.",
-
 
     "Member.beiNingPan.role": "Membre Événements",
     "Member.beiNingPan.text": "Bei Ning est un étudiant en génie logiciel de 4e année spécialisé en intelligence artificielle et en science des données. Ex-stagiaire chez Microsoft, Bei Ning a travaillé dans l'équipe de développement de Gears of War 5 lors de ses stages.",
@@ -66,17 +57,14 @@
     "Member.BintouS.role": "Directrice Communications",
     "Member.BintouS.text": "Bintou Seni est une étudiante en 1ère année en génie logiciel. Elle espère pouvoir plus tard développer des solutions logiciels accessibles à tous ,qui, grâce à l'IA, pourront améliorer le quotidien de tout un chacun",
 
-
     "Member.manuelPellerin.role": "Membre Projets",
     "Member.manuelPellerin.text": "Manuel Pellerin est un étudiant de troisième année en génie logiciel. Ayant récemment pris intérêt à l’intelligence artificielle, il cherche présentement à approfondir ses connaissances en IA et à contribuer à des projets excitants.",
 
     "Member.michelleSepkap.role": "Membre Évènements",
     "Member.michelleSepkap.text": "Michelle est une étudiante en 2eme année en génie informatique. Curieuse, elle aime apprendre et s’intéresse à plusieurs domaines de l’informatique dont l’intelligence artificielle. Elle aime aussi la nature, la danse, la musique, le théâtre, etc (la liste est longue!).",
 
-
-    "Member.ThomasF.role": "Membre Projets",
+    "Member.ThomasF.role": " Chef de Projets",
     "Member.ThomasF.text": "Thomas est un étudiant de première année en génie informatique. Il travaille présentement sur un projet d’exosquelette contrôlé par électromyographie pour les personnes atteintes de dystrophie musculaire.",
-
 
     "Member.AziziO.role": "Développeur",
     "Member.AziziO.text": "Omar est un étudiant en 3e année en génie informatique. Curieux, il aime apprendre et s'interesse à l'intelligence artificielle.",
@@ -84,18 +72,17 @@
     "Member.Jean-FrançoisSenecal.role": "Président",
     "Member.Jean-FrançoisSenecal.text": "",
 
-    "Member.DominicHains.role": "Vice-président",
+    "Member.DominicHains.role": "Directeur des développement",
     "Member.DominicHains.text": "",
 
-    "Member.LeoBanno-Cloutier.role": "Membre Projets",
+    "Member.LeoBanno-Cloutier.role": "Développeur",
     "Member.LeoBanno-Cloutier.text": "",
-    
-    "Member.PhillipeTsoy.role": "Membre Projets",
+
+    "Member.PhillipeTsoy.role": "Développeur",
     "Member.PhillipeTsoy.text": "",
 
-    "Member.HarounMili.role": "Membre Projets",
+    "Member.HarounMili.role": "Membre Commandites",
     "Member.HarounMili.text": "",
-
 
     "DevProject.dataCenter.title": "Centre de données pour entraînement de modèles avec le STEP",
     "DevProject.dataCenter.description": "L'objectif de ce projet est d'offrir des ressources d'entraînements facilement accessible à tous les étudiants de Polytechnique. Nous avons l'ambition de recréer un mini \"Cloud Amazon\" à l'interne pour les étudiants. Au final, cela leur reviendra moins cher d'utiliser notre plateforme que d'aller payer les géants du cloud.",
@@ -226,5 +213,4 @@
     "ProjectPage.joinUs1": "Rejoindre notre équipe",
     "Example.ourTeam": "Notre Équipe",
     "AccueilEvenements.seeEvents": "Voir Nos Événements!"
-
 }

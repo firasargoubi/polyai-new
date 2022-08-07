@@ -14,13 +14,11 @@
     "Member.alexandreRamtoula.role": "Ambassador",
     "Member.alexandreRamtoula.text": "Alexandre is a third-year software engineering student with a concentration in artificial intelligence and data science. He also has a strong interest in advanced business and finance analytics.",
 
-
     "Member.AntoineP.role": "Projects Director",
     "Member.AntoineP.text": "Antoine is a 3rd year engineering student.  Despite his particular study field, he has a real passion for artificial intelligence and project management.",
 
     "Member.DavidF.role": "Projects Member",
     "Member.DavidF.text": "David is a 3rd year student in software engineering. He is strongly interested in ethics, science and engineering as well as technological and social progress. This is in  part what led him to become interested in the promising and fascinating field of AI.",
-
 
     "Member.AtmaniA.role": "Projects Member",
     "Member.AtmaniA.text": "I'm a 2nd year computer engineering student. AI always caught my interest but also generated fear and what other way to combat fear than through knowledge. That’s why I crossed the Atlantic to deepen my understanding of everything machine related.",
@@ -31,15 +29,14 @@
     "Member.AmirmasoodD.role": "Sponsorship Director",
     "Member.AmirmasoodD.text": "Amirmasood is a second-year software engineering student. As a young entrepreneur and a member of PolyAI, he is constantly learning in order to better use his knowledge in his future projects.",
 
-    "Member.ChristineG.role": "Communications Member",
+    "Member.ChristineG.role": "Developper",
     "Member.ChristineG.text": "Christine is a 2nd year software engineering student. Her interest in AI is mainly targeted at natural language processing and the ethics of AI. When not coding, you can find her on one of her favourite mountains skiing or hiking.",
 
-    "Member.OlivierS.role": "Projects Member",
+    "Member.OlivierS.role": "Projects Supervisor",
     "Member.OlivierS.text": "Olivier is a second year student interested in image synthesis as well as image classification. He is currently developing deep learning models for the Métis Project.",
 
-    "Member.ThomasL.role": "Projects Member",
+    "Member.ThomasL.role": "Projects Manager",
     "Member.ThomasL.text": "Thomas studies neuroscience and software engineering. He likes trying (and failing) to understand complex systems like intelligence, brains, cities and the economy.  You’ll probably catch him daydreaming about a car-free eco-utopian future.",
-
 
     "Member.JulienM.role": "Projects Member",
     "Member.JulienM.text": "Julien is a 1st year software engineering student with a master's degree in neuroscience. He's interested in understanding how intelligence and consciousness can be programmed into computers and the philosophical issues involved.",
@@ -50,7 +47,7 @@
     "Member.SimonH.role": "Projects Member",
     "Member.SimonH.text": "Simon is a first-year student in computer engineering and holds a master’s degree in neuroscience. Simon is interested in theories of consciousness and how they can be explained by AI. In addition to coding, Simon loves river surfing and climbing.",
 
-    "Member.Debanjan.role": "Events Director",
+    "Member.Debanjan.role": "Developper",
     "Member.Debanjan.text": "Debanjan is a 2nd year electrical engineering student and a fanatic for AI development and hackathons. As a young entrepreneur, he demonstrates good leadership skills and does not shy away from new challenges.",
 
     "Member.beiNingPan.role": "Events Member",
@@ -59,16 +56,14 @@
     "Member.BintouS.role": "Communications Director",
     "Member.BintouS.text": "Bintou Seni is a 1st year software engineering student. She hopes to later be able to develop software solutions accessible to all, which, with AI, will be able to improve everyone's daily life.",
 
-
     "Member.manuelPellerin.role": "Projects Member",
     "Member.manuelPellerin.text": "Manuel Pellerin is a third-year student in software engineering. Having recently taken up an interest in artificial intelligence, he's currently seeking to deepen his knowledge and contribute to the research projects.",
 
     "Member.michelleSepkap.role": "Events Member",
     "Member.michelleSepkap.text": "Michelle is a second-year computer engineering student. Curious, she loves to learn she's developed an interest in many fields in computer engineering, notably artificial intelligence. She also loves the great outdoors, dancing, music, theater, etc. (the list is long!).",
 
-    "Member.ThomasF.role": "Projects Member",
+    "Member.ThomasF.role": "Projects Manager",
     "Member.ThomasF.text": "Thomas is a 1st year software engineering student. He is currently working on a project to create an exoskeleton controlled by electromyography designed for people suffering from muscular dystrophy.",
-
 
     "Member.AziziO.role": "Developper",
     "Member.AziziO.text": "Omar is a 3th year computer engineering student. He's Curious, he loves to learn and he developed an interest in artificial intelligence.",
@@ -76,18 +71,17 @@
     "Member.Jean-FrançoisSenecal.role": "President",
     "Member.Jean-FrançoisSenecal.text": "",
 
-    "Member.DominicHains.role": "Vice-president",
+    "Member.DominicHains.role": "Developpement Director",
     "Member.DominicHains.text": "",
 
-    "Member.LeoBanno-Cloutier.role": "Projects Member",
+    "Member.LeoBanno-Cloutier.role": "Developper",
     "Member.LeoBanno-Cloutier.text": "",
-    
-    "Member.PhillipeTsoy.role": "Projects Member",
+
+    "Member.PhillipeTsoy.role": "Developper",
     "Member.PhillipeTsoy.text": "",
 
-    "Member.HarounMili.role": "Projects Member",
+    "Member.HarounMili.role": "Sponsorship Member",
     "Member.HarounMili.text": "",
-
 
     "DevProject.dataCenter.title": "Data Center for training Machine Learning Models with STEP",
     "DevProject.dataCenter.description": "The goal of this project is to offer a free and user-friendly service to the Polytechnique students which would allow them to train models. Our ultimate goal would be to create a mini internal Amazon Cloud for our students.",
@@ -220,5 +214,4 @@
     "ProjectPage.joinUs1": "Join our team!",
     "Example.ourTeam": "Our Team",
     "AccueilEvenements.seeEvents": "See Upcoming Events!"
-
 }
