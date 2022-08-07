@@ -73,6 +73,20 @@
     "Member.AziziO.role": "Developper",
     "Member.AziziO.text": "Omar is a 3th year computer engineering student. He's Curious, he loves to learn and he developed an interest in artificial intelligence.",
 
+    "Member.Jean-FrançoisSenecal.role": "President",
+    "Member.Jean-FrançoisSenecal.text": "",
+
+    "Member.DominicHains.role": "Vice-president",
+    "Member.DominicHains.text": "",
+
+    "Member.LeoBanno-Cloutier.role": "Projects Member",
+    "Member.LeoBanno-Cloutier.text": "",
+    
+    "Member.PhillipeTsoy.role": "Projects Member",
+    "Member.PhillipeTsoy.text": "",
+
+    "Member.HarounMili.role": "Projects Member",
+    "Member.HarounMili.text": "",
 
 
     "DevProject.dataCenter.title": "Data Center for training Machine Learning Models with STEP",

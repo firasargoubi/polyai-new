@@ -3,6 +3,14 @@ import Member from '../interfaces/member';
 
 const MEMBERS: Member[] = [
     {
+        imageName: 'Jean-François Senécal.jpg',
+        posteI18nKey: 'Member.Jean-FrançoisSenecal.role',
+        name: 'Jean-François Senécal',
+        linkedin: 'https://www.linkedin.com/in/jean-francois-senecal/',
+        texteI18nKey: 'Member.Jean-FrançoisSenecal.text',
+    },
+
+    {
         imageName: 'EstherG.jpg',
         posteI18nKey: 'Member.estherGuerrier.role',
         name: 'Esther Guerrier',
@@ -10,6 +18,13 @@ const MEMBERS: Member[] = [
         texteI18nKey: 'Member.estherGuerrier.text',
     },
     // directors
+    {
+        imageName: 'Dominic Hains.jpg',
+        posteI18nKey: 'Member.DominicHains.role',
+        name: 'Dominic Hains',
+        linkedin: 'https://www.linkedin.com/in/dominic-hains-bb7806162/',
+        texteI18nKey: 'Member.DominicHains.text',
+    },
     {
         imageName: 'Bintou Seni.jpg',
         posteI18nKey: 'Member.BintouS.role',
@@ -68,6 +83,27 @@ const MEMBERS: Member[] = [
         name: 'Thomas Fontier',
         texteI18nKey: 'Member.ThomasF.text',
         linkedin: null,
+    },
+    {
+        imageName: 'Léo Banno-Cloutier.jpg',
+        posteI18nKey: 'Member.LeoBanno-Cloutier.role',
+        name: 'Léo Banno-Cloutier',
+        texteI18nKey: 'Member.LeoBanno-Cloutier.text',
+        linkedin: 'https://www.linkedin.com/in/l%C3%A9o-banno-cloutier-70646122b/',
+    },
+    {
+        imageName: 'Phillipe Tsoy.jpg',
+        posteI18nKey: 'Member.PhillipeTsoy.role',
+        name: 'Phillipe Tsoy',
+        texteI18nKey: 'Member.PhillipeTsoy.text',
+        linkedin: 'https://www.linkedin.com/in/philippe-tsoy-896356204/',
+    },
+    {
+        imageName: 'Haroun Mili.jpg',
+        posteI18nKey: 'Member.HarounMili.role',
+        name: 'Haroun Mili',
+        texteI18nKey: 'Member.HarounMili.text',
+        linkedin: 'https://www.linkedin.com/in/haroun-mili-74aba4154/',
     },
 ];
 
