@@ -13,7 +13,6 @@ import {
     CarouselIndicators,
     CarouselItem,
 } from 'reactstrap';
-// import alo from '../../../images/members/youcef.jpg';
 import MEMBERS from '../../../common/members';
 import '../styles/notre-equipe.scss';
 

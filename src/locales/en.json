@@ -8,80 +8,45 @@
     "AccueilPage.eventDescription1": "AI week is a new event with the intent of promoting the field of artificial intelligence on the University of Montreal campus. We've organized one event per day as well as a Kaggle challenge created by members of our society so you can fun during the week! Top performers will also get the chance to win prizes! Whether you're looking for an internship or a job or you're simply looking to learn what AO research looks like, we have something for you.",
     "AccueilPage.eventDescription2": "Are you interested in working in the field of artificial intelligence and you'd like to learn what a Data Scientist interview looks like? Look no further! Vin Vashishta, one of the best voices on LinkedIn in the field of AI, someone who has worked in the field for over 9 years and who has regularly held interviews, will offer tips for you to better prepare and will offer live interviews for anyone interested!",
     "Accueilpage.Evenements.title": "Events",
-    "Member.estherGuerrier.role": "Advisor",
-    "Member.estherGuerrier.text": "Esther is a 4th year student in software engineering. Having participated in several AI competitions, she has developed a passion for artificial intelligence and data analysis. She is currently working on a mandate with Intact Insurance.",
 
-    "Member.alexandreRamtoula.role": "Ambassador",
-    "Member.alexandreRamtoula.text": "Alexandre is a third-year software engineering student with a concentration in artificial intelligence and data science. He also has a strong interest in advanced business and finance analytics.",
-
-    "Member.AntoineP.role": "Projects Director",
-    "Member.AntoineP.text": "Antoine is a 3rd year engineering student.  Despite his particular study field, he has a real passion for artificial intelligence and project management.",
-
-    "Member.DavidF.role": "Projects Member",
-    "Member.DavidF.text": "David is a 3rd year student in software engineering. He is strongly interested in ethics, science and engineering as well as technological and social progress. This is in  part what led him to become interested in the promising and fascinating field of AI.",
-
-    "Member.AtmaniA.role": "Projects Member",
-    "Member.AtmaniA.text": "I'm a 2nd year computer engineering student. AI always caught my interest but also generated fear and what other way to combat fear than through knowledge. That’s why I crossed the Atlantic to deepen my understanding of everything machine related.",
-
-    "Member.GhaliA.role": "Cohesion Director",
-    "Member.GhaliA.text": "Ghali is a 1st year software engineering student. His fascination with the complexity of intelligence and the social impact of technology has led him to study software engineering, with the aim of investing himself in tomorrow's innovations.",
-
-    "Member.AmirmasoodD.role": "Sponsorship Director",
-    "Member.AmirmasoodD.text": "Amirmasood is a second-year software engineering student. As a young entrepreneur and a member of PolyAI, he is constantly learning in order to better use his knowledge in his future projects.",
-
-    "Member.ChristineG.role": "Developper",
-    "Member.ChristineG.text": "Christine is a 2nd year software engineering student. Her interest in AI is mainly targeted at natural language processing and the ethics of AI. When not coding, you can find her on one of her favourite mountains skiing or hiking.",
-
-    "Member.OlivierS.role": "Projects Supervisor",
-    "Member.OlivierS.text": "Olivier is a second year student interested in image synthesis as well as image classification. He is currently developing deep learning models for the Métis Project.",
-
-    "Member.ThomasL.role": "Projects Manager",
-    "Member.ThomasL.text": "Thomas studies neuroscience and software engineering. He likes trying (and failing) to understand complex systems like intelligence, brains, cities and the economy.  You’ll probably catch him daydreaming about a car-free eco-utopian future.",
-
-    "Member.JulienM.role": "Projects Member",
-    "Member.JulienM.text": "Julien is a 1st year software engineering student with a master's degree in neuroscience. He's interested in understanding how intelligence and consciousness can be programmed into computers and the philosophical issues involved.",
-
-    "Member.NicolasH.role": "Events Member",
-    "Member.NicolasH.text": "Nicolas is a 4th year student in software engineering with a specialization in artificial intelligence. He developed an interest for the field during his CEGEP years and has been actively seeking to deepen his knowledge ever since.",
-
-    "Member.SimonH.role": "Projects Member",
-    "Member.SimonH.text": "Simon is a first-year student in computer engineering and holds a master’s degree in neuroscience. Simon is interested in theories of consciousness and how they can be explained by AI. In addition to coding, Simon loves river surfing and climbing.",
-
-    "Member.Debanjan.role": "Developper",
-    "Member.Debanjan.text": "Debanjan is a 2nd year electrical engineering student and a fanatic for AI development and hackathons. As a young entrepreneur, he demonstrates good leadership skills and does not shy away from new challenges.",
-
-    "Member.beiNingPan.role": "Events Member",
-    "Member.beiNingPan.text": "Bei Ning is a 4th year software engineering student who is specializing in artificial intelligence and data science. Ex-intern at Microsoft, Bei Ning worked on the development team of Gears of War 5 during his internships.",
-
-    "Member.BintouS.role": "Communications Director",
-    "Member.BintouS.text": "Bintou Seni is a 1st year software engineering student. She hopes to later be able to develop software solutions accessible to all, which, with AI, will be able to improve everyone's daily life.",
-
-    "Member.manuelPellerin.role": "Projects Member",
-    "Member.manuelPellerin.text": "Manuel Pellerin is a third-year student in software engineering. Having recently taken up an interest in artificial intelligence, he's currently seeking to deepen his knowledge and contribute to the research projects.",
-
-    "Member.michelleSepkap.role": "Events Member",
-    "Member.michelleSepkap.text": "Michelle is a second-year computer engineering student. Curious, she loves to learn she's developed an interest in many fields in computer engineering, notably artificial intelligence. She also loves the great outdoors, dancing, music, theater, etc. (the list is long!).",
-
-    "Member.ThomasF.role": "Projects Manager",
-    "Member.ThomasF.text": "Thomas is a 1st year software engineering student. He is currently working on a project to create an exoskeleton controlled by electromyography designed for people suffering from muscular dystrophy.",
-
-    "Member.AziziO.role": "Developper",
-    "Member.AziziO.text": "Omar is a 3th year computer engineering student. He's Curious, he loves to learn and he developed an interest in artificial intelligence.",
-
-    "Member.Jean-FrançoisSenecal.role": "President",
-    "Member.Jean-FrançoisSenecal.text": "",
-
-    "Member.DominicHains.role": "Developpement Director",
-    "Member.DominicHains.text": "",
-
-    "Member.LeoBanno-Cloutier.role": "Developper",
-    "Member.LeoBanno-Cloutier.text": "",
-
-    "Member.PhillipeTsoy.role": "Developper",
-    "Member.PhillipeTsoy.text": "",
-
-    "Member.HarounMili.role": "Sponsorship Member",
+    "Member.HarounMili.role": "President",
     "Member.HarounMili.text": "",
+
+    "Member.NadaAlami.role": "Development Director",
+    "Member.NadaAlami.text": "",
+
+    "Member.HossamMoustafa.role": "Sponsorship Director",
+    "Member.HossamMoustafa.text": "",
+
+    "Member.CastaUng.role": "Developper",
+    "Member.CastaUng.text": "",
+
+    "Member.BryanJuniorNgatshou.role": "Developper",
+    "Member.BryanJuniorNgatshou.text": "",
+
+    "Member.KimDesroches.role": "Sponsorship",
+    "Member.KimDesroches.text": "",
+
+    "Member.AlaaEddinAddas.role": "Sponsorship",
+    "Member.AlaaEddinAddas.text": "",
+
+    "Member.MohamedOmarZedek.role": "Sponsorship",
+    "Member.MohamedOmarZedek.text": "",
+
+    "Member.OdreanneBreton.role": "Head of the Education Department",
+    "Member.OdreanneBreton.text": "",
+
+    "Member.LahbabiRyan.role": "Instructor",
+    "Member.LahbabiRyan.text": "",
+
+    "Member.VictoriaMaeCarriere.role": "Designer",
+    "Member.VictoriaMaeCarriere.text": "",
+
+    "Member.AntoineLeblanc.role": "Events",
+    "Member.AntoineLeblanc.text": "",
+
+    "Member.ArtourBenevolenski.role": "Social Media Manager",
+    "Member.ArtourBenevolenski.text": "",
 
     "DevProject.dataCenter.title": "Data Center for training Machine Learning Models with STEP",
     "DevProject.dataCenter.description": "The goal of this project is to offer a free and user-friendly service to the Polytechnique students which would allow them to train models. Our ultimate goal would be to create a mini internal Amazon Cloud for our students.",
