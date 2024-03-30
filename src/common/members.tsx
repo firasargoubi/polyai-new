@@ -39,6 +39,13 @@ const MEMBERS: Member[] = [
         texteI18nKey: 'Member.BryanJuniorNgatshou.text',
         linkedin: 'https://www.linkedin.com/in/bryan-ngatshou/',
     },
+    {
+        imageName: 'Gaetan-Butault.jpg',
+        posteI18nKey: 'Member.GaetanButault.role',
+        name: 'Gaetan Butault',
+        texteI18nKey: 'Member.GaetanButault.text',
+        linkedin: 'https://www.linkedin.com/in/gaetan-butault-30b3771b5/',
+    },
     // // sponsorships' team
     {
         imageName: 'Kim-Desroches.png',
@@ -55,11 +62,18 @@ const MEMBERS: Member[] = [
         linkedin: 'https://www.linkedin.com/in/alaaeddinaddas2003/',
     },
     {
-        imageName: 'Mohamed-Omar-Zedek.png',
+        imageName: 'No-Face.png',
         posteI18nKey: 'Member.MohamedOmarZedek.role',
         name: 'Mohamed Omar Zedek',
         texteI18nKey: 'Member.MohamedOmarZedek.text',
         linkedin: 'https://www.linkedin.com/in/mohamed-omar-zedek/',
+    },
+    {
+        imageName: 'Mohamed-Omar-Zedek.png',
+        posteI18nKey: 'Member.SouhaylSejjari.role',
+        name: 'Souhayl Sejjari',
+        texteI18nKey: 'Member.SouhaylSejjari.text',
+        linkedin: 'https://www.linkedin.com/in/souhayl-sejjari-05a09229a/',
     },
     // // education team
     {
