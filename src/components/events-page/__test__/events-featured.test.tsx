@@ -11,7 +11,7 @@ describe('EventsFeatured', () => {
         id: 0,
         date: new Date(),
         titleI18nKey: 'testing heading',
-        place: '',
+        placeI18nKey: '',
         descriptionI18nKey: 'testing description 1',
         description2I18nKey: 'testing description 2',
         image: codeML,
