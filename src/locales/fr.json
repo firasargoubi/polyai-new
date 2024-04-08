@@ -1,12 +1,12 @@
 {
     "AccueilHero.headline0": "Nous sommes",
     "AccueilHero.headline1": "le regroupement étudiant sur l'intelligence artificielle de Polytechnique Montréal",
-    "AccueilPage.eventTitle0": "CodeML",
-    "AccueilPage.eventTitle1": "Semaine de l'IA",
-    "AccueilPage.eventTitle2": "Comment réussir une entrevue pour Data Scientist",
-    "AccueilPage.eventDescription0": "CodeML est un hackathon unique en son genre. Étendu sur 48 heures, il consiste en une série de défis sur l’apprentissage machine de difficulté croissante. Cet événement est l’occasion parfaite pour les participants de se familiariser avec différents aspects des méthodes d’apprentissage machine!",
-    "AccueilPage.eventDescription1": "La semaine de l’IA est un nouvel événement ayant l’objectif de promouvoir le domaine de l’intelligence artificielle au sein du campus de l’Université de Montréal! Nous vous réservons un événement différent par jour en plus d’un défi kaggle créé par les membres pour vous amuser pendant la semaine! Les meilleurs auront la chance de gagner des prix! Que se soit pour trouver un stage ou un emploi, en apprendre plus sur l’intelligence ou apprendre ce qui se passe en recherche, nous avons quelque chose pour vous!",
-    "AccueilPage.eventDescription2": "Est-ce que vous êtes interessé à travailler dans le domaine de l'intelligence artificielle, mais vous vous interrogez sur le format de l'entrevue? Sinon, est-ce que vous êtes en période de recherche d'emploi et vous êtes inquiets par rapport à ce que peut ressembler votre entrevue? N'allez-pas plus loin! Vin Vashishta, une des meilleurs voix sur LinkedIn dans le domaine de l'IA, travaillant dans le domaine depuis plus de 9 ans et donnant des entrevues régulièrement, offrira des conseils pour bien vous préparer et offrira une pratique d'entrevue en live!",
+    "AccueilPage.eventTitle0": "LearnML",
+    "AccueilPage.eventTitle1": "CodeML",
+    "AccueilPage.eventTitle2": "Panels de discussion mensuels",
+    "AccueilPage.eventDescription0": "Rejoignez-nous pour un cours complet de 12 à 24 heures sur l’apprentissage machine (ML)! LearnML est un environnement collaboratif où vous apprendrez toutes les bases et participerez à des exercices pratiques. Ce cours est conçu pour toute personne souhaitant découvrir et discuter de l’apprentissage machine à n’importe quel niveau. Le meilleur de tout, c’est un cours certifié enseigné par nos professeurs bien connus, vous assurant de recevoir une éducation de qualité.",
+    "AccueilPage.eventDescription2": "CodeML est un hackathon unique en son genre. Étendu sur 48 heures, il consiste en une série de défis sur l’apprentissage machine de difficulté croissante. Cet événement est l’occasion parfaite pour les participants de se familiariser avec différents aspects des méthodes d’apprentissage machine!",
+    "AccueilPage.eventDescription1": "Nous sommes ravis de vous inviter à participer à un panel de discussion mensuel sur l’intelligence artificielle (IA) organisé par PolyAI, le comité étudiant dédié à l’avancement et à la promotion de l’IA à l’École Polytechnique Montréal. Cet événement représente une opportunité d’interagir avec notre communauté de chercheurs de pointe en IA, de collaborer avec des talents émergents dans le domaine, de partager des idées innovantes et d’explorer de nouvelles voies de collaboration.",
     "Accueilpage.Evenements.title": "Événements",
 
     "Member.HarounMili.role": "Président",

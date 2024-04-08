@@ -1,12 +1,12 @@
 {
     "AccueilHero.headline0": "We are",
     "AccueilHero.headline1": "Polytechnique Montreal's artifical intelligence society",
-    "AccueilPage.eventTitle0": "CodeML",
-    "AccueilPage.eventTitle1": "AI week",
-    "AccueilPage.eventTitle2": "How to crush your Data Science interview",
-    "AccueilPage.eventDescription0": "CodeML is a hackathon that is unique within its category. Lasting 48 hours, the event will consist of a series of machine learning challenges with varying levels of difficulty. It's the perfect occasion for participants to familiarise themselves with different aspects of machine learning.",
-    "AccueilPage.eventDescription1": "AI week is a new event with the intent of promoting the field of artificial intelligence on the University of Montreal campus. We've organized one event per day as well as a Kaggle challenge created by members of our society so you can fun during the week! Top performers will also get the chance to win prizes! Whether you're looking for an internship or a job or you're simply looking to learn what AO research looks like, we have something for you.",
-    "AccueilPage.eventDescription2": "Are you interested in working in the field of artificial intelligence and you'd like to learn what a Data Scientist interview looks like? Look no further! Vin Vashishta, one of the best voices on LinkedIn in the field of AI, someone who has worked in the field for over 9 years and who has regularly held interviews, will offer tips for you to better prepare and will offer live interviews for anyone interested!",
+    "AccueilPage.eventTitle0": "LearnML",
+    "AccueilPage.eventTitle1": "CodeML",
+    "AccueilPage.eventTitle2": "Monthly discussion panels",
+    "AccueilPage.eventDescription0": "Join us for a comprehensive 12h/24h course on Machine Learning! LearnML is a collaborative environnement where you will learn all the basics and engage in practical exercises of Machine Learning. This course is designed for anyone who wants to discover and discuss ML at any level. Best of all, it’s a certified course taught by our well-known professors, ensuring you receive a quality education.",
+    "AccueilPage.eventDescription1": "CodeML is a hackathon that is unique within its category. Lasting 48 hours, the event will consist of a series of machine learning challenges with varying levels of difficulty. It's the perfect occasion for participants to familiarise themselves with different aspects of machine learning.",
+    "AccueilPage.eventDescription2": "We are excited to invite you to participate in a monthly discussion panel on artificial intelligence (AI) organized by PolyAI, the student committee dedicated to the advancement and promotion of AI at École Polytechnique Montréal. This event represents a opportunity to engage with our community of leading AI researchers, collaborate with emerging talent  in the field, share innovative ideas, and explore new avenues of collaboration.",
     "Accueilpage.Evenements.title": "Events",
 
     "Member.HarounMili.role": "President",
