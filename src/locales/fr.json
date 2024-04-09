@@ -5,8 +5,8 @@
     "AccueilPage.eventTitle1": "CodeML",
     "AccueilPage.eventTitle2": "Panels de discussion mensuels",
     "AccueilPage.eventDescription0": "Rejoignez-nous pour un cours complet de 12 à 24 heures sur l’apprentissage machine (ML)! LearnML est un environnement collaboratif où vous apprendrez toutes les bases et participerez à des exercices pratiques. Ce cours est conçu pour toute personne souhaitant découvrir et discuter de l’apprentissage machine à n’importe quel niveau. Le meilleur de tout, c’est un cours certifié enseigné par nos professeurs bien connus, vous assurant de recevoir une éducation de qualité.",
-    "AccueilPage.eventDescription2": "CodeML est un hackathon unique en son genre. Étendu sur 48 heures, il consiste en une série de défis sur l’apprentissage machine de difficulté croissante. Cet événement est l’occasion parfaite pour les participants de se familiariser avec différents aspects des méthodes d’apprentissage machine!",
-    "AccueilPage.eventDescription1": "Nous sommes ravis de vous inviter à participer à un panel de discussion mensuel sur l’intelligence artificielle (IA) organisé par PolyAI, le comité étudiant dédié à l’avancement et à la promotion de l’IA à l’École Polytechnique Montréal. Cet événement représente une opportunité d’interagir avec notre communauté de chercheurs de pointe en IA, de collaborer avec des talents émergents dans le domaine, de partager des idées innovantes et d’explorer de nouvelles voies de collaboration.",
+    "AccueilPage.eventDescription1": "CodeML est un hackathon unique en son genre. Étendu sur 48 heures, il consiste en une série de défis sur l’apprentissage machine de difficulté croissante. Cet événement est l’occasion parfaite pour les participants de se familiariser avec différents aspects des méthodes d’apprentissage machine!",
+    "AccueilPage.eventDescription2": "Nous sommes ravis de vous inviter à participer à un panel de discussion mensuel sur l’intelligence artificielle (IA) organisé par PolyAI, le comité étudiant dédié à l’avancement et à la promotion de l’IA à l’École Polytechnique Montréal. Cet événement représente une opportunité d’interagir avec notre communauté de chercheurs de pointe en IA, de collaborer avec des talents émergents dans le domaine, de partager des idées innovantes et d’explorer de nouvelles voies de collaboration.",
     "Accueilpage.Evenements.title": "Événements",
 
     "Member.HarounMili.role": "Président",
@@ -111,13 +111,20 @@
     "EventsCalendar.facebook": "Voir sur Facebook",
     "EventsPage.heroHeading": "Événements",
     "EventsPage.heroDescription": "Conférence Jeremy Pinto 2019",
-    "EventsPage.date": "8 au 9 octobre 2022",
+    "EventsPage.date1": "8 au 9 juin 2024",
+    "EventsPage.date2": "5 au 6 octobre 2024",
     "EventsPage.calendarHeading": "Calendrier de la session",
 
     "Event.codeml.title": "CodeML",
-    "Event.codeml.location": "En ligne",
+    "Event.codeml.location": "Présentiel",
     "Event.codeml.description1": "CodeML est un hackathon unique en son genre. Étendu sur 48 heures, il consiste en une série de défis sur l’apprentissage machine de difficulté croissante. Cet événement est l’occasion parfaite pour les participants de se familiariser avec différents aspects des méthodes d’apprentissage machine!",
     "Event.codeml.description2": "Pour les nouveaux du domaine, cette compétition vous permettra d'en apprendre beaucoup! Pour les vétérans, nous vous avons aussi concocté des défis costaud pour vous amuser! Plusieurs prix à gagner!",
+    
+    "Event.learnml.title": "LearnML",
+    "Event.learnml.location": "Présentiel",
+    "Event.learnml.description1": "LearnML est un learnathon de 12 à 24 heures dédié à l'apprentissage automatique, conçu pour les personnes qui souhaitent découvrir ou approfondir leurs connaissances dans ce domaine. Dans un environnement collaboratif, vous aborderez les bases et participerez à des exercices pratiques adaptés à votre niveau. Ce cours certifié est encadré par des professeurs réputés, qui vous assurent une formation de qualité.",
+    "Event.learnml.description2": "En rejoignant LearnML, vous bénéficierez d'une expérience d'apprentissage unique et enrichissante qui vous permettra d'acquérir les compétences nécessaires pour relever les défis de l'apprentissage automatique. Ce cours offre également une excellente occasion pour les participants de se connecter avec des personnes partageant les mêmes idées et d'étendre leur réseau professionnel dans le domaine de l'apprentissage automatique.",
+    
     "Event.aIWeek.title": "Semaine de l'IA",
     "Event.aIWeek.location": "Zoom",
     "Event.aIWeek.description1": "La semaine de l’IA est un nouvel événement ayant l’objectif de promouvoir le domaine de l’intelligence artificielle au sein du campus de l’Université de Montréal! Nous vous réservons un événement différent par jour en plus d’un défi kaggle créé par les membres pour vous amuser pendant la semaine et créer votre propre modèle! Les meilleurs auront la chance de gagner des prix! Que se soit pour trouver un stage ou un emploi, en apprendre plus sur l’intelligence ou apprendre ce qui se passe en recherche, nous avons quelque chose pour vous!",

@@ -112,13 +112,21 @@
     "EventsCalendar.facebook": "See on Facebook",
     "EventsPage.heroHeading": "Events",
     "EventsPage.heroDescription": "Conference by Jeremy Pinto 2019",
-    "EventsPage.date": "October 8 to 9 2022",
+    "EventsPage.date1": "June 8 to 9 2024",
+    "EventsPage.date2": "October 5 to 6 2024",
     "EventsPage.calendarHeading": "Semester Calendar",
 
     "Event.codeml.title": "CodeML",
-    "Event.codeml.location": "Online",
+    "Event.codeml.location": "On site",
     "Event.codeml.description1": "CodeML is a hackathon that is unique within its category. Lasting 48 hours, the event will consist of a series of machine learning challenges with varying levels of difficulty. It's the perfect occasion for participants to familiarise themselves with different aspects of machine learning.",
     "Event.codeml.description2": "For beginners in the field, this competition will allow you to learn a lot. For people with more experience, we've developed some bigger challenges to make sure you have fun the entire weekend. Lots of prizes to be won!",
+    
+    "Event.learnml.title": "LearnML",
+    "Event.learnml.location": "On site",
+    "Event.learnml.description1": "LearnML is a 12 to 24 hours learnathon dedicated to machine learning, designed for individuals who wish to discover or deepen their knowledge in this field. In a collaborative environment, you will cover the basics and participate in practical exercises tailored to your level. This certified course is led by renowned professors, ensuring you receive high-quality training.",
+    "Event.learnml.description2": "By joining LearnML, you will benefit from a unique and enriching learning experience that will enable you to acquire the skills needed to tackle machine learning challenges. This course also presents an excellent opportunity for participants to connect with like-minded individuals and expand their professional network in the field of machine learning.",
+    
+    
     "Event.aIWeek.title": "Ai week",
     "Event.aIWeek.location": "Zoom",
     "Event.aIWeek.description1": "AI week is a new event with the intent of promoting the field of artificial intelligence on the University of Montreal campus. We've organized one event per day as well as a Kaggle challenge created by members of our society so you can fun during the week! Top performers will also get the chance to win prizes! Whether you're looking for an internship or a job or you're simply looking to learn what AO research looks like, we have something for you.",
