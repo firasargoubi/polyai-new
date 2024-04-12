@@ -102,7 +102,7 @@ jobs:
           path: build
 
       - name: Deploy to Firebase
-        uses: w9jds/firebase-action@v12.9.0
+        uses: w9jds/firebase-action@v12.8.0
         with:
           args: deploy --only hosting
         env:
