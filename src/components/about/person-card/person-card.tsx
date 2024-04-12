@@ -1,7 +1,8 @@
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import { faLinkedin } from "@fortawesome/free-brands-svg-icons"
 import React, { FunctionComponent } from 'react';
 import { useTranslation } from 'react-i18next';
-import { Col, Container, Row } from 'reactstrap';
+import { Container } from 'reactstrap';
 import Member from '../../../interfaces/member';
 import './person-card.scss';
 
@@ -32,7 +33,7 @@ const PersonCard: FunctionComponent<PersonCardProps> = ({member, backBackgroundC
             <ul>
               <li>
                 <a href={member.linkedin}>
-                  <FontAwesomeIcon icon={['fab', 'linkedin']} />
+                  <FontAwesomeIcon icon={faLinkedin} />
                 </a>
               </li>
             </ul>

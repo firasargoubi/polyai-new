@@ -19,7 +19,7 @@ test('PersonCard renders correctly', () => {
             member={member}
             backBackgroundColor="#ffffff"
             folder="members"
-        />
+        />,
     );
 
     expect(queryByTestId('teamcard-test')).toBeTruthy();

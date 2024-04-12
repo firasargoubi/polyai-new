@@ -3,7 +3,7 @@ import React, { FunctionComponent, useState } from 'react';
 import { useForm } from 'react-hook-form';
 import { useTranslation } from 'react-i18next';
 import Loader from 'react-loader-spinner';
-import { Alert, Button, Col, Container, Form, FormGroup, FormText, Input, Label, Row} from 'reactstrap';
+import { Alert, Button, Col, Form, FormGroup, Input, Label, Row} from 'reactstrap';
 import './form-propos.scss';
 
 interface FormInputs {
