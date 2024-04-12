@@ -1,7 +1,7 @@
+import 'aos/dist/aos.css';
+import AOS from 'aos';
 import { faMinus, faPlus } from '@fortawesome/free-solid-svg-icons';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
-import AOS from 'aos';
-import 'aos/dist/aos.css';
 import React from 'react';
 import { withTranslation, WithTranslation } from 'react-i18next';
 import {
