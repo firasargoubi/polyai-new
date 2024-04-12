@@ -99,7 +99,7 @@ jobs:
         uses: actions/download-artifact@v4
         with:
           name: build
-          path: website-polyai/build
+          path: build/
 
       - name: Deploy to Firebase
         uses: w9jds/firebase-action@v12.8.0
