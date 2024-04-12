@@ -19,7 +19,7 @@
         "@types/react-router-dom": "^5.1.5",
         "@types/react-vertical-timeline-component": "^3.0.0",
         "@types/reactstrap": "^8.5.0",
-        "aos": "^2.3.4",
+        "aos": "^1.2.1",
         "axios": "^1.6.8",
         "bootstrap": "^4.5.0",
         "framer-motion": "^2.5.1",
