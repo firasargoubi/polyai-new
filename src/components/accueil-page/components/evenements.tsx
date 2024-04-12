@@ -3,9 +3,9 @@ import { useTranslation } from 'react-i18next';
 import { Link } from 'react-router-dom';
 import '../styles/evenements.scss';
 import '../styles/home-buttons.scss';
-import EVENT_3_IMG from './../../../images/ace_data_scientist.png';
-import EVENT_1_IMG from './../../../images/code-ml-event.jpg';
-import EVENT_2_IMG from './../../../images/semaine_ia.png';
+import EVENT_1_IMG from './../../../images/learn_ml.jpg';
+import EVENT_2_IMG from './../../../images/code_ml_2024.png';
+import EVENT_3_IMG from './../../../images/temp_event_picture.jpg';
 
 enum EVENT_INDEXES {
     EVENT_1 = 0,

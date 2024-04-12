@@ -9,8 +9,8 @@ const member: Member = {
     imageName: 'manu.png',
     linkedin: '',
     name: '',
-    poste: '',
-    texte: '',
+    posteI18nKey: '',
+    texteI18nKey: '',
 };
 
 test('PersonCard renders correctly', () => {

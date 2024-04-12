@@ -60,9 +60,10 @@ const EventsFeatured: FunctionComponent<EventsFeaturedProps> = ({featuredEvent, 
                         >
                             {t(featuredEvent.description2I18nKey)}
                         </p>
-                        <a href="http://www.codeml.ca" className="link">
+                        
+                        { featuredEvent.lien && (<a href="http://www.codeml.ca" className="link">
                             {t('EventsFeatured.seeCodeML')}
-                        </a>
+                        </a>)}
                     </Col>
                 </Row>
             </Container>

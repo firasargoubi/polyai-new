@@ -1,5 +1,6 @@
 import i18n from '../../../i18n';
 import codeML from '../../../images/codeml.png';
+import learnML from '../../../images/learn_ml.jpg';
 
 export interface Event {
     id: number;
@@ -16,23 +17,23 @@ export interface Event {
 const eventsData: Event[] = [
     {
         id: 0,
-        date: new Date('2020/11/21'),
+        date: new Date('2024/06/08'),
+        titleI18nKey: 'Event.learnml.title',
+        placeI18nKey: 'Event.learnml.location',
+        descriptionI18nKey: 'Event.learnml.description1',
+        description2I18nKey: 'Event.learnml.description2',
+        lien: '',
+        image: learnML,
+    },
+    {
+        id: 1,
+        date: new Date('2024/10/05'),
         titleI18nKey: 'Event.codeml.title',
         placeI18nKey: 'Event.codeml.location',
         descriptionI18nKey: 'Event.codeml.description1',
         description2I18nKey: 'Event.codeml.description2',
         lien: 'https://codeml.ca/',
         image: codeML,
-    },
-    {
-        id: 1,
-        date: new Date('2020/09/28'),
-        titleI18nKey: 'Event.aIWeek.titleI18nKey',
-        placeI18nKey: 'Event.aIWeek.location',
-        descriptionI18nKey: 'Event.aIWeek.description1',
-        description2I18nKey: 'Event.aIWeek.description2I18nKey',
-        image: '',
-        facebook: 'https://www.facebook.com/events/3261913650585985/',
     },
     {
         id: 4,
@@ -156,7 +157,7 @@ export const generator = (events: Event[], month: number): (() => Event[]) => {
         return eventsByMonth;
     };
 };
-
+const JUNE = 5;
 const SEPTEMBER = 8;
 const OCTOBER = 9;
 const NOVEMBER = 10;
@@ -167,9 +168,16 @@ export interface MonthBlock {
     events: () => Event[];
 }
 
-export const autumnEvents = [
+export const calendarEvents = [
     {
-        month: 'Month.september',
+        month: 'june',
+        events: (): Event[] => {
+            const septemberEvents = generator(eventsData, JUNE);
+            return septemberEvents();
+        },
+    },
+    {
+        month: 'september',
         events: (): Event[] => {
             const septemberEvents = generator(eventsData, SEPTEMBER);
             return septemberEvents();
@@ -177,7 +185,7 @@ export const autumnEvents = [
     },
 
     {
-        month: 'Month.october',
+        month: 'october',
         events: (): Event[] => {
             const octoberEvents = generator(eventsData, OCTOBER);
             return octoberEvents();
@@ -185,7 +193,7 @@ export const autumnEvents = [
     },
 
     {
-        month: 'Month.november',
+        month: 'november',
         events: (): Event[] => {
             const novemberEvents = generator(eventsData, NOVEMBER);
             return novemberEvents();
@@ -193,7 +201,7 @@ export const autumnEvents = [
     },
 
     {
-        month: 'Month.december',
+        month: 'december',
         events: (): Event[] => {
             const decemberEvents = generator(eventsData, DECEMBER);
             return decemberEvents();
