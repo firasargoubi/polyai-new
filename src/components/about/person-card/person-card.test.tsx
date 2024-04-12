@@ -6,7 +6,7 @@ import Member from '../../../interfaces/member';
 import PersonCard from './person-card';
 
 const member: Member = {
-    imageName: 'manu.png',
+    imageName: 'No-Face.png',
     linkedin: '',
     name: '',
     posteI18nKey: '',
