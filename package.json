@@ -74,5 +74,10 @@
         "tslint-react": "^5.0.0",
         "typescript": "^3.9.10"
     },
-    "jest": { "transformIgnorePatterns": [ "node_modules/(?!axios)" ] }
+    "jest": {
+        "transform": {
+            "^.+\\.[t|j]sx?$": "babel-jest"
+        },
+        "transformIgnorePatterns": ["<rootDir>/node_modules/(?!axios)/"]
+    }
 }
