@@ -63,9 +63,6 @@
     "ResearchProject.sleepCycle.title": "Sleep cycle analysis with PolyCortex",
     "ResearchProject.sleepCycle.description": "The goal of the PolyCortex project to use artificial intelligence to automatically classify sleep cycles. Once the classification is done, the data can be used to identify sleep problems by analyzing the ratios of the different sleep cycles. Our role is to help them create models by pairing up PolyAI members with PolyCortex members.",
 
-    "ResearchProject.PolyTri.title": "The Polytri project",
-    "ResearchProject.PolyTri.description": "The technical society at Polytechnique Montreal, PolyAI has the pleasure to share a milestone. The Polytri project uses artificial intelligence to accurately detect the composition of materials of trash items. It is in post development phase. You can see the results as the application detects the composition of each piece of junk. Papercardboard is for an item made out of paper or cardboard, Can is for aluminium cans for example and Pet is for trash made out of plastic.",
-
     "Collaborator.levisTheriault.position": "Professor",
     "Collaborator.levisTheriault.text": "Lévis is a master lecturer for the software and computer engineering department. His research expertise covers the design of information systems, learning theory, and inference by artificial intelligence.",
     "AccueilPartenaires.heading": "OUR PARTNERS",
