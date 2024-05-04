@@ -12,10 +12,10 @@
     "Member.HarounMili.role": "President",
     "Member.HarounMili.text": "",
 
-    "Member.NadaAlami.role": "Development Director",
+    "Member.NadaAlami.role": "VP Development",
     "Member.NadaAlami.text": "",
 
-    "Member.HossamMoustafa.role": "Sponsorship Director",
+    "Member.HossamMoustafa.role": "VP Sponsorship",
     "Member.HossamMoustafa.text": "",
 
     "Member.CastaUng.role": "Developper",
@@ -39,7 +39,7 @@
     "Member.SouhaylSejjari.role": "Sponsorship",
     "Member.SouhaylSejjari.text": "",
 
-    "Member.OdreanneBreton.role": "Head of the Education Department",
+    "Member.OdreanneBreton.role": "VP Education",
     "Member.OdreanneBreton.text": "",
 
     "Member.LahbabiRyan.role": "Instructor",
@@ -51,7 +51,7 @@
     "Member.AntoineLeblanc.role": "Events",
     "Member.AntoineLeblanc.text": "",
 
-    "Member.ArtourBenevolenski.role": "Social Media Manager",
+    "Member.ArtourBenevolenski.role": "VP Communications",
     "Member.ArtourBenevolenski.text": "",
 
     "DevProject.dataCenter.title": "Data Center for training Machine Learning Models with STEP",
