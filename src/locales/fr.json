@@ -12,10 +12,10 @@
     "Member.HarounMili.role": "Président",
     "Member.HarounMili.text": "",
 
-    "Member.NadaAlami.role": "Directrice Développement",
+    "Member.NadaAlami.role": "VP Développement",
     "Member.NadaAlami.text": "",
 
-    "Member.HossamMoustafa.role": "Directeur Commandites",
+    "Member.HossamMoustafa.role": "VP Commandites",
     "Member.HossamMoustafa.text": "",
 
     "Member.CastaUng.role": "Développeur",
@@ -39,7 +39,7 @@
     "Member.SouhaylSejjari.role": "Commandites",
     "Member.SouhaylSejjari.text": "",
 
-    "Member.OdreanneBreton.role": "Chargée du département d'éducation",
+    "Member.OdreanneBreton.role": "VP Éducation",
     "Member.OdreanneBreton.text": "",
 
     "Member.LahbabiRyan.role": "Formatteur",
@@ -51,7 +51,7 @@
     "Member.AntoineLeblanc.role": "Événements",
     "Member.AntoineLeblanc.text": "",
 
-    "Member.ArtourBenevolenski.role": "Responsable des médias sociaux",
+    "Member.ArtourBenevolenski.role": "VP Communications",
     "Member.ArtourBenevolenski.text": "",
 
     "DevProject.dataCenter.title": "Centre de données pour entraînement de modèles avec le STEP",
