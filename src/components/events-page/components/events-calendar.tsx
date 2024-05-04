@@ -60,7 +60,7 @@ class EventsCalendar extends React.Component<EventsCalendarProps, EventsCalendar
                     {t(data.placeI18nKey)}
                 </h4>
                 <h4 data-testid="date" className="vertical-timeline-element-subtitle">
-                    {isToday(data.date) ? t('EventsCalendar.today'): formatDate(data.date)}
+                    {isToday(data.date) ? t('EventsCalendar.today'): formatDate(data.date,t("Events.DateTimeFormat.lg"))}
                 </h4>
                 <div onClick={() => this.toggle(data.id)} className="details">
                     voir&nbsp;

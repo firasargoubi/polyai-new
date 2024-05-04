@@ -214,14 +214,14 @@ export const calendarEvents = ()=>{
     },
 ]);}
 
-export const formatDate = (date: Date): string => {
+export const formatDate = (date: Date, lg:string): string => {
     const options = {
         weekday: 'long',
         year: 'numeric',
         month: 'long',
         day: 'numeric',
     };
-    return new Intl.DateTimeFormat('fr', options).format(date);
+    return new Intl.DateTimeFormat(lg, options).format(date);
 };
 
 export default eventsData;
