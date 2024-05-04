@@ -9,15 +9,19 @@ import eventsData, {
     generator,
     MonthBlock,
 } from '../resources/events-data';
+import { initReactI18next } from 'react-i18next';
+import i18n from '../../../i18n';
 
 describe('EventsCalendar', () => {
+    beforeEach(() => {
+        i18n.init();});
     
     const SEPTEMBER = 8;
     const OCTOBER = 9;
 
     const testingEvents: MonthBlock[] = [
         {
-            month: 'Septembre',
+            monthI18nKey: 'Septembre',
             events: (): Event[] => {
                 const septemberEvents = generator(eventsData, SEPTEMBER);
                 return septemberEvents();
@@ -25,7 +29,7 @@ describe('EventsCalendar', () => {
         },
 
         {
-            month: 'Octobre',
+            monthI18nKey: 'Octobre',
             events: (): Event[] => {
                 const octoberEvents = generator(eventsData, OCTOBER);
                 return octoberEvents();
@@ -39,7 +43,7 @@ describe('EventsCalendar', () => {
                 calendarHeading="testing heading"
                 color="testing color"
                 events={testingEvents}
-            />,
+            />
         );
         expect(getByTestId('heading')).toHaveTextContent('testing heading');
     });

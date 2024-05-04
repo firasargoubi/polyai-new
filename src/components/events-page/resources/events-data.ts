@@ -1,6 +1,7 @@
 import i18n from '../../../i18n';
 import codeML from '../../../images/codeml.png';
 import learnML from '../../../images/learn_ml.jpg';
+import { useTranslation } from 'react-i18next';
 
 export interface Event {
     id: number;
@@ -164,20 +165,24 @@ const NOVEMBER = 10;
 const DECEMBER = 11;
 
 export interface MonthBlock {
-    month: string;
+    monthI18nKey: string;
     events: () => Event[];
 }
 
-export const calendarEvents = [
+export const calendarEvents = ()=>{
+    const { t } = useTranslation();
+
+    return(
+    [
     {
-        month: 'june',
+        monthI18nKey: t('Month.june'),
         events: (): Event[] => {
             const septemberEvents = generator(eventsData, JUNE);
             return septemberEvents();
         },
     },
     {
-        month: 'september',
+        monthI18nKey: t('Month.september'),
         events: (): Event[] => {
             const septemberEvents = generator(eventsData, SEPTEMBER);
             return septemberEvents();
@@ -185,7 +190,7 @@ export const calendarEvents = [
     },
 
     {
-        month: 'october',
+        monthI18nKey: t('Month.october'),
         events: (): Event[] => {
             const octoberEvents = generator(eventsData, OCTOBER);
             return octoberEvents();
@@ -193,7 +198,7 @@ export const calendarEvents = [
     },
 
     {
-        month: 'november',
+        monthI18nKey: t('Month.november'),
         events: (): Event[] => {
             const novemberEvents = generator(eventsData, NOVEMBER);
             return novemberEvents();
@@ -201,22 +206,22 @@ export const calendarEvents = [
     },
 
     {
-        month: 'december',
+        monthI18nKey: t('Month.december'),
         events: (): Event[] => {
             const decemberEvents = generator(eventsData, DECEMBER);
             return decemberEvents();
         },
     },
-];
+]);}
 
-export const formatDate = (date: Date): string => {
+export const formatDate = (date: Date, lg:string): string => {
     const options = {
         weekday: 'long',
         year: 'numeric',
         month: 'long',
         day: 'numeric',
     };
-    return new Intl.DateTimeFormat('fr', options).format(date);
+    return new Intl.DateTimeFormat(lg, options).format(date);
 };
 
 export default eventsData;

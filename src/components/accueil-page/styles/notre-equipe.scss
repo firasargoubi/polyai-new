@@ -1,12 +1,12 @@
 .member-portrait {
     border-radius: 50%;
-    width: 25%;
-    height: 350px;
+    aspect-ratio: 1/1;
+    width:50%;
     object-fit: cover;
 }
 .member-card {
-    width: 70%;
-    margin: 0 15%;
+    width:50%;
+    margin:0 auto;
     text-align: center;
     
 }
@@ -52,12 +52,6 @@
     padding: 10rem 0;
 }
 
-@media only screen and (max-width: 991.98px) {
-    .member-portrait {
-        width: 50%;
-    }
-
-}
 
 @media only screen and (max-width: 767.98px) {
     .member-position {
@@ -68,10 +62,6 @@
         font-size: 1.3rem;
     }
 
-    .member-portrait {
-        width: 50%;
-    }
- 
     // .member-card {
     //     width: 30%;
     //     margin: 0 35%;

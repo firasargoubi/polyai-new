@@ -26,7 +26,7 @@ const AccueilEvenements: FunctionComponent<AccueilEvenementsProps> = (
         <div className="section-events">
             <h3 className="heading">{t('Accueilpage.Evenements.title')}</h3>
             <div className="home-events-wrapper">
-                <div>
+                <div className="home-events-small-wrapper">
                     <img
                         className="home-events-image"
                         src={EVENT_1_IMG}
@@ -37,9 +37,9 @@ const AccueilEvenements: FunctionComponent<AccueilEvenementsProps> = (
                     <p>{props.eventDescriptions[EVENT_INDEXES.EVENT_1]}</p>
                 </div>
 
-                <div>
+                <div className="home-events-small-wrapper">
                     <img
-                        className="home-events-image"
+                        className="home-events-image home-events-right-bottom"
                         src={EVENT_2_IMG}
                         alt={IMG_ALT_TXT}
                     />
@@ -50,7 +50,7 @@ const AccueilEvenements: FunctionComponent<AccueilEvenementsProps> = (
 
                 <div>
                     <img
-                        className="home-events-image"
+                        className="home-events-image home-events-center"
                         src={EVENT_3_IMG}
                         alt={IMG_ALT_TXT}
                     />
