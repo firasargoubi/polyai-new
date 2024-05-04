@@ -17,6 +17,7 @@ import {
     MonthBlock,
 } from '../resources/events-data';
 import '../styles/events-calendar.scss';
+import { useTranslation } from 'react-i18next';
 
 interface EventsCalendarProps extends WithTranslation {
     calendarHeading: string;
@@ -45,7 +46,7 @@ class EventsCalendar extends React.Component<EventsCalendarProps, EventsCalendar
     }
 
     renderElement(data: Event, key: number) {
-        const { t } = this.props;
+        const { t} = this.props;
         return (
             <VerticalTimelineElement
                 className="vertical-timeline-element--work"
@@ -63,7 +64,7 @@ class EventsCalendar extends React.Component<EventsCalendarProps, EventsCalendar
                     {isToday(data.date) ? t('EventsCalendar.today'): formatDate(data.date,t("Events.DateTimeFormat.lg"))}
                 </h4>
                 <div onClick={() => this.toggle(data.id)} className="details">
-                    voir&nbsp;
+                    {t("seeMore")}&nbsp;
                     <FontAwesomeIcon
                         icon={this.state.collapse === data.id ? faMinus : faPlus}
                         className="polyai-red"
