@@ -30,7 +30,7 @@ const EventsPage: FunctionComponent = () => {
             <EventsCalendar
                 calendarHeading={t('EventsPage.calendarHeading')}
                 color="#ef4852"
-                events= {calendarEvents}
+                events= {calendarEvents()}
             />
         </motion.div>
     );

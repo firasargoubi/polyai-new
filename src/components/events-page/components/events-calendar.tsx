@@ -107,7 +107,7 @@ class EventsCalendar extends React.Component<EventsCalendarProps, EventsCalendar
                                         }
                                         data-aos="fade-right"
                                     >
-                                        {data.month}
+                                        {data.monthI18nKey}
                                     </div>
                                 )}
                                 <div>

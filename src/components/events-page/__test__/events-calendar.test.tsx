@@ -17,7 +17,7 @@ describe('EventsCalendar', () => {
 
     const testingEvents: MonthBlock[] = [
         {
-            month: 'Septembre',
+            monthI18nKey: 'Septembre',
             events: (): Event[] => {
                 const septemberEvents = generator(eventsData, SEPTEMBER);
                 return septemberEvents();
@@ -25,7 +25,7 @@ describe('EventsCalendar', () => {
         },
 
         {
-            month: 'Octobre',
+            monthI18nKey: 'Octobre',
             events: (): Event[] => {
                 const octoberEvents = generator(eventsData, OCTOBER);
                 return octoberEvents();
