@@ -24,7 +24,7 @@ const AccueilEvenements: FunctionComponent<AccueilEvenementsProps> = (
     const { t } = useTranslation();
     return (
         <div className="section-events">
-            <h3 className="heading">{t('Accueilpage.Evenements.title')}</h3>
+            <h3 className="heading">{t('AccueilPage.Evenements.title')}</h3>
             <div className="home-events-wrapper">
                 <div className="home-events-small-wrapper">
                     <img

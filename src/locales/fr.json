@@ -4,17 +4,16 @@
           "headline1": "le regroupement étudiant sur l'intelligence artificielle de Polytechnique Montréal"
         },
         "AccueilPage": {
+            "Evenements": {
+                "title": "Événements"
+              }
+            ,    
           "eventTitle0": "LearnML",
           "eventTitle1": "CodeML",
           "eventTitle2": "Panels de discussion mensuels",
           "eventDescription0": "Rejoignez-nous pour un cours complet de 12 à 24 heures sur l’apprentissage machine (ML)! LearnML est un environnement collaboratif où vous apprendrez toutes les bases et participerez à des exercices pratiques. Ce cours est conçu pour toute personne souhaitant découvrir et discuter de l’apprentissage machine à n’importe quel niveau. Le meilleur de tout, c’est un cours certifié enseigné par nos professeurs bien connus, vous assurant de recevoir une éducation de qualité.",
           "eventDescription1": "CodeML est un hackathon unique en son genre. Étendu sur 48 heures, il consiste en une série de défis sur l’apprentissage machine de difficulté croissante. Cet événement est l’occasion parfaite pour les participants de se familiariser avec différents aspects des méthodes d’apprentissage machine!",
           "eventDescription2": "Nous sommes ravis de vous inviter à participer à un panel de discussion mensuel sur l’intelligence artificielle (IA) organisé par PolyAI, le comité étudiant dédié à l’avancement et à la promotion de l’IA à l’École Polytechnique Montréal. Cet événement représente une opportunité d’interagir avec notre communauté de chercheurs de pointe en IA, de collaborer avec des talents émergents dans le domaine, de partager des idées innovantes et d’explorer de nouvelles voies de collaboration."
-        },
-        "Accueilpage": {
-          "Evenements": {
-            "title": "Événements"
-          }
         },
         "Member": {
           "HarounMili": {

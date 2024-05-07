@@ -4,6 +4,10 @@
           "headline1": "Polytechnique Montreal's artificial intelligence society"
         },
         "AccueilPage": {
+            "Evenements": {
+                "title": "Events"
+            }
+            ,    
           "eventTitle0": "LearnML",
           "eventTitle1": "CodeML",
           "eventTitle2": "Monthly discussion panels",
