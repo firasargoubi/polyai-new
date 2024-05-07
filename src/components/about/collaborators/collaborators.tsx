@@ -15,12 +15,18 @@ const Collaborators: FunctionComponent = () => {
                 <div className="heading">{t('Collaborators.ourCollaborators')}</div>
             </Row>
 
-            <Row xs={1} md={2} lg={3}>
+            <Row xs={1} md={2} lg={3} classID='collaborators-row'>
                 <PersonCard
                     member={COLLABORATORS[0]}
                     backBackgroundColor="#9A808E"
                     folder="collaborators"
                 />
+                <PersonCard 
+                    member={COLLABORATORS[1]}
+                    backBackgroundColor="#9A808E"
+                    folder="collaborators"
+                />
+
             </Row>
 
             <Row className="center">

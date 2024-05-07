@@ -21,7 +21,8 @@ i18n
         resources,
         lng: 'en',
 
-        keySeparator: false, // we do not use keys in form messages.welcome
+       // keySeparator: false, // we do not use keys in form messages.welcome
+        // keySeparator: '.', // if you want to re-enable it (not "true", but actual separator value)
 
         interpolation: {
             escapeValue: false, // react already safes from xss

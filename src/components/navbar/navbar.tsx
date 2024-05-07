@@ -15,6 +15,8 @@ import i18n from '../../i18n';
 import AboutComponent from '../about/about';
 import AccueilPage from '../accueil-page/components/accueil-page';
 import EventsPage from '../events-page/components/events-page';
+import DiversityInclusionPage from '../diversity-inclusion/diversity-inclusion';
+
 import ScrollToTop from '../scrollToTop/scrollToTop';
 import { ReactComponent as LogoSvg } from './../../images/logo_polyai_blanc.svg';
 import LogoSvgColor from './../../images/logo_polyai_transparent.png';
@@ -80,6 +82,13 @@ const NavbarComponent: FunctionComponent = () => {
                         >
                             {t('NavbarComponent.about')}
                         </NavLink>
+                        <NavLink
+                            to={'/diversity'}
+                            className="custom-nav-link"
+                            activeClassName="custom-navbar-selected"
+                        >
+                            {t('NavbarComponent.diversity')}
+                        </NavLink>
                         <a
                             className="custom-nav-link"
                             href="https://docs.google.com/forms/d/e/1FAIpQLSf6giHap-r7tGXrn7yawK_Lh3DfWfkanLhagaqrJmvWJT8nPA/viewform?usp=pp_url"
@@ -112,6 +121,7 @@ const NavbarComponent: FunctionComponent = () => {
                         <Route path="/evenements" component={EventsPage} />
                         <Route path="/about" component={AboutComponent} />
                         <Route path="/projects" component={ProjectsPage} />
+                        <Route path="/diversity" component={DiversityInclusionPage} />
                     </Switch>
                 </AnimatePresence>
             </div>
@@ -177,6 +187,16 @@ const NavbarComponent: FunctionComponent = () => {
                                 </NavLink>
                             </NavItem>
                             <NavItem>
+                                <NavLink
+                                    to={'/diversity'}
+                                    className="custom-nav-link-mobile"
+                                    activeClassName="custom-navbar-selected"
+                                >
+                                    {t('NavbarComponent.diversity')}
+                                </NavLink>
+                            </NavItem>
+
+                            <NavItem>
                                 <a
                                     className="custom-nav-link-mobile"
                                     href="https://docs.google.com/forms/d/e/1FAIpQLSf6giHap-r7tGXrn7yawK_Lh3DfWfkanLhagaqrJmvWJT8nPA/viewform?usp=pp_url"
@@ -201,6 +221,7 @@ const NavbarComponent: FunctionComponent = () => {
                         <Route path="/evenements" component={EventsPage} />
                         <Route path="/about" component={AboutComponent} />
                         <Route path="/projects" component={ProjectsPage} />
+                        <Route path="/diversity" component={DiversityInclusionPage} />
                     </Switch>
                 </AnimatePresence>
             </div>

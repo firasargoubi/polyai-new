@@ -3,7 +3,7 @@ import Member from '../interfaces/member';
 
 const MEMBERS: Member[] = [
     {
-        imageName: 'Haroun Mili.jpg',
+        imageName: 'Haroun Mili.png',
         posteI18nKey: 'Member.HarounMili.role',
         name: 'Haroun Mili',
         texteI18nKey: 'Member.HarounMili.text',
@@ -15,7 +15,7 @@ const MEMBERS: Member[] = [
         posteI18nKey: 'Member.NadaAlami.role',
         name: 'Nada Alami',
         linkedin: 'https://www.linkedin.com/in/nada-alami/',
-        texteI18nKey: 'Member.nadaAlami.text',
+        texteI18nKey: 'Member.NadaAlami.text',
     },
     {
         imageName: 'Hossam-Moustafa.png',

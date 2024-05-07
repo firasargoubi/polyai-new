@@ -15,6 +15,12 @@
     }
 
     padding: 8rem 0;
+    #collaborator-row{
+        .img{
+            object-fit: scale-down;
+        
+        }
+    }
 }
 
     .heading {
