@@ -179,7 +179,10 @@
           "heroDescription": "Conference by Jeremy Pinto 2019",
           "date1": "June 8 to 9 2024",
           "date2": "October 5 to 6 2024",
-          "calendarHeading": "Semester Calendar"
+          "calendarHeading": "Semester Calendar",
+          "DateTimeFormat":{
+            "lg":"en"
+          }
         },
       
         "Event": {

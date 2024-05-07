@@ -179,7 +179,11 @@
   "EventsPage": {
     "heroHeading": "Événements",
     "heroDescription": "Conférence Jeremy Pinto 2019",
-    "calendarHeading": "Calendrier de la session"
+    "calendarHeading": "Calendrier de la session",
+    "DateTimeFormat":{
+        "lg":"fr"
+
+    }
   },
   "Event": {
     "codeml": {
