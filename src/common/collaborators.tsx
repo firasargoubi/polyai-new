@@ -14,7 +14,7 @@ const COLLABORATORS: Member[] = [
         name: 'SEMLA',
         posteI18nKey: 'Collaborator.semla.position',
         texteI18nKey: 'Collaborator.semla.text',
-        linkedin: 'https://www.linkedin.com/in/l%C3%A9vis-th%C3%A9riault-7bbaab1/',
+        linkedin: 'https://www.linkedin.com/company/semla-research-center/',
     },
 
 ];

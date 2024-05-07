@@ -182,8 +182,10 @@
     "calendarHeading": "Calendrier de la session",
     "DateTimeFormat":{
         "lg":"fr"
+    },
+    "date1":"8 au 9 Juin 2024",
+    "date2":"5 au 6 Octobre 2024"
 
-    }
   },
   "Event": {
     "codeml": {
