@@ -35,7 +35,7 @@ const MEMBERS: Member[] = [
     {
         imageName: 'Bryan-Junior-Ngatshou.png',
         posteI18nKey: 'Member.BryanJuniorNgatshou.role',
-        name: 'Bryan Junior Ngatshou',
+        name: 'Bryan Jr. Ngatshou',
         texteI18nKey: 'Member.BryanJuniorNgatshou.text',
         linkedin: 'https://www.linkedin.com/in/bryan-ngatshou/',
     },
@@ -64,7 +64,7 @@ const MEMBERS: Member[] = [
     {
         imageName: 'Mohamed-Omar-Zedek.png',
         posteI18nKey: 'Member.MohamedOmarZedek.role',
-        name: 'Mohamed Omar Zedek',
+        name: 'Omar Zedek',
         texteI18nKey: 'Member.MohamedOmarZedek.text',
         linkedin: 'https://www.linkedin.com/in/mohamed-omar-zedek/',
     },
