@@ -1,196 +1,346 @@
 {
-    "AccueilHero.headline0": "Nous sommes",
-    "AccueilHero.headline1": "le regroupement étudiant sur l'intelligence artificielle de Polytechnique Montréal",
-    "AccueilPage.eventTitle0": "LearnML",
-    "AccueilPage.eventTitle1": "CodeML",
-    "AccueilPage.eventTitle2": "Panels de discussion mensuels",
-    "AccueilPage.eventDescription0": "Rejoignez-nous pour un cours complet de 12 à 24 heures sur l’apprentissage machine (ML)! LearnML est un environnement collaboratif où vous apprendrez toutes les bases et participerez à des exercices pratiques. Ce cours est conçu pour toute personne souhaitant découvrir et discuter de l’apprentissage machine à n’importe quel niveau. Le meilleur de tout, c’est un cours certifié enseigné par nos professeurs bien connus, vous assurant de recevoir une éducation de qualité.",
-    "AccueilPage.eventDescription1": "CodeML est un hackathon unique en son genre. Étendu sur 48 heures, il consiste en une série de défis sur l’apprentissage machine de difficulté croissante. Cet événement est l’occasion parfaite pour les participants de se familiariser avec différents aspects des méthodes d’apprentissage machine!",
-    "AccueilPage.eventDescription2": "Nous sommes ravis de vous inviter à participer à un panel de discussion mensuel sur l’intelligence artificielle (IA) organisé par PolyAI, le comité étudiant dédié à l’avancement et à la promotion de l’IA à l’École Polytechnique Montréal. Cet événement représente une opportunité d’interagir avec notre communauté de chercheurs de pointe en IA, de collaborer avec des talents émergents dans le domaine, de partager des idées innovantes et d’explorer de nouvelles voies de collaboration.",
-    "Accueilpage.Evenements.title": "Événements",
+    "AccueilHero": {
+          "headline0": "Nous sommes",
+          "headline1": "le regroupement étudiant sur l'intelligence artificielle de Polytechnique Montréal"
+        },
+        "AccueilPage": {
+            "Evenements": {
+                "title": "Événements"
+              }
+            ,    
+          "eventTitle0": "LearnML",
+          "eventTitle1": "CodeML",
+          "eventTitle2": "Panels de discussion mensuels",
+          "eventDescription0": "Rejoignez-nous pour un cours complet de 12 à 24 heures sur l’apprentissage machine (ML)! LearnML est un environnement collaboratif où vous apprendrez toutes les bases et participerez à des exercices pratiques. Ce cours est conçu pour toute personne souhaitant découvrir et discuter de l’apprentissage machine à n’importe quel niveau. Le meilleur de tout, c’est un cours certifié enseigné par nos professeurs bien connus, vous assurant de recevoir une éducation de qualité.",
+          "eventDescription1": "CodeML est un hackathon unique en son genre. Étendu sur 48 heures, il consiste en une série de défis sur l’apprentissage machine de difficulté croissante. Cet événement est l’occasion parfaite pour les participants de se familiariser avec différents aspects des méthodes d’apprentissage machine!",
+          "eventDescription2": "Nous sommes ravis de vous inviter à participer à un panel de discussion mensuel sur l’intelligence artificielle (IA) organisé par PolyAI, le comité étudiant dédié à l’avancement et à la promotion de l’IA à l’École Polytechnique Montréal. Cet événement représente une opportunité d’interagir avec notre communauté de chercheurs de pointe en IA, de collaborer avec des talents émergents dans le domaine, de partager des idées innovantes et d’explorer de nouvelles voies de collaboration."
+        },
+        "Member": {
+          "HarounMili": {
+            "role": "Président",
+            "text": ""
+          },
+          "NadaAlami": {
+            "role": "VP Développement",
+            "text": ""
+          },
+          "HossamMoustafa": {
+            "role": "VP Commandites",
+            "text": ""
+          },
+          "CastaUng": {
+            "role": "Développeur",
+            "text": ""
+          },
+          "BryanJuniorNgatshou": {
+            "role": "Développeur",
+            "text": ""
+          },
+          "GaetanButault": {
+            "role": "Développeur IA",
+            "text": ""
+          },
+          "KimDesroches": {
+            "role": "Commandites",
+            "text": ""
+          },
+          "AlaaEddinAddas": {
+            "role": "Commandites",
+            "text": ""
+          },
+          "MohamedOmarZedek": {
+            "role": "Commandites",
+            "text": ""
+          },
+          "SouhaylSejjari": {
+            "role": "Commandites",
+            "text": ""
+          },
+          "OdreanneBreton": {
+            "role": "VP Éducation",
+            "text": ""
+          },
+          "LahbabiRyan": {
+            "role": "Éducation",
+            "text": ""
+          },
+          "VictoriaMaeCarriere": {
+            "role": "Designer",
+            "text": ""
+          },
+          "AntoineLeblanc": {
+            "role": "Événements",
+            "text": ""
+          },
+          "ArtourBenevolenski": {
+            "role": "VP Communications",
+            "text": ""
+          }
+        },
+        "DevProject": {
+          "dataCenter": {
+            "title": "Centre de données pour entraînement de modèles avec le STEP",
+            "description": "L'objectif de ce projet est d'offrir des ressources d'entraînements facilement accessible à tous les étudiants de Polytechnique. Nous avons l'ambition de recréer un mini \"Cloud Amazon\" à l'interne pour les étudiants. Au final, cela leur reviendra moins cher d'utiliser notre plateforme que d'aller payer les géants du cloud."
+          }
+        },
+        "ResearchProject": {
+          "exoskeleton": {
+            "title": "Exosquelette contrôlé par électromyographie avec Métis",
+            "description": "L’objectif du projet de Métis est de concevoir et de développer un exosquelette permettant d’assister les patients  atteints de dystrophie musculaire dans leur quotidien. Leur système cherche à être transparent pour l’usager en répliquant le plus fidèlement et naturellement possible les mouvements des membres supérieurs et à s’adapter aux différences entre les patients. À cet effet, les intentions de mouvements du patient sont déterminées par apprentissage machine à partir de signaux électromyographiques captés par des électrodes sèches externes. Notre rôle est de les aider en travaillant de paire avec eux à l'élaboration de leur modèle et délivrer des résultats."
+          },
+          "sleepCycle": {
+            "title": "Analyse intelligente des cycles du sommeil avec Polycortex",
+            "description": "L’objectif du projet de Polycortex est d'être capable de classifier les différents types de sommeil de manière automatique grâce à l'intelligence artificielle. De plus, avec la classification donnée, être capable de détecter les potentiels maladies du sommeil en fonction de la proportion des différents cycles. Notre rôle est de les aider en travaillant de paire avec eux à l'élaboration de leur modèle et délivrer des résultats."
+          }
+        }
+    ,
+  "Collaborator": {
+    "levisTheriault": {
+      "position": "Professeur",
+      "text": "Lévis est un maître d'enseignement à Polytechnique au sein du département génie informatique et génie logiciel. Son expertise de recherche passe de conception de systèmes d'informations, théorie de l'apprentissage et de l'inférence à l'intelligence artificielle."
+    },
+    "semla": {
+        "position": "Groupe de chercheurs",
+        "text": "SEMLA est un groupe de recherche basé au Québec qui rassemble les meilleurs chercheurs en génie logiciel et en apprentissage machine appliqué des universités québécoises et canadiennes."
+      }
+  
+  },
+  "AccueilPartenaires": {
+    "heading": "NOS PARTENAIRES",
+    "description1": "Si vous êtes intéressé à organiser un événement avec nous ou de supporter nos diverses activités, contactez-nous! Commanditer PolyAI, c’est appuyer des étudiants et des futurs professionnels motivés et passionnés par la science des données.",
+    "description2": "C’est l’opportunité idéale pour votre entreprise de se démarquer, de rejoindre un grand nombre de nouveaux talents, de faire valoir vos technologies, recruter et, bien sûr, d’avoir un impact au cœur de la communauté étudiante.",
+    "link": "Devenir un partenaire"
+  },
+  "AccueilQuiSommesNous": {
+    "our": "Notre",
+    "mission": "Mission",
+    "statement": "La branche PolyAI vise à rendre l'intelligence artificielle plus accessible aux étudiants. En effet, il y a un grand enthousiasme et une grande curiosité au sein de la communauté de Polytechnique pour apprendre et explorer ce domaine. Montréal étant le centre de l'intelligence artificielle, il a été estimé qu'un comité sur l'intelligence artificielle devrait être créé. Nous voulons rendre l'intelligence artificielle plus accessible en créant une communauté qui s'entraide, en encourageant et en aidant les étudiants à mettre en œuvre des projets d'IA et en créant des opportunités professionnelles pour les étudiants."
+  },
+  "AddInfo": {
+    "followUs": "Suivez-nous"
+  },
+  "Collaborators": {
+    "ourCollaborators": "Nos Collaborateurs",
+    "becomeACollaborator": "Devenez un collaborateur"
+  },
+  "DownPage": {
+    "joinUs": "Nous Rejoindre"
+  },
+  "Faq": {
+    "element0": {
+      "question": "Qu'est-ce que vous organisez comme événements?",
+      "answer": "On organise de tout, de conférences, ateliers à des compétitions comme notre hackathon CodeML! Pour voir les prochains événements qui arrivent, visiter notre onglet Événements!"
+    },
+    "element1": {
+      "question": "Si j'ai de l'expérience en IA, est-ce que je peux rejoindre PolyAI?",
+      "answer": "Bien sûr! On recherche des personnes ayant de l'expérience pour créer nos tutoriels, créer les défis pour notre hackathon, travailler sur des projets de recherche, donner des formations et plus encore!"
+    },
+    "element2": {
+      "question": "Si je n'ai pas d'expérience en IA, est-ce que je peux quand même rejoindre PolyAI?",
+      "answer": "Oui! Si l'intelligence artificielle t'intéresse et tu veux en savoir plus, tu seras formé à l'interne et tu auras la chance d'appliquer ce que tu as appris dans des projets concrets!"
+    },
+    "element3": {
+      "question": "Si je ne suis pas intéressé par l'IA, mais que je cherche un comité pour m'impliquer, est-ce que je peux quand même rejoindre PolyAI?",
+      "answer": "Absolument! Nous avons besoin de tout type de profils! Que ce soit pour créer des bannières, vidéos, rechercher des commandites, gérer et/ou développer nos plateformes, organiser des événements... rejoins-nous! Il y a de la place pour toi! Si tu es intéressé à rejoindre l'exécutif, nous avons des postes vacants en ce moment aussi!"
+    }
+  },
+  "FormPropos": {
+    "name": "Prénom",
+    "surname": "Nom",
+    "email": "Adresse courriel",
+    "subject": "Sujet",
+    "message": "Message",
+    "missingRequirement": "Veuillez remplir tous les champs",
+    "success": "Votre message a été envoyé avec succès!",
+    "error": "Il y a eu une erreur, veuillez recommencer"
+  },
+  "Mission": {
+    "title": "Notre Mission",
+    "statement": "Nous sommes très motivés à rendre l'intelligence artificielle plus accessible en ...",
+    "communityTitle": "Créant une communauté",
+    "communityText": "Nous aimerions offrir des outils pour aider à l'épanouissement de la communauté d’IA à Polytechnique. Nous voulons encourager les transferts de connaissances entre les novices, les adeptes et les chercheurs dans le domaine. Nous voulons encourager la passion d’apprendre et l'élaboration de nouveaux projets ensemble, en communauté, et que ces projets bénéficient à tous.",
+    "helpStudentsTitle": "Encourageant et aidant les étudiants",
+    "helpStudentsText": "Beaucoup d’étudiants aimeraient lancer leur premier projet, mais ils ne savent pas par où commencer ou même où trouver de l’aide. Nous voulons mettre à leur disposition des ressources matérielles et en ligne pour aider à leur développement tel que des cours, workshops, ainsi que l’accès à des experts et à une communauté solidaire qui peut les conseiller.",
+    "opportunitiesTitle": "Créant des opportunités professionnelles",
+    "opportunitiesText": "L’industrie est toujours en quête de nouveaux talents. Néanmoins, il peut s'avérer difficile pour une entreprise de découvrir des étudiants initiés au domaine de l’IA. Les événements que l’on organise visent à combler ce manque d’interaction."
+  },
+  "Presentation": {
+    "about": "À propos"
+  },
+  "Team": {
+    "ourTeam": "Notre équipe",
+    "joinUs": "Rejoignez notre équipe!"
+  },
+  "EventsCalendar": {
+    "today": "Aujourd'hui",
+    "signup": "S'inscrire",
+    "facebook": "Voir sur Facebook"
+  },
+  "EventsPage": {
+    "heroHeading": "Événements",
+    "heroDescription": "Conférence Jeremy Pinto 2019",
+    "calendarHeading": "Calendrier de la session",
+    "DateTimeFormat":{
+        "lg":"fr"
+    },
+    "date1":"8 au 9 Juin 2024",
+    "date2":"5 au 6 Octobre 2024"
 
-    "Member.HarounMili.role": "Président",
-    "Member.HarounMili.text": "",
+  },
+  "Event": {
+    "codeml": {
+      "title": "CodeML",
+      "location": "Présentiel",
+      "description1": "CodeML est un hackathon unique en son genre. Étendu sur 48 heures, il consiste en une série de défis sur l’apprentissage machine de difficulté croissante. Cet événement est l’occasion parfaite pour les participants de se familiariser avec différents aspects des méthodes d’apprentissage machine!",
+      "description2": "Pour les nouveaux du domaine, cette compétition vous permettra d'en apprendre beaucoup! Pour les vétérans, nous vous avons aussi concocté des défis costaud pour vous amuser! Plusieurs prix à gagner!"
+    },
+    "learnml": {
+      "title": "LearnML",
+      "location": "Présentiel",
+      "description1": "LearnML est un learnathon de 12 à 24 heures dédié à l'apprentissage automatique, conçu pour les personnes qui souhaitent découvrir ou approfondir leurs connaissances dans ce domaine. Dans un environnement collaboratif, vous aborderez les bases et participerez à des exercices pratiques adaptés à votre niveau. Ce cours certifié est encadré par des professeurs réputés, qui vous assurent une formation de qualité.",
+      "description2": "En rejoignant LearnML, vous bénéficierez d'une expérience d'apprentissage unique et enrichissante qui vous permettra d'acquérir les compétences nécessaires pour relever les défis de l'apprentissage automatique. Ce cours offre également une excellente occasion pour les participants de se connecter avec des personnes partageant les mêmes idées et d'étendre leur réseau professionnel dans le domaine de l'apprentissage automatique."
+    },
+    "aIWeek": {
+      "title": "Semaine de l'IA",
+      "location": "Zoom",
+      "description1": "La semaine de l’IA est un nouvel événement ayant l’objectif de promouvoir le domaine de l’intelligence artificielle au sein du campus de l’Université de Montréal! Nous vous réservons un événement différent par jour en plus d’un défi Kaggle créé par les membres pour vous amuser pendant la semaine et créer votre propre modèle! Les meilleurs auront la chance de gagner des prix! Que ce soit pour trouver un stage ou un emploi, en apprendre plus sur l’intelligence ou apprendre ce qui se passe en recherche, nous avons quelque chose pour vous!",
+      "description2": "Conférence sur l'intelligence artificielle, Conférence sur l'intelligence artificielle, Conférence sur l'intelligence artificielle, Conférence sur l'intelligence artificielle"
+    },
+    "introKaggle": {
+      "title": "Tutoriel Kaggle - Défi de machine learning sur Titanic",
+      "location": "Zoom",
+      "description1": "Voulez-vous apprendre comment utiliser la plateforme Kaggle pour effectuer une compétition en vue de notre défi Kaggle de la semaine? Nous vous avons préparé ce tutoriel guidé de machine learning pour vous accompagner à comprendre le fonctionnement de la plateforme tout en résolvant un défi de machine learning concernant le Titanic!",
+      "description2": "Tutoriel sur comment utiliser Kaggle sur un défi de machine learning concernant le film Titanic."
+    },
+    "introNeuralNetwork": {
+      "title": "Introduction aux réseaux de neurones",
+      "location": "Zoom",
+      "description1": "Aviez-vous toujours voulu savoir qu’est-ce qu’un réseau neuronal et comment cela fonctionne? Inquiétez-vous pas, ce webinar, présenté par Mounir Boukadoum, professeur en intelligence artificielle et directeur du RESMIQ, expliquera de manière intuitive quelle est le mécanisme derrière!",
+      "description2": "Présentation sur le fonctionnement des réseaux neuronaux."
+    },
+    "internshipFair": {
+      "title": "Foire aux stages et emplois IVADO en intelligence numérique",
+      "location": "Virtuellement",
+      "description1": "Êtes-vous à la recherche d’un stage dans le domaine de la science des données ou d’un emploi, cet événement est fait pour vous! Venez réseauter avec plus de 20 compagnies",
+      "description2": "Foire aux stages IVADO"
+    },
+    "ivadoConference": {
+      "title": "Grande conférence d'ouverture de Octobre Numérique IVADO",
+      "location": "Zoom",
+      "description1": "La semaine de l’IA est fier de vous présenter cette conférence, dont l’un des conférenciers sera Yoshua Bengio, qui marquera aussi le début d’Octobre Numérique! Ceci s’agit d’une belle initiative d’Ivado où, chaque jeudi, il y aura une présentation sur des projets étudiants de la communauté Ivado.",
+      "description2": "Foire aux stages IVADO"
+    },
+    "ivadoNetworking": {
+      "title": "Événement de réseautage - Grande conférence d'ouverture de Octobre Numérique IVADO",
+      "location": "Zoom",
+      "description1": "Après la conférence, nous invitons les participants à un événement de réseautage sous le format de \"speed dating\".",
+      "description2": "Foire aux stages IVADO"
+    },
+    "researchDay": {
+      "title": "Journée des chercheurs - Découvre ce qui se passe en recherche!",
+      "location": "Zoom",
+      "description1": "Êtes-vous curieux de savoir ce qui se passe en recherche dans le domaine de l’intelligence artificielle et, aussi, ce qui se passe à Polytechnique? Nous vous avons cherché 6 chercheurs provenant de plusieurs universités pour vous exposer ce qui se passe en ce moment! Il y aura présentation de projets dans le domaine de la vision par ordinateur jusqu'au traitement du langage naturel!",
+      "description2": "Foire aux stages IVADO"
+    },
+    "dataScienceInterview": {
+      "title": "Comment réussir une entrevue pour le rôle de Data Scientist",
+      "location": "Zoom",
+      "description1": "Est-ce que vous êtes intéressé à travailler dans le domaine de l'intelligence artificielle, mais vous vous interrogez sur le format de l'entrevue? Sinon, est-ce que vous êtes en période de recherche d'emploi et vous êtes inquiets par rapport à ce que peut ressembler votre entrevue? N'allez-pas plus loin! Vin Vashishta, une des meilleurs voix sur LinkedIn dans le domaine de l'IA, travaillant dans le domaine depuis plus de 9 ans et donnant des entrevues régulièrement, offrira des conseils pour bien vous préparer et offrira une pratique d'entrevue en live!",
+      "description2": "Présentation sur l'intelligence artificielle, Présentation sur l'intelligence artificielle, Présentation sur l'intelligence artificielle, Présentation sur l'intelligence artificielle"
+    },
+    "recruitment": {
+      "title": "Séance de recrutement",
+      "location": "Zoom",
+      "description1": "Venez nous rencontrer et en apprendre plus sur notre organisation! Si vous êtes intéressé à vous impliquer, cette séance vous permettra de connaître tous les volets et de savoir comment tu peux t'impliquer! On recherche des personnes de tous les génies!",
+      "description2": "Contrary to popular belief, Lorem Ipsum is not simply random text. It has roots in a piece of classical Latin literature from 45 BC, making it over 2000 years old. Richard McClintock, a Latin professor at Hampden-Sydney College in Virginia."
+    }
+  },
+  "EventsFeatured": {
+    "seeCodeML": "Voir le site web"
+  },
 
-    "Member.NadaAlami.role": "VP Développement",
-    "Member.NadaAlami.text": "",
+  "Month": {
+    "june": "Juin",
+    "september": "Septembre",
+    "october": "Octobre",
+    "november": "Novembre",
+    "december": "Décembre"
+  },
+  "FooterComponent": {
+    "newsletter": "Abonne-toi à notre infolettre"
+  },
+  "NavbarComponent": {
+    "home": "Accueil",
+    "events": "Évènements",
+    "projects": "Projets",
+    "diversity": "Diversité et Inclusion",
+    "about": "À propos",
+    "joinUs": "Rejoindre PolyAI",
+    "newsletter": "Abonne-toi à notre infolettre"
+  },
+  "ProjectCard": {
+    "supervisors": "Superviseurs",
+    "members": "Membres"
+  },
+  "ProjectPage": {
+    "ourProjects": "nos projets",
+    "researchProjects": "Projets de recherche",
+    "joinAsMentor": "Aimez-vous ce qu'on fait et aimeriez nous rejoindre comme mentor (quelqu'un ayant déjà l'expérience théorique et pratique en IA) ou en tant que membre (étudiant en apprentissage), rejoignez-nous!",
+    "devProjects": "Projets de développement",
+    "joinUs": "Êtes-vous intéressez à travailler sur ce projet? rejoignez-nous!",
+    "joinUs1": "Rejoindre notre équipe"
+  },
+  "Example": {
+    "ourTeam": "Notre Équipe"
+  },
+  "AccueilEvenements": {
+    "seeEvents": "Voir Nos Événements!"
+  },
+  "seeMore": "voir",
 
-    "Member.HossamMoustafa.role": "VP Commandites",
-    "Member.HossamMoustafa.text": "",
-
-    "Member.CastaUng.role": "Développeur",
-    "Member.CastaUng.text": "",
-
-    "Member.BryanJuniorNgatshou.role": "Développeur",
-    "Member.BryanJuniorNgatshou.text": "",
-
-    "Member.GaetanButault.role": "Développeur IA",
-    "Member.GaetanButault.text": "",
-
-    "Member.KimDesroches.role": "Commandites",
-    "Member.KimDesroches.text": "",
-    
-    "Member.AlaaEddinAddas.role": "Commandites",
-    "Member.AlaaEddinAddas.text": "",
-    
-    "Member.MohamedOmarZedek.role": "Commandites",
-    "Member.MohamedOmarZedek.text": "",
-    
-    "Member.SouhaylSejjari.role": "Commandites",
-    "Member.SouhaylSejjari.text": "",
-
-    "Member.OdreanneBreton.role": "VP Éducation",
-    "Member.OdreanneBreton.text": "",
-
-    "Member.LahbabiRyan.role": "Éducation",
-    "Member.LahbabiRyan.text": "",
-
-    "Member.VictoriaMaeCarriere.role": "Designer",
-    "Member.VictoriaMaeCarriere.text": "",
-
-    "Member.AntoineLeblanc.role": "Événements",
-    "Member.AntoineLeblanc.text": "",
-
-    "Member.ArtourBenevolenski.role": "VP Communications",
-    "Member.ArtourBenevolenski.text": "",
-
-    "DevProject.dataCenter.title": "Centre de données pour entraînement de modèles avec le STEP",
-    "DevProject.dataCenter.description": "L'objectif de ce projet est d'offrir des ressources d'entraînements facilement accessible à tous les étudiants de Polytechnique. Nous avons l'ambition de recréer un mini \"Cloud Amazon\" à l'interne pour les étudiants. Au final, cela leur reviendra moins cher d'utiliser notre plateforme que d'aller payer les géants du cloud.",
-
-    "ResearchProject.exoskeleton.title": "Exosquelette contrôlé par électromyographie avec Métis",
-    "ResearchProject.exoskeleton.description": "L’objectif du projet de Métis est de concevoir et de développer un exosquelette permettant d’assister les patients  atteints de dystrophie musculaire dans leur quotidien. Leur système cherche à être transparent pour l’usager en répliquant le plus fidèlement et naturellement possible les mouvements des membres supérieurs et à s’adapter aux différences entre les patients. À cet effet, les intentions de mouvements du patient sont déterminées par apprentissage machine à partir de signaux électromyographiques captés par des électrodes sèches externes. Notre rôle est de les aider en travaillant de paire avec eux à l'élaboration de leur modèle et délivrer des résultats.",
-    "ResearchProject.sleepCycle.title": "Analyse intelligente des cycles du sommeil avec Polycortex",
-    "ResearchProject.sleepCycle.description": "L’objectif du projet de Polycortex est d'être capable de classifier les différents types de sommeil de manière automatique grâce à l'intelligence artificielle. De plus, avec la classification donnée, être capable de détecter les potentiels maladies du sommeil en fonction de la proportion des différents cycles. Notre rôle est de les aider en travaillant de paire avec eux à l'élaboration de leur modèle et délivrer des résultats.",
-
-    "Collaborator.levisTheriault.position": "Professeur",
-    "Collaborator.levisTheriault.text": "Lévis est un maître d'enseignement à Polytechnique au sein du département génie informatique et génie logiciel. Son expertise de recherche passe de conception de systèmes d'informations, théorie de l'apprentissage et de l'inférence à l'intelligence artificielle.",
-    "AccueilPartenaires.heading": "NOS PARTENAIRES",
-    "AccueilPartenaires.description1": "Si vous êtes interessé à organiser un événement avec nous ou de supporter nos divers activités, contactez-nous! Commanditer PolyAI, c’est appuyer des étudiants et des futurs professionnels motivés et passionnés par la science des données.",
-    "AccueilPartenaires.description2": "C’est l’opportunité idéale pour votre entreprise de se démarquer, de rejoindre un grand nombre de nouveaux talents, de faire valoir vos technologies, recruter et, bien sûr, d’avoir un impact au coeur de la communauté étudiante.",
-    "AccueilPartenaires.link": "Devenir un partenaire",
-    "AccueilQuiSommesNous.our": "Notre",
-    "AccueilQuiSommesNous.mission": "Mission",
-    "AccueilQuiSommesNous.statement": "La branche PolyAI vise à rendre l'intelligence artificielle plus accessible aux étudiants. En effet, il y a un grand enthousiasme et une grande curiosité au sein de la communauté de Polytechnique pour apprendre et explorer ce domaine. Montréal étant le centre de l'intelligence artificielle, il a été estimé qu'un comité sur l'intelligence artificielle devrait être créé. Nous voulons rendre l'intelligence artificielle plus accessible en créant une communauté qui s'entraide, en encourageant et en aidant les étudiants à mettre en œuvre des projets d'IA et en créant des opportunités professionnelles pour les étudiants.",
-    "AddInfo.followUs": "Suivez-nous",
-    "Collaborators.ourCollaborators": "Nos Collaborateurs",
-    "Collaborators.becomeACollaborator": "Devenez un collaborateur",
-    "DownPage.joinUs": "Nous Rejoindre",
-
-    "Faq.element0.question": "Qu'est-ce que vous organisez comme événements?",
-    "Faq.element0.answer": "On organise de tout, de conférences, ateliers à des compétitions comme notre hackathon CodeML! Pour voir les prochains événements qui arrivent, visiter notre onglet Événements!",
-
-    "Faq.element1.question": "Si j'ai de l'expérience en IA, est-ce que je peux rejoindre PolyAI?",
-    "Faq.element1.answer": "Biensur! On recherche des personnes ayant de l'expérience pour créer nos tutoriels, créer les défis pour notre hackathon, travailler sur des projets de recherche, donner des formations et plus encore!",
-
-    "Faq.element2.question": "Si je n'ai pas d'expérience en IA, est-ce que je peux quand même rejoindre PolyAI?",
-    "Faq.element2.answer": "Oui! si l'intelligence artificielle t'intéresse et tu veux en savoir plus, tu seras formé à l'interne et tu auras la chance d'appliquer ce que tu as appris dans des projets concrets!",
-
-    "Faq.element3.question": "Si je ne suis pas interessé par l'IA, mais que je cherches un comité pour m'impliquer, est-ce que je peux quand même rejoindre PolyAI?",
-    "Faq.element3.answer": "Absolument! nous avons besoin de tout type de profils! Que se soit pour créer des bannières, vidéos, rechercher des commandites, gérer et/ou développer nos plateformes, organiser des événements... rejoins-nous! Il y a de la place pour toi! Si tu es interessé à rejoindre l'exécutif, nous avons des postes vacants en ce moment aussi!",
-    "FormPropos.name": "Prénom",
-    "FormPropos.surname": "Nom",
-    "FormPropos.email": "Adresse courriel",
-    "FormPropos.subject": "Sujet",
-    "FormPropos.message": "Message",
-    "FormPropos.missingRequirement": "Veuillez remplir tous les champs",
-    "FormPropos.success": "Votre message a été envoyé avec succes!",
-    "FormPropos.error": "Il y a eu une erreur, veuillez recommencer",
-    "Mission.title": "Notre Mission",
-    "Mission.statement": "Nous sommes très motivés à rendre l'intelligence artificielle plus accessible en ...",
-    "Mission.communityTitle": "Créant une communauté",
-    "Mission.communityText": "Nous aimerions offrir des outils pour aider à l'épanouissement de la communauté d’IA à Polytechnique. Nous voulons encourager les transferts de connaissances entre les novices, les adeptes et les chercheurs dans le domaine. Nous voulons encourager la passion d’apprendre et l'élaboration de nouveaux projets ensemble, en communauté, et que ces projets bénéficient à tous.",
-    "Mission.helpStudentsTitle": "Encourageant et aidant les étudiants",
-    "Mission.helpStudentsText": "Beaucoup d’étudiants aimeraient lancer leur premier projet, mais ils ne savent pas par où commencer ou même où trouver de l’aide. Nous voulons mettre à leur disposition des ressources matérielles et en ligne pour aider à leur développement tel que des cours, workshops, ainsi que l’accès à des experts et à une communauté solidaire qui peut les conseiller.",
-    "Mission.opportunitiesTitle": "Créant des opportunités professionnelles",
-    "Mission.opportunitiesText": "L’industrie est toujours en quête de nouveaux talents. Néanmoins, il peut s'avérer difficile pour une entreprise de decouvrir des étudiants initiés au domaine de l’IA. Les événements que l’on organise visent à combler ce manque d’interaction.",
-    "Presentation.about": "À propos",
-    "Team.ourTeam": "Notre équipe",
-    "Team.joinUs": "Rejoignez notre équipe!",
-    "EventsCalendar.today": "Ajourd'hui",
-    "EventsCalendar.signup": "S'inscrire",
-    "EventsCalendar.facebook": "Voir sur Facebook",
-    "EventsPage.heroHeading": "Événements",
-    "EventsPage.heroDescription": "Conférence Jeremy Pinto 2019",
-    "EventsPage.date1": "8 au 9 juin 2024",
-    "EventsPage.date2": "5 au 6 octobre 2024",
-    "EventsPage.calendarHeading": "Calendrier de la session",
-
-    "Event.codeml.title": "CodeML",
-    "Event.codeml.location": "Présentiel",
-    "Event.codeml.description1": "CodeML est un hackathon unique en son genre. Étendu sur 48 heures, il consiste en une série de défis sur l’apprentissage machine de difficulté croissante. Cet événement est l’occasion parfaite pour les participants de se familiariser avec différents aspects des méthodes d’apprentissage machine!",
-    "Event.codeml.description2": "Pour les nouveaux du domaine, cette compétition vous permettra d'en apprendre beaucoup! Pour les vétérans, nous vous avons aussi concocté des défis costaud pour vous amuser! Plusieurs prix à gagner!",
-    
-    "Event.learnml.title": "LearnML",
-    "Event.learnml.location": "Présentiel",
-    "Event.learnml.description1": "LearnML est un learnathon de 12 à 24 heures dédié à l'apprentissage automatique, conçu pour les personnes qui souhaitent découvrir ou approfondir leurs connaissances dans ce domaine. Dans un environnement collaboratif, vous aborderez les bases et participerez à des exercices pratiques adaptés à votre niveau. Ce cours certifié est encadré par des professeurs réputés, qui vous assurent une formation de qualité.",
-    "Event.learnml.description2": "En rejoignant LearnML, vous bénéficierez d'une expérience d'apprentissage unique et enrichissante qui vous permettra d'acquérir les compétences nécessaires pour relever les défis de l'apprentissage automatique. Ce cours offre également une excellente occasion pour les participants de se connecter avec des personnes partageant les mêmes idées et d'étendre leur réseau professionnel dans le domaine de l'apprentissage automatique.",
-    
-    "Event.aIWeek.title": "Semaine de l'IA",
-    "Event.aIWeek.location": "Zoom",
-    "Event.aIWeek.description1": "La semaine de l’IA est un nouvel événement ayant l’objectif de promouvoir le domaine de l’intelligence artificielle au sein du campus de l’Université de Montréal! Nous vous réservons un événement différent par jour en plus d’un défi kaggle créé par les membres pour vous amuser pendant la semaine et créer votre propre modèle! Les meilleurs auront la chance de gagner des prix! Que se soit pour trouver un stage ou un emploi, en apprendre plus sur l’intelligence ou apprendre ce qui se passe en recherche, nous avons quelque chose pour vous!",
-    "Event.aIWeek.description2": "Conférence sur l'intelligence artificielle, Conférence sur l'intelligence artificielle, Conférence sur l'intelligence artificielle, Conférence sur l'intelligence artificielle",
-
-    "Event.introKaggle.title": "Tutoriel Kaggle - Défi de machine learning sur Titatic",
-    "Event.introKaggle.location": "Zoom",
-    "Event.introKaggle.description1": "Voulez-vous apprendre comment utiliser la plateforme Kaggle pour effectuer une compétition en vue de notre défi Kaggle de la semaine? Nous vous avons préparé ce tutoriel guidé de machine learning pour vous accompagner à comprendre le fonctionnement de la plateforme tout en résolvant un défi de machine learning concernant le Titanic!",
-    "Event.introKaggle.description2": "Tutoriel sur comment utiliser Kaggle sur un défi de machine learning concernant le film Titanic.",
-
-    "Event.introNeuralNetwork.title": "Introduction aux réseaux de neurones",
-    "Event.introNeuralNetwork.location": "Zoom",
-    "Event.introNeuralNetwork.description1": "Aviez-vous toujours voulu savoir qu’est-ce qu’un réseau neuronal et comment cela fonctionne? Inquiétez-vous pas, ce webinar, présenté par Mounir Boukadoum, professeur en intelligence artificielle et directeur du RESMIQ, expliquera de manière intuitive quelle est le mécanisme derrière!",
-    "Event.introNeuralNetwork.description2": "Présentation sur le fonctionnement des réseaux neuronaux.",
-
-    "Event.internshipFair.title": "Foire aux stages et emplois IVADO en intelligence numérique",
-    "Event.internshipFair.location": "Virtuellement",
-    "Event.internshipFair.description1": "Êtes-vous à la recherche d’un stage dans le domaine de la science des données ou d’un emploi, cet événement est fait pour vous! Venez réseauter avec plus de 20 compagnies",
-    "Event.internshipFair.description2": "Foire aux stages IVADO",
-
-    "Event.ivadoConference.title": "Grande conférence d'ouverture de Octobre Numérique IVADO",
-    "Event.ivadoConference.location": "Zoom",
-    "Event.ivadoConference.description1": "La semaine de l’IA est fier de vous présenter cette conférence, dont l’un des conférenciers sera Yoshua Bengio, qui marquera aussi le début d’Octobre Numérique! Ceci s’agit d’une belle initiative d’Ivado où, chaque jeudi, il y aura une présentation sur des projets étudiants de la communauté Ivado.",
-
-    "Event.ivadoConference.description2": "Foire aux stages IVADO",
-    "Event.ivadoNetworking.title": "Événement de réseautage - Grande conférence d'ouverture de Octobre Numérique IVADO",
-    "Event.ivadoNetworking.location": "Zoom",
-    "Event.ivadoNetworking.description1": "Après la conférence, nous invitons les participants à un événement de réseautage sous le format de \"speed dating\".",
-    "Event.ivadoNetworking.description2": "Foire aux stages IVADO",
-
-    "Event.researchDay.title": "Journée des chercheurs - Découvre ce qui se passe en recherche!",
-    "Event.researchDay.location": "Zoom",
-    "Event.researchDay.description1": "Êtes-vous curieux de savoir ce qui se passe en recherche dans le domaine de l’intelligence artificielle et, aussi, ce qui se passe à Polytechnique? Nous vous avons cherché 6 chercheurs provenant de plusieurs universités pour vous exposer ce qui se passe en ce moment! Il y aura présentation de projets dans le domaine de la vision par ordinateur jusqu'au traitement du langage naturel!",
-    "Event.researchDay.description2": "Foire aux stages IVADO",
-
-    "Event.dataScienceInterview.title": "Comment réussir une entrevue pour le rôle de Data Scientist",
-    "Event.dataScienceInterview.location": "Zoom",
-    "Event.dataScienceInterview.description1": "Est-ce que vous êtes interessé à travailler dans le domaine de l'intelligence artificielle, mais vous vous interrogez sur le format de l'entrevue? Sinon, est-ce que vous êtes en période de recherche d'emploi et vous êtes inquiets par rapport à ce que peut ressembler votre entrevue? N'allez-pas plus loin! Vin Vashishta, une des meilleurs voix sur LinkedIn dans le domaine de l'IA, travaillant dans le domaine depuis plus de 9 ans et donnant des entrevues régulièrement, offrira des conseils pour bien vous préparer et offrira une pratique d'entrevue en live!",
-    "Event.dataScienceInterview.description2": "Présentation sur l'intelligence artificielle, Présentation sur l'intelligence artificielle, Présentation sur l'intelligence artificielle, Présentation sur l'intelligence artificielle",
-    "Event.recruitment.title": "Séance de recrutement",
-    "Event.recruitment.location": "Zoom",
-    "Event.recruitment.description1": "Venez nous rencontrer et en apprendre plus sur notre organisation! Si vous êtes interessé à vous impliquer, cette séance vous permettra de connaître tous les volets et de savoir comment tu peux t'impliquer! On recherche des personnes de tous les génies!",
-    "Event.recruitment.description2": "Contrary to popular belief, Lorem Ipsum is not simply random text. It has roots in a piece of classical Latin literature from 45 BC, making it over 2000 years old. Richard McClintock, a Latin professor at Hampden-Sydney College in Virginia.",
-    "EventsFeatured.seeCodeML": "Voir le site web",
-    "Events.DateTimeFormat.lg":"fr",
-    "Month.june":"Juin",
-    "Month.september": "Septembre",
-    "Month.october": "Octobre",
-    "Month.november": "Novembre",
-    "Month.december": "Décembre",
-    "FooterComponent.newsletter": "Abonne-toi à notre infolettre",
-    "NavbarComponent.home": "Accueil",
-    "NavbarComponent.events": "Évènements",
-    "NavbarComponent.projects": "Projets",
-    "NavbarComponent.about": "À propos",
-    "NavbarComponent.joinUs": "Rejoindre PolyAI",
-    "NavbarComponent.newsletter": "Abonne-toi à notre infolettre",
-    "ProjectCard.supervisors": "Superviseurs",
-    "ProjectCard.members": "Membres",
-    "ProjectPage.ourProjects": "nos projets",
-    "ProjectPage.researchProjects": "Projets de recherche",
-    "ProjectPage.joinAsMentor": "Aimez-vous ce qu'on fait et aimeriez nous rejoindre comme mentor (quelqu'un ayant déjà l'expérience théorique et pratique en IA) ou en tant que membre (étudiant en apprentissage), rejoignez-nous!",
-    "ProjectPage.devProjects": "Projets de développement",
-    "ProjectPage.joinUs": "Êtes-vous intéressez à travailler sur ce projet? rejoignez-nous!",
-    "ProjectPage.joinUs1": "Rejoindre notre équipe",
-    "Example.ourTeam": "Notre Équipe",
-    "AccueilEvenements.seeEvents": "Voir Nos Événements!",
-    "seeMore":"voir"
+    "DiversityPage": {
+        "welcome": {
+            "heading": "Bienvenue sur la page de la diversité et de l'inclusion de PolyAI",
+            "content": "Chez PolyAI, nous croyons que la diversité et l'inclusion ne sont pas simplement des mots à la mode, mais des piliers fondamentaux de notre communauté et de notre mission. Nous nous engageons à favoriser un environnement où chaque voix est entendue, valorisée et respectée. Notre dévouement envers la diversité et l'inclusion n'est pas seulement un impératif moral mais aussi un avantage stratégique, car il enrichit nos perspectives, stimule l'innovation et nous permet de relever des défis complexes avec créativité et empathie."
+        },
+        "commitment": {
+            "heading": "Notre engagement envers la diversité",
+            "content": "PolyAI célèbre la diversité sous toutes ses formes, y compris mais sans s'y limiter, la race, l'ethnicité, l'identité de genre, l'orientation sexuelle, le milieu socio-économique, l'âge, la religion, le handicap et la nationalité. Nous reconnaissons que chaque individu apporte des expériences, des talents et des perspectives uniques à notre communauté, et nous nous engageons à créer un environnement inclusif où chacun se sent accueilli et habilité à s'épanouir."
+        },
+        "culture": {
+            "heading": "Création d'une culture inclusive",
+            "education": {
+                "heading": "Éducation et sensibilisation",
+                "content": "Nous fournissons une éducation et une formation continues pour sensibiliser aux biais inconscients, aux micro-agressions et à d'autres obstacles à l'inclusion. En augmentant la compréhension et l'empathie, nous pouvons créer un environnement plus inclusif pour tous."
+            },
+            "resources": {
+                "heading": "Ressources accessibles",
+                "content": "Nous nous efforçons de garantir que nos ressources, événements et installations sont accessibles à tous les membres de notre communauté, y compris les personnes handicapées. Nous accueillons les commentaires et les suggestions pour améliorer l'accessibilité."
+            },
+            "engagement": {
+                "heading": "Engagement communautaire",
+                "content": "Nous encourageons la participation active et l'engagement de tous les membres de notre communauté, quel que soit leur parcours ou leur identité. Grâce au dialogue ouvert et à la collaboration, nous pouvons exploiter pleinement le potentiel de nos perspectives diverses."
+            }
+        },
+        "action": {
+            "heading": "Passer à l'action",
+            "content": "PolyAI s'engage à prendre des mesures concrètes pour promouvoir la diversité et l'inclusion au sein de notre communauté et au-delà. Cela comprend :",
+            "recruitment": {
+                "heading": "Recrutement et fidélisation",
+                "content": "Nous recrutons activement et fidélisons une main-d'œuvre, un corps étudiant et une équipe de direction diversifiés. Nous reconnaissons l'importance de la représentation à tous les niveaux de notre organisation et nous nous engageons à favoriser un pipeline de talents inclusif."
+            },
+            "partnerships": {
+                "heading": "Partenariats et collaborations",
+                "content": "Nous collaborons avec des organisations et des partenaires externes pour faire avancer la diversité et l'inclusion dans la communauté technologique plus large. En travaillant ensemble, nous pouvons amplifier notre impact et apporter des changements significatifs."
+            },
+            "improvement": {
+                "heading": "Amélioration continue",
+                "content": "Nous évaluons régulièrement nos politiques, pratiques et programmes pour identifier les domaines à améliorer et à innover. Nous accueillons les commentaires de nos membres de la communauté et nous nous engageons à faire évoluer notre approche de la diversité et de l'inclusion au fil du temps."
+            }
+        },
+        "join": {
+            "heading": "Rejoignez-nous",
+            "content": "Nous vous invitons à vous joindre à nous dans notre engagement en faveur de la diversité et de l'inclusion chez PolyAI. Que vous soyez étudiant, membre du corps professoral, membre du personnel ou partenaire externe, votre perspective et vos contributions uniques sont inestimables pour notre communauté. Ensemble, nous pouvons créer un avenir plus inclusif et équitable pour tous."
+        }
+    }
 }
