@@ -38,7 +38,7 @@ const ListItem = styled.li`
   margin-bottom: 10px;
 `;
 
-function DiversityAndInclusionPage() {
+const DiversityAndInclusionPage = () => {
   const { t } = useTranslation(); // Hook to access translations
 
   return (
@@ -94,6 +94,6 @@ function DiversityAndInclusionPage() {
       </Section>
     </Container>
   );
-}
+};
 
 export default DiversityAndInclusionPage;

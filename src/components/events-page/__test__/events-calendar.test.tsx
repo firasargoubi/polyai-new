@@ -2,6 +2,8 @@ import '@testing-library/jest-dom/extend-expect';
 import { render } from '@testing-library/react';
 import 'intersection-observer';
 import React from 'react';
+import { initReactI18next } from 'react-i18next';
+import i18n from '../../../i18n';
 import EventsCalendar from '../components/events-calendar';
 import eventsData, {
     Event,
@@ -9,8 +11,6 @@ import eventsData, {
     generator,
     MonthBlock,
 } from '../resources/events-data';
-import { initReactI18next } from 'react-i18next';
-import i18n from '../../../i18n';
 
 describe('EventsCalendar', () => {
     beforeEach(() => {
@@ -43,7 +43,7 @@ describe('EventsCalendar', () => {
                 calendarHeading="testing heading"
                 color="testing color"
                 events={testingEvents}
-            />
+            />,
         );
         expect(getByTestId('heading')).toHaveTextContent('testing heading');
     });
