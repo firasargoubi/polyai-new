@@ -276,7 +276,34 @@
     "diversity": "Diversité et Inclusion",
     "about": "À propos",
     "joinUs": "Rejoindre PolyAI",
-    "newsletter": "Abonne-toi à notre infolettre"
+    "newsletter": "Abonne-toi à notre infolettre",
+    "calendar": "Calendrier"
+  },
+  "CalendarPage": {
+    "seasonHeading": "Calendrier - Automne 2025",
+    "learnml": {
+      "date": "13/09 - 14/09",
+      "title": "LearnML",
+      "description": "LearnML est un learnathon de 12 à 24 heures dédié à l'apprentissage automatique, conçu pour les personnes qui souhaitent découvrir ou approfondir leurs connaissances dans ce domaine. En rejoignant LearnML, vous bénéficierez d'une expérience d'apprentissage unique et enrichissante qui vous permettra d'acquérir les compétences nécessaires pour relever les défis de l'apprentissage automatique."
+    },
+    "preCodeML": {
+      "dateRange": "Semaines du 15/09 au 06/10",
+      "title": "Ateliers pré-CodeML",
+      "subheading": "1 atelier par semaine (Total de 4 ateliers)",
+      "body": "Préparez-vous au CodeML avec nos ateliers hebdomadaires !"
+    },
+    "codeml": {
+      "date": "11/10 - 12/10",
+      "title": "CodeML",
+      "description": "CodeML est un hackathon unique en son genre. Étendu sur 48 heures, il consiste en une série de défis sur l'apprentissage machine de difficulté croissante. Pour les nouveaux du domaine, cette compétition vous permettra d'en apprendre beaucoup ! Pour les vétérans, nous vous avons aussi concocté des défis costauds pour vous amuser ! Plusieurs prix à gagner !"
+    },
+    "mlFoundations": {
+      "dateRange": "Semaines du 20/10 au 22/12",
+      "title": "Ateliers ML Foundations",
+      "subheading": "1 atelier par semaine (Total de 10 ateliers)",
+      "body": "Consolidez vos connaissances en IA, rencontrez des personnes partageant vos idées et étendez votre réseau dans le domaine de l'apprentissage automatique !"
+    },
+    "footnote": "* Tous les événements ont lieu à Polytechnique Montréal"
   },
   "ProjectCard": {
     "supervisors": "Superviseurs",
@@ -343,4 +370,23 @@
             "content": "Nous vous invitons à vous joindre à nous dans notre engagement en faveur de la diversité et de l'inclusion chez PolyAI. Que vous soyez étudiant, membre du corps professoral, membre du personnel ou partenaire externe, votre perspective et vos contributions uniques sont inestimables pour notre communauté. Ensemble, nous pouvons créer un avenir plus inclusif et équitable pour tous."
         }
     }
+  ,"ProjectCard": {
+    "supervisors": "Superviseurs",
+    "members": "Membres"
+  },
+  "ProjectPage": {
+    "ourProjects": "nos projets",
+    "researchProjects": "Projets de recherche",
+    "joinAsMentor": "Aimez-vous ce qu'on fait et aimeriez nous rejoindre comme mentor (quelqu'un ayant déjà l'expérience théorique et pratique en IA) ou en tant que membre (étudiant en apprentissage), rejoignez-nous!",
+    "devProjects": "Projets de développement",
+    "joinUs": "Êtes-vous intéressez à travailler sur ce projet? rejoignez-nous!",
+    "joinUs1": "Rejoindre notre équipe"
+  },
+  "Example": {
+    "ourTeam": "Notre Équipe"
+  },
+  "AccueilEvenements": {
+    "seeEvents": "Voir Nos Événements!"
+  },
+  "seeMore": "voir"
 }
