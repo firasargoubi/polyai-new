@@ -27,11 +27,11 @@ const EventsPage: FunctionComponent = () => {
                 date={t('EventsPage.date2')}
                 featuredEvent={eventsData[1]}
             />
-            <EventsCalendar
+           {/* <EventsCalendar
                 calendarHeading={t('EventsPage.calendarHeading')}
                 color="#ef4852"
                 events= {calendarEvents()}
-            />
+            /> */}
         </motion.div>
     );
 };

@@ -189,7 +189,7 @@
         "codeml": {
           "title": "CodeML",
           "location": "On site",
-          "description1": "CodeML is a hackathon that is unique within its category. Lasting 48 hours, the event will consist of a series of machine learning challenges with varying levels of difficulty. It's the perfect occasion for participants to familiarise themselves with different aspects of machine learning.",
+          "description1": "CodeML is a hackathon that is unique within its category. Lasting 48 hours, the event will consist of a series of machine learning challenges with varying levels of difficulty. It's the perfect occasion for participants to familiarize themselves with different aspects of machine learning.",
           "description2": "For beginners in the field, this competition will allow you to learn a lot. For people with more experience, we've developed some bigger challenges to make sure you have fun the entire weekend. Lots of prizes to be won!"
         },
         "learnml": {
@@ -279,7 +279,34 @@
           "about": "About",
           "diversity": "Diversity and Inclusion",
           "joinUs": "Join PolyAI",
-          "newsletter": "Subscribe to our newsletter!"
+          "newsletter": "Subscribe to our newsletter!",
+          "calendar": "Calendar"
+        },
+        "CalendarPage": {
+          "seasonHeading": "Calendar - Fall 2025",
+          "learnml": {
+            "date": "09/13 - 09/14",
+            "title": "LearnML",
+            "description": "LearnML is a 12 to 24-hour learnathon dedicated to machine learning, designed for individuals who wish to discover or deepen their knowledge in this field. By joining LearnML, you will benefit from a unique and enriching learning experience that will enable you to acquire the skills needed to tackle machine learning challenges."
+          },
+          "preCodeML": {
+            "dateRange": "Weeks 09/15 to 10/06",
+            "title": "Pre-CodeML Workshops",
+            "subheading": "1 workshop per week (Total of 4 workshops)",
+            "body": "Get ready for CodeML with our weekly workshops!"
+          },
+          "codeml": {
+            "date": "10/11 - 10/12",
+            "title": "CodeML",
+            "description": "CodeML is a hackathon unique in its kind. Spanning 48 hours, it consists of a series of machine learning challenges of increasing difficulty. For newcomers, this competition will allow you to learn a lot! For the veterans, we’ve also prepared some tough challenges to have fun! Lots of prizes to win!"
+          },
+          "mlFoundations": {
+            "dateRange": "Weeks 10/20 to 12/22",
+            "title": "ML Foundations Workshops",
+            "subheading": "1 workshop per week (Total of 10 workshops)",
+            "body": "Consolidate your knowledge in AI, meet people sharing your ideas, and expand your network in the world of machine learning!"
+          },
+          "footnote": "* All events take place at Polytechnique Montréal"
         },
         "ProjectCard": {
           "supervisors": "Supervisors",
@@ -348,4 +375,3 @@
         }
    }
 
-  

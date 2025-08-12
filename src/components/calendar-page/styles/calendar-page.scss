@@ -1,0 +1,183 @@
+/* Calendar Page (from scratch) */
+
+/* Brand palette (kept) */
+:root {
+  --accent: #ef4852;
+  --bg: #f3f7f3;
+  --ink-1: #333;
+  --ink-2: #444;
+  --ink-3: #555;
+  --card: #fff;
+  --rule: rgba(0,0,0,0.06);
+  --radius: 12px;
+  --shadow: 0 6px 20px rgba(0,0,0,0.06);
+  --shadow-lg: 0 10px 28px rgba(0,0,0,0.12);
+
+  /* Controls right-card width; bracket computes from this */
+  --card-w: 620px;
+}
+
+/* Heading */
+.heading {
+  font-weight: 200;
+  letter-spacing: 0.2rem;
+  color: var(--ink-3);
+  font-size: 2.7rem;
+  text-align: center;
+  text-transform: uppercase;
+  margin-top: 0;
+}
+.heading:after {
+  display: block;
+  height: 0.1rem;
+  background-color: var(--accent);
+  content: '';
+  width: 7rem;
+  margin: 2rem auto 5rem auto;
+}
+
+/* Page wrapper */
+.calendar-page {
+  padding: 6rem 1.5rem 6rem;
+  background: var(--bg);
+  color: var(--ink-1);
+}
+
+/* Grid + center spine */
+.calendar-container {
+  position: relative;
+  margin: 3rem auto;
+  max-width: 980px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+}
+.calendar-container::before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 0;
+  bottom: 0;
+  width: 3px;
+  background: var(--accent);
+  transform: translateX(-50%);
+}
+
+/* Ensure any element marked .right goes to right column (works for range-group too) */
+.left  { grid-column: 1; }
+.right {
+  grid-column: 2;
+  position: relative;
+
+  /* Center the right grid item vertically and its content horizontally */
+  align-self: center;
+
+  /* Center the right column contents */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Cards */
+.timeline-item, .range-card {
+  background: var(--card);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  padding: 1.25rem;
+  box-shadow: var(--shadow);
+  position: relative;
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+.timeline-item:hover, .timeline-item:focus-within,
+.range-card:hover, .range-card:focus-within {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+}
+
+.timeline-item.left { grid-column: 1; }
+.timeline-item.right { grid-column: 2; }
+
+/* Typography */
+.date, .date-range { color: var(--accent); font-weight: 700; margin-bottom: 0.25rem; }
+.title { color: var(--ink-1); font-size: 1.25rem; margin: 0.1rem 0 0.6rem; display: flex; align-items: center; gap: .5rem; }
+.subtitle { color: var(--ink-2); font-weight: 600; margin-bottom: 0.4rem; }
+.desc { color: var(--ink-3); line-height: 1.6; }
+
+/* Make date height explicit so bracket can align with title */
+.timeline-item .date, .timeline-item .date-range {
+  font-size: 1rem;
+  line-height: 1.25rem; /* 1 line tall */
+}
+
+/* Single-date: connector from header to center spine */
+.timeline-item .header { position: relative; padding-right: 2rem; }
+.timeline-item.left .header .connector {
+  position: absolute;
+  top: 0.65rem;            /* align with date line */
+  right: -2rem;
+  width: calc(50% + 2rem); /* reach the center spine */
+  height: 3px;
+  background: var(--accent);
+}
+.timeline-item.left .header .connector::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  top: -5px;               /* center dot over the 3px line */
+  width: 10px;
+  height: 10px;
+  background: var(--card);
+  border: 3px solid var(--accent);
+  border-radius: 50%;
+}
+
+/* Right cards centered and bracket hugging card's left edge */
+.range-group { position: relative; width: min(90%, var(--card-w)); }
+.range-group.right { justify-self: center; align-self: center; }
+.range-card { width: 100%; }
+
+/* Visible bracket next to the card (override previous spine-based bracket) */
+.range-group.right .range-bracket {
+  position: absolute;
+  left: 0;
+  top: 1.25rem;               /* start near title line */
+  bottom: 0;                   /* end at card bottom */
+  width: .75rem;
+  transform: translateX(calc(-100% - .1rem));
+  border-right: 3px solid var(--accent);
+  border-top: 3px solid var(--accent);
+  border-bottom: 3px solid var(--accent);
+  border-top-right-radius: 12px;
+  border-bottom-right-radius: 12px;
+  pointer-events: none;
+}
+
+/* Layering so bracket sits beside card without blocking clicks */
+.range-group.right .range-bracket { z-index: 0; }
+.range-card { position: relative; z-index: 1; }
+
+/* Clickable card links */
+.card-link { display: block; color: inherit; text-decoration: none; }
+/* Let clicks pass through decorative bracket */
+.range-group .range-bracket { pointer-events: none; }
+
+/* Responsive */
+@media (max-width: 991.98px) {
+  .heading { font-size: 2.4rem; }
+  .calendar-container { grid-template-columns: 1fr; }
+  .calendar-container::before { display: none; }
+  /* Force every item to occupy the single column */
+  .calendar-container > * { grid-column: 1 !important; }
+  /* Hide decorative connectors/brackets on mobile */
+  .timeline-item .header .connector,
+  .range-group .range-bracket { display: none; }
+
+  /* Center everything naturally on mobile */
+  .right { display: block; }
+  .range-card { width: 100%; max-width: 100%; }
+}
+@media (max-width: 575.98px) {
+  .heading { font-size: 1.8rem; }
+  .heading:after { margin-bottom: 4rem; }
+  .heading { margin-top: 4rem; }
+}

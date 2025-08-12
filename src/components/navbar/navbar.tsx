@@ -14,6 +14,7 @@ import {
 import i18n from '../../i18n';
 import AboutComponent from '../about/about';
 import AccueilPage from '../accueil-page/components/accueil-page';
+import CalendarPage from '../calendar-page/components/calendar-page';
 import EventsPage from '../events-page/components/events-page';
 import DiversityInclusionPage from '../diversity-inclusion/diversity-inclusion';
 
@@ -89,6 +90,13 @@ const NavbarComponent: FunctionComponent = () => {
                         >
                             {t('NavbarComponent.diversity')}
                         </NavLink>
+                        <NavLink
+                            to={'/calendar'}
+                            className="custom-nav-link"
+                            activeClassName="custom-navbar-selected"
+                        >
+                            {t('NavbarComponent.calendar')}
+                        </NavLink>
                         <a
                             className="custom-nav-link"
                             href="https://docs.google.com/forms/d/e/1FAIpQLSf6giHap-r7tGXrn7yawK_Lh3DfWfkanLhagaqrJmvWJT8nPA/viewform?usp=pp_url"
@@ -122,6 +130,7 @@ const NavbarComponent: FunctionComponent = () => {
                         <Route path="/about" component={AboutComponent} />
                         <Route path="/projects" component={ProjectsPage} />
                         <Route path="/diversity" component={DiversityInclusionPage} />
+                        <Route path="/calendar" component={CalendarPage} />
                     </Switch>
                 </AnimatePresence>
             </div>
