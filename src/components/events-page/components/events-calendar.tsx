@@ -1,9 +1,9 @@
-import 'aos/dist/aos.css';
-import AOS from 'aos';
 import { faMinus, faPlus } from '@fortawesome/free-solid-svg-icons';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import AOS from 'aos';
+import 'aos/dist/aos.css';
 import React from 'react';
-import { withTranslation, WithTranslation } from 'react-i18next';
+import { useTranslation, withTranslation, WithTranslation  } from 'react-i18next';
 import {
     VerticalTimeline,
     VerticalTimelineElement,
@@ -17,7 +17,6 @@ import {
     MonthBlock,
 } from '../resources/events-data';
 import '../styles/events-calendar.scss';
-import { useTranslation } from 'react-i18next';
 
 interface EventsCalendarProps extends WithTranslation {
     calendarHeading: string;
@@ -61,10 +60,10 @@ class EventsCalendar extends React.Component<EventsCalendarProps, EventsCalendar
                     {t(data.placeI18nKey)}
                 </h4>
                 <h4 data-testid="date" className="vertical-timeline-element-subtitle">
-                    {isToday(data.date) ? t('EventsCalendar.today'): formatDate(data.date,t("EventsPage.DateTimeFormat.lg"))}
+                    {isToday(data.date) ? t('EventsCalendar.today'): formatDate(data.date,t('EventsPage.DateTimeFormat.lg'))}
                 </h4>
                 <div onClick={() => this.toggle(data.id)} className="details">
-                    {t("seeMore")}&nbsp;
+                    {t('seeMore')}&nbsp;
                     <FontAwesomeIcon
                         icon={this.state.collapse === data.id ? faMinus : faPlus}
                         className="polyai-red"

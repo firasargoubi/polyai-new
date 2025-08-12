@@ -1,5 +1,7 @@
-import React, { FunctionComponent } from 'react';
+/* tslint:disable:max-line-length */
+/* eslint-disable max-len */
 import { motion } from 'framer-motion';
+import React, { FunctionComponent } from 'react';
 import { useTranslation } from 'react-i18next';
 import '../styles/calendar-page.scss';
 

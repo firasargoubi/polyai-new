@@ -15,7 +15,7 @@ const Collaborators: FunctionComponent = () => {
                 <div className="heading">{t('Collaborators.ourCollaborators')}</div>
             </Row>
 
-            <Row xs={1} md={2} lg={3} classID='collaborators-row'>
+            <Row xs={1} md={2} lg={3} classID="collaborators-row">
                 <PersonCard
                     member={COLLABORATORS[0]}
                     backBackgroundColor="#9A808E"

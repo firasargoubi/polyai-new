@@ -1,7 +1,7 @@
+import { useTranslation } from 'react-i18next';
 import i18n from '../../../i18n';
 import codeML from '../../../images/codeml.png';
 import learnML from '../../../images/learn_ml.jpg';
-import { useTranslation } from 'react-i18next';
 
 export interface Event {
     id: number;
@@ -212,7 +212,7 @@ export const calendarEvents = ()=>{
             return decemberEvents();
         },
     },
-]);}
+]);};
 
 export const formatDate = (date: Date, lg:string): string => {
     const options = {

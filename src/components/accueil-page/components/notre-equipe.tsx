@@ -36,7 +36,6 @@ const Example = () => {
     };
 
     const slides = MEMBERS.map((item, key) => {
-        const { t } = useTranslation();
         return (
             <CarouselItem
                 onExiting={() => setAnimating(true)}

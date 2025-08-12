@@ -15,8 +15,8 @@ import i18n from '../../i18n';
 import AboutComponent from '../about/about';
 import AccueilPage from '../accueil-page/components/accueil-page';
 import CalendarPage from '../calendar-page/components/calendar-page';
-import EventsPage from '../events-page/components/events-page';
 import DiversityInclusionPage from '../diversity-inclusion/diversity-inclusion';
+import EventsPage from '../events-page/components/events-page';
 
 import ScrollToTop from '../scrollToTop/scrollToTop';
 import { ReactComponent as LogoSvg } from './../../images/logo_polyai_blanc.svg';

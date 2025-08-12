@@ -1,5 +1,5 @@
+import { faLinkedin } from '@fortawesome/free-brands-svg-icons';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
-import { faLinkedin } from "@fortawesome/free-brands-svg-icons"
 import React, { FunctionComponent } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Container } from 'reactstrap';
