@@ -197,6 +197,13 @@
   box-shadow: 0 4px 14px rgba(239,72,82,.25);
 }
 
+/* Footnote at the bottom */
+.calendar-footnote {
+  text-align: center;
+  margin: 2.5rem auto 0;
+  color: var(--ink-2);
+}
+
 /* Responsive */
 @media (max-width: 991.98px) {
   .heading { font-size: 2.4rem; }
@@ -211,6 +218,10 @@
   /* Center everything naturally on mobile */
   .right { display: block; }
   .range-card { width: 100%; max-width: 100%; }
+
+  /* Fill horizontally when in single-column (zoomed or mobile) */
+  .range-group { width: 100% !important; }
+  .timeline-item, .range-card { width: 100%; }
 }
 @media (max-width: 575.98px) {
   .heading { font-size: 1.8rem; }
