@@ -206,6 +206,16 @@ const NavbarComponent: FunctionComponent = () => {
                             </NavItem>
 
                             <NavItem>
+                                <NavLink
+                                    to={'/calendar'}
+                                    className="custom-nav-link-mobile"
+                                    activeClassName="custom-navbar-selected"
+                                >
+                                    {t('NavbarComponent.calendar')}
+                                </NavLink>
+                            </NavItem>
+
+                            <NavItem>
                                 <a
                                     className="custom-nav-link-mobile"
                                     href="https://docs.google.com/forms/d/e/1FAIpQLSf6giHap-r7tGXrn7yawK_Lh3DfWfkanLhagaqrJmvWJT8nPA/viewform?usp=pp_url"
@@ -231,6 +241,7 @@ const NavbarComponent: FunctionComponent = () => {
                         <Route path="/about" component={AboutComponent} />
                         <Route path="/projects" component={ProjectsPage} />
                         <Route path="/diversity" component={DiversityInclusionPage} />
+                        <Route path="/calendar" component={CalendarPage} />
                     </Switch>
                 </AnimatePresence>
             </div>
