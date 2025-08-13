@@ -284,10 +284,11 @@
         },
         "CalendarPage": {
           "seasonHeading": "Calendar - Fall 2025",
+          "cta": "Sign in here",
           "learnml": {
             "date": "09/13 - 09/14",
             "title": "LearnML",
-            "description": "LearnML is a 12 to 24-hour learnathon dedicated to machine learning, designed for individuals who wish to discover or deepen their knowledge in this field. By joining LearnML, you will benefit from a unique and enriching learning experience that will enable you to acquire the skills needed to tackle machine learning challenges."
+            "description": "LearnML is a 12 to 24-hour learnathon dedicated to machine learning, designed for individuals who wish to discover or deepen their knowledge in this field."
           },
           "preCodeML": {
             "dateRange": "Weeks 09/15 to 10/06",
@@ -298,7 +299,7 @@
           "codeml": {
             "date": "10/11 - 10/12",
             "title": "CodeML",
-            "description": "CodeML is a hackathon unique in its kind. Spanning 48 hours, it consists of a series of machine learning challenges of increasing difficulty. For newcomers, this competition will allow you to learn a lot! For the veterans, we’ve also prepared some tough challenges to have fun! Lots of prizes to win!"
+            "description": "CodeML is a hackathon unique in its kind. Spanning 48 hours, it consists of a series of machine learning challenges of increasing difficulty."
           },
           "mlFoundations": {
             "dateRange": "Weeks 10/20 to 12/22",

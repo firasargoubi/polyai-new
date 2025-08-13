@@ -121,71 +121,7 @@
   },
   "Collaborators": {
     "ourCollaborators": "Nos Collaborateurs",
-    "becomeACollaborator": "Devenez un collaborateur"
-  },
-  "DownPage": {
-    "joinUs": "Nous Rejoindre"
-  },
-  "Faq": {
-    "element0": {
-      "question": "Qu'est-ce que vous organisez comme événements?",
-      "answer": "On organise de tout, de conférences, ateliers à des compétitions comme notre hackathon CodeML! Pour voir les prochains événements qui arrivent, visiter notre onglet Événements!"
-    },
-    "element1": {
-      "question": "Si j'ai de l'expérience en IA, est-ce que je peux rejoindre PolyAI?",
-      "answer": "Bien sûr! On recherche des personnes ayant de l'expérience pour créer nos tutoriels, créer les défis pour notre hackathon, travailler sur des projets de recherche, donner des formations et plus encore!"
-    },
-    "element2": {
-      "question": "Si je n'ai pas d'expérience en IA, est-ce que je peux quand même rejoindre PolyAI?",
-      "answer": "Oui! Si l'intelligence artificielle t'intéresse et tu veux en savoir plus, tu seras formé à l'interne et tu auras la chance d'appliquer ce que tu as appris dans des projets concrets!"
-    },
-    "element3": {
-      "question": "Si je ne suis pas intéressé par l'IA, mais que je cherche un comité pour m'impliquer, est-ce que je peux quand même rejoindre PolyAI?",
-      "answer": "Absolument! Nous avons besoin de tout type de profils! Que ce soit pour créer des bannières, vidéos, rechercher des commandites, gérer et/ou développer nos plateformes, organiser des événements... rejoins-nous! Il y a de la place pour toi! Si tu es intéressé à rejoindre l'exécutif, nous avons des postes vacants en ce moment aussi!"
-    }
-  },
-  "FormPropos": {
-    "name": "Prénom",
-    "surname": "Nom",
-    "email": "Adresse courriel",
-    "subject": "Sujet",
-    "message": "Message",
-    "missingRequirement": "Veuillez remplir tous les champs",
-    "success": "Votre message a été envoyé avec succès!",
-    "error": "Il y a eu une erreur, veuillez recommencer"
-  },
-  "Mission": {
-    "title": "Notre Mission",
-    "statement": "Nous sommes très motivés à rendre l'intelligence artificielle plus accessible en ...",
-    "communityTitle": "Créant une communauté",
-    "communityText": "Nous aimerions offrir des outils pour aider à l'épanouissement de la communauté d’IA à Polytechnique. Nous voulons encourager les transferts de connaissances entre les novices, les adeptes et les chercheurs dans le domaine. Nous voulons encourager la passion d’apprendre et l'élaboration de nouveaux projets ensemble, en communauté, et que ces projets bénéficient à tous.",
-    "helpStudentsTitle": "Encourageant et aidant les étudiants",
-    "helpStudentsText": "Beaucoup d’étudiants aimeraient lancer leur premier projet, mais ils ne savent pas par où commencer ou même où trouver de l’aide. Nous voulons mettre à leur disposition des ressources matérielles et en ligne pour aider à leur développement tel que des cours, workshops, ainsi que l’accès à des experts et à une communauté solidaire qui peut les conseiller.",
-    "opportunitiesTitle": "Créant des opportunités professionnelles",
-    "opportunitiesText": "L’industrie est toujours en quête de nouveaux talents. Néanmoins, il peut s'avérer difficile pour une entreprise de découvrir des étudiants initiés au domaine de l’IA. Les événements que l’on organise visent à combler ce manque d’interaction."
-  },
-  "Presentation": {
-    "about": "À propos"
-  },
-  "Team": {
-    "ourTeam": "Notre équipe",
-    "joinUs": "Rejoignez notre équipe!"
-  },
-  "EventsCalendar": {
-    "today": "Aujourd'hui",
-    "signup": "S'inscrire",
-    "facebook": "Voir sur Facebook"
-  },
-  "EventsPage": {
-    "heroHeading": "Événements",
-    "heroDescription": "Conférence Jeremy Pinto 2019",
-    "calendarHeading": "Calendrier de la session",
-    "DateTimeFormat":{
-        "lg":"fr"
-    },
-    "date1":"8 au 9 Juin 2024",
-    "date2":"5 au 6 Octobre 2024"
-
+  "becomeACollaborator": "Devenez un collaborateur"
   },
   "Event": {
     "codeml": {
@@ -281,10 +217,11 @@
   },
   "CalendarPage": {
     "seasonHeading": "Calendrier - Automne 2025",
+  "cta": "Inscrivez vous ici",
     "learnml": {
       "date": "13/09 - 14/09",
       "title": "LearnML",
-      "description": "LearnML est un learnathon de 12 à 24 heures dédié à l'apprentissage automatique, conçu pour les personnes qui souhaitent découvrir ou approfondir leurs connaissances dans ce domaine. En rejoignant LearnML, vous bénéficierez d'une expérience d'apprentissage unique et enrichissante qui vous permettra d'acquérir les compétences nécessaires pour relever les défis de l'apprentissage automatique."
+      "description": "LearnML est un learnathon de 12 à 24 heures dédié à l'apprentissage automatique, conçu pour les personnes qui souhaitent découvrir ou approfondir leurs connaissances dans ce domaine."
     },
     "preCodeML": {
       "dateRange": "Semaines du 15/09 au 06/10",
@@ -295,7 +232,7 @@
     "codeml": {
       "date": "11/10 - 12/10",
       "title": "CodeML",
-      "description": "CodeML est un hackathon unique en son genre. Étendu sur 48 heures, il consiste en une série de défis sur l'apprentissage machine de difficulté croissante. Pour les nouveaux du domaine, cette compétition vous permettra d'en apprendre beaucoup ! Pour les vétérans, nous vous avons aussi concocté des défis costauds pour vous amuser ! Plusieurs prix à gagner !"
+      "description": "CodeML est un hackathon unique en son genre. Étendu sur 48 heures, il consiste en une série de défis sur l'apprentissage machine de difficulté croissante."
     },
     "mlFoundations": {
       "dateRange": "Semaines du 20/10 au 22/12",
@@ -305,27 +242,7 @@
     },
     "footnote": "* Tous les événements ont lieu à Polytechnique Montréal"
   },
-  "ProjectCard": {
-    "supervisors": "Superviseurs",
-    "members": "Membres"
-  },
-  "ProjectPage": {
-    "ourProjects": "nos projets",
-    "researchProjects": "Projets de recherche",
-    "joinAsMentor": "Aimez-vous ce qu'on fait et aimeriez nous rejoindre comme mentor (quelqu'un ayant déjà l'expérience théorique et pratique en IA) ou en tant que membre (étudiant en apprentissage), rejoignez-nous!",
-    "devProjects": "Projets de développement",
-    "joinUs": "Êtes-vous intéressez à travailler sur ce projet? rejoignez-nous!",
-    "joinUs1": "Rejoindre notre équipe"
-  },
-  "Example": {
-    "ourTeam": "Notre Équipe"
-  },
-  "AccueilEvenements": {
-    "seeEvents": "Voir Nos Événements!"
-  },
-  "seeMore": "voir",
-
-    "DiversityPage": {
+  "DiversityPage": {
         "welcome": {
             "heading": "Bienvenue sur la page de la diversité et de l'inclusion de PolyAI",
             "content": "Chez PolyAI, nous croyons que la diversité et l'inclusion ne sont pas simplement des mots à la mode, mais des piliers fondamentaux de notre communauté et de notre mission. Nous nous engageons à favoriser un environnement où chaque voix est entendue, valorisée et respectée. Notre dévouement envers la diversité et l'inclusion n'est pas seulement un impératif moral mais aussi un avantage stratégique, car il enrichit nos perspectives, stimule l'innovation et nous permet de relever des défis complexes avec créativité et empathie."
@@ -369,24 +286,5 @@
             "heading": "Rejoignez-nous",
             "content": "Nous vous invitons à vous joindre à nous dans notre engagement en faveur de la diversité et de l'inclusion chez PolyAI. Que vous soyez étudiant, membre du corps professoral, membre du personnel ou partenaire externe, votre perspective et vos contributions uniques sont inestimables pour notre communauté. Ensemble, nous pouvons créer un avenir plus inclusif et équitable pour tous."
         }
-    }
-  ,"ProjectCard": {
-    "supervisors": "Superviseurs",
-    "members": "Membres"
-  },
-  "ProjectPage": {
-    "ourProjects": "nos projets",
-    "researchProjects": "Projets de recherche",
-    "joinAsMentor": "Aimez-vous ce qu'on fait et aimeriez nous rejoindre comme mentor (quelqu'un ayant déjà l'expérience théorique et pratique en IA) ou en tant que membre (étudiant en apprentissage), rejoignez-nous!",
-    "devProjects": "Projets de développement",
-    "joinUs": "Êtes-vous intéressez à travailler sur ce projet? rejoignez-nous!",
-    "joinUs1": "Rejoindre notre équipe"
-  },
-  "Example": {
-    "ourTeam": "Notre Équipe"
-  },
-  "AccueilEvenements": {
-    "seeEvents": "Voir Nos Événements!"
-  },
-  "seeMore": "voir"
+  }
 }
