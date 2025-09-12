@@ -219,14 +219,14 @@
     "seasonHeading": "Calendrier - Automne 2025",
   "cta": "Inscrivez vous ici",
     "learnml": {
-      "date": "13/09 - 14/09",
+      "date": "20/09 - 21/09",
       "title": "LearnML",
       "description": "LearnML est un learnathon de 12 à 24 heures dédié à l'apprentissage automatique, conçu pour les personnes qui souhaitent découvrir ou approfondir leurs connaissances dans ce domaine."
     },
     "preCodeML": {
-      "dateRange": "Semaines du 15/09 au 06/10",
+      "dateRange": "Semaines du 22/09 au 06/10",
       "title": "Ateliers pré-CodeML",
-      "subheading": "1 atelier par semaine (Total de 4 ateliers)",
+      "subheading": "1 atelier par semaine (Total de 3 ateliers)",
       "body": "Préparez-vous au CodeML avec nos ateliers hebdomadaires !"
     },
     "codeml": {

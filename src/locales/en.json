@@ -286,14 +286,14 @@
           "seasonHeading": "Calendar - Fall 2025",
           "cta": "Sign in here",
           "learnml": {
-            "date": "09/13 - 09/14",
+            "date": "09/20 - 09/21",
             "title": "LearnML",
             "description": "LearnML is a 12 to 24-hour learnathon dedicated to machine learning, designed for individuals who wish to discover or deepen their knowledge in this field."
           },
           "preCodeML": {
-            "dateRange": "Weeks 09/15 to 10/06",
+            "dateRange": "Weeks 09/22 to 10/06",
             "title": "Pre-CodeML Workshops",
-            "subheading": "1 workshop per week (Total of 4 workshops)",
+            "subheading": "1 workshop per week (Total of 3 workshops)",
             "body": "Get ready for CodeML with our weekly workshops!"
           },
           "codeml": {
