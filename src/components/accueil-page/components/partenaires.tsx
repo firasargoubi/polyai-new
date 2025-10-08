@@ -9,6 +9,20 @@ import POLYMTL_LOGO from './../../../images/Polytechnique_logo.png';
 import SPONSORS_AD from './../../../images/sponsors.png';
 import LOGO_TEMPLATE from './../../../images/your_logo_here.png';
 
+// Dynamically load 2025 sponsor images if present (Create React App supports require.context)
+let dynamicSponsors: string[] = [];
+try {
+    // Look only one level deep (no subfolders) for common image extensions
+    // eslint-disable-next-line @typescript-eslint/no-var-requires
+    const req = (require as any).context('../../../images/2025', false, /\.(png|jpe?g|svg)$/i);
+    dynamicSponsors = req.keys().map((k: string) => {
+        const mod = req(k);
+        return mod?.default || mod;
+    });
+} catch (e) {
+    // Folder or images may not exist yet – silently ignore
+}
+
 const SELMA_LOGO = 'https://semla.quebec/static/Images/semla.png';
 const IMG_ALT_TXT = 'Could not load image';
 
@@ -26,43 +40,20 @@ const AccueilPartenaires: FunctionComponent<AccueilPartenairesProps> = (
             <hr className="some-bullshit" />
 
             <div className="home-partners-wrapper">
-
-                    <img
-                        className="home-partners-image"
-                        src={POLYMTL_LOGO}
-                        alt={IMG_ALT_TXT}
-                    />
-
-                    <img
-                        className="home-partners-image"
-                        src={BNC_LOGO}
-                        alt={IMG_ALT_TXT}
-                    />
-
-                    <img
-                        className="home-partners-image"
-                        src={IVADO_LOGO}
-                        alt={IMG_ALT_TXT}
-                    />
-
-                    <img
-                        className="home-partners-image"
-                        src={GURU_LOGO}
-                        alt={IMG_ALT_TXT}
-                    />
-
-                    <img 
-                        className="home-partners-image"
-                        src={SELMA_LOGO}
-                        alt={IMG_ALT_TXT}
-
-                    />
-
-                    <img
-                        className="home-partners-image"
-                        src={LOGO_TEMPLATE}
-                        alt={IMG_ALT_TXT}
-                    />
+                {dynamicSponsors.length > 0 ? (
+                    dynamicSponsors.map((src, i) => (
+                        <img key={i} className="home-partners-image" src={src} alt={IMG_ALT_TXT} />
+                    ))
+                ) : (
+                    <>
+                        <img className="home-partners-image" src={POLYMTL_LOGO} alt={IMG_ALT_TXT} />
+                        <img className="home-partners-image" src={BNC_LOGO} alt={IMG_ALT_TXT} />
+                        <img className="home-partners-image" src={IVADO_LOGO} alt={IMG_ALT_TXT} />
+                        <img className="home-partners-image" src={GURU_LOGO} alt={IMG_ALT_TXT} />
+                        <img className="home-partners-image" src={SELMA_LOGO} alt={IMG_ALT_TXT} />
+                        <img className="home-partners-image" src={LOGO_TEMPLATE} alt={IMG_ALT_TXT} />
+                    </>
+                )}
             </div>
 
             <Container>
